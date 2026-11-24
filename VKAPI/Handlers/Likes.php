@@ -42,6 +42,7 @@ final class Likes extends VKAPIRequestHandler
 
     public function add(string $type, int $owner_id, int $item_id): object
     {
+        if ($type === "story") return (new Stories($this->getUser()))->addLike($owner_id,$item_id);
         $this->requireUser();
         $this->willExecuteWriteAction();
 
@@ -64,6 +65,7 @@ final class Likes extends VKAPIRequestHandler
 
     public function delete(string $type, int $owner_id, int $item_id): object
     {
+        if ($type === "story") return (new Stories($this->getUser()))->deleteLike($owner_id,$item_id);
         $this->requireUser();
         $this->willExecuteWriteAction();
 
@@ -88,6 +90,12 @@ final class Likes extends VKAPIRequestHandler
 
     public function isLiked(int $user_id, string $type, int $owner_id, int $item_id): object
     {
+        if ($type === "story") {
+            $this->requireUser();$s=new \openvk\Web\Services\StoriesService($this->getUser());$s->story($owner_id,$item_id);
+            if($user_id!=$this->getUser()->getId())$this->fail(15,"Story like status is private");
+            return (object)['liked'=>(int)(bool)$s->query('SELECT 1 FROM ovk_story_likes WHERE story_id=? AND user_id=?',[$item_id,$user_id])->fetchColumn(),'copied'=>0];
+        }
+
         $this->requireUser();
 
         $user = (new UsersRepo())->get($user_id);
@@ -126,6 +134,13 @@ final class Likes extends VKAPIRequestHandler
     public function getList(string $type, int $owner_id, int $item_id, bool $extended = false, int $offset = 0, int $count = 10, bool $skip_own = false)
     {
         $this->requireUser();
+        if ($type === 'story') {
+            $s=new \openvk\Web\Services\StoriesService($this->getUser());$s->story($owner_id,$item_id);
+            $count=max(1,min(100,$count));$offset=max(0,$offset);$items=[];
+            $ids=$s->query("SELECT user_id FROM ovk_story_likes WHERE story_id=? ORDER BY created_at DESC LIMIT $count OFFSET $offset",[$item_id])->fetchAll(\PDO::FETCH_COLUMN);
+            foreach($ids as $id){$u=$s->owner((int)$id);if(!$u||$u->isDeleted()||$u->isPrivateLikes()||!$u->canBeViewedBy($this->getUser())||($skip_own&&$id==$this->getUser()->getId()))continue;$items[]=$extended?$s->profile($u):(int)$id;}
+            return (object)['count'=>(int)$s->query('SELECT COUNT(*) FROM ovk_story_likes WHERE story_id=?',[$item_id])->fetchColumn(),'items'=>$items];
+        }
 
         $object = $this->getEntity($type, $owner_id, $item_id);
 

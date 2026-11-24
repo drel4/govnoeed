@@ -1,0 +1,9 @@
+{extends "../@layout.latte"}
+{block title}{_stories}{/block}
+{block header}{_stories}{/block}
+{block content}
+<div class="ovk-story-direct" data-story-key="{$storyKey}">
+    <p>{_stories_expiry}</p>
+    <button class="button" type="button" data-open-story="{$storyKey}">{_stories_watch}</button>
+</div>
+{/block}

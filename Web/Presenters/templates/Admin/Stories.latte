@@ -1,0 +1,29 @@
+{extends "@layout.latte"}
+{block title}{_stories}{/block}
+{block heading}{_stories_moderation}{/block}
+{block searchTitle}{_stories}{/block}
+{block content}
+<p>{_stories_retention}</p>
+<nav class="aui-navgroup aui-navgroup-horizontal"><div class="aui-navgroup-inner"><ul class="aui-nav">
+<li n:class="$storyFilter === 'active' ? aui-nav-selected"><a href="?filter=active">{_stories_active}</a></li>
+<li n:class="$storyFilter === 'reported' ? aui-nav-selected"><a href="?filter=reported">{_stories_reported}</a></li>
+<li n:class="$storyFilter === 'expired' ? aui-nav-selected"><a href="?filter=expired">{_stories_expired}</a></li>
+<li n:class="$storyFilter === 'deleted' ? aui-nav-selected"><a href="?filter=deleted">{_deleted}</a></li>
+</ul></div></nav>
+<table class="aui"><thead><tr><th>ID / {_admin_author}</th><th>{_stories_preview}</th><th>{_stories_details}</th><th>{_actions}</th></tr></thead><tbody>
+<tr n:foreach="$storyRows as $story">
+<td>{$story['id']}<br><a href="/id{$story['owner_id']}">{if $story['owner']}{$story['owner']->getCanonicalName()}{else}{$story['owner_id']}{/if}</a></td>
+<td><a href="?preview={$story['id']}" target="_blank" rel="noopener"><img src="?preview={$story['id']}&amp;poster=1" alt="" width="90" style="max-height:140px;object-fit:contain" /></a><br>{$story['type']}</td>
+<td>{$story['caption']}<br>{$story['privacy']} / {$story['status']}<br>{date('Y-m-d H:i', $story['created_at'])} → {date('Y-m-d H:i', $story['expires_at'])}
+<p n:if="$story['deletion_reason']">{$story['deletion_reason']}</p>
+<p n:foreach="$story['report_items'] as $report"><a href="/id{$report['user_id']}">id{$report['user_id']}</a>: {$report['reason']}</p>
+</td>
+<td><form method="post"><input type="hidden" name="hash" value="{$csrfToken}"/><input type="hidden" name="story_id" value="{$story['id']}"/>
+<input type="text" name="reason" maxlength="500" placeholder="{_stories_reason}"/>
+<button n:if="$story['status'] !== 'deleted'" name="action" value="delete" class="aui-button">{_delete}</button>
+<button n:if="$story['reports']" name="action" value="resolve" class="aui-button">{_stories_resolve}</button>
+</form></td>
+</tr></tbody></table>
+<p n:if="!$storyRows">{_stories_empty}</p>
+<p><a n:if="$storyPage > 1" href="?filter={$storyFilter}&amp;p={$storyPage-1}">←</a> {$storyPage} <a n:if="count($storyRows) === 30" href="?filter={$storyFilter}&amp;p={$storyPage+1}">→</a></p>
+{/block}

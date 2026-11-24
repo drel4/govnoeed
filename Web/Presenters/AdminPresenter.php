@@ -25,6 +25,35 @@ use Chandler\Database\DatabaseConnection;
 
 final class AdminPresenter extends OpenVKPresenter
 {
+    public function renderStories(): void
+    {
+        $service=new \openvk\Web\Services\StoriesService($this->user->identity);
+        if(!$this->user->identity?->isAdmin())$this->notFound();
+        if($preview=(int)$this->queryParam('preview')){
+            $story=$service->query('SELECT * FROM ovk_stories WHERE id=?',[$preview])->fetch(\PDO::FETCH_ASSOC);
+            if(!$story){$this->notFound();return;}
+            $file=$story[$this->queryParam('poster')?'poster_file':'media_file'];
+            if(!preg_match('/^[a-f0-9]{40}\.(jpg|mp4)$/',$file)||!is_file($service::directory().'/'.$file)){$this->notFound();return;}
+            header('Content-Type: '.(str_ends_with($file,'.mp4')?'video/mp4':'image/jpeg'));
+            header('Cache-Control: private, no-store');header('X-Content-Type-Options: nosniff');
+            header('X-Accel-Redirect: /internal-stories/'.$file);exit;
+        }
+        if($_SERVER['REQUEST_METHOD']==='POST'){
+            $this->assertNoCSRF();
+            $id=(int)$this->postParam('story_id');
+            if($this->postParam('action')==='delete'){
+                $owner=(int)$service->query('SELECT owner_id FROM ovk_stories WHERE id=?',[$id])->fetchColumn();
+                $service->delete($owner,$id,(string)$this->postParam('reason'));
+            }elseif($this->postParam('action')==='resolve')$service->query('UPDATE ovk_story_reports SET resolved=1 WHERE story_id=?',[$id]);
+            $this->redirect('/admin/stories');
+        }
+        $page=max(1,(int)$this->queryParam('p'));$offset=($page-1)*30;
+        $filter=$this->queryParam('filter')??'active';
+        $where=match($filter){'reported'=>"EXISTS(SELECT 1 FROM ovk_story_reports r WHERE r.story_id=s.id AND r.resolved=0)",'deleted'=>"s.status='deleted'",'expired'=>"s.status='active' AND s.expires_at<=".time(),default=>"s.status='active' AND s.expires_at>".time()};
+        $rows=$service->query("SELECT s.*,(SELECT COUNT(*) FROM ovk_story_reports r WHERE r.story_id=s.id AND r.resolved=0) reports FROM ovk_stories s WHERE $where ORDER BY s.id DESC LIMIT 30 OFFSET $offset")->fetchAll(\PDO::FETCH_ASSOC);
+        foreach($rows as &$row){$row['owner']=$service->owner((int)$row['owner_id']);$row['report_items']=$service->query('SELECT user_id,reason FROM ovk_story_reports WHERE story_id=? AND resolved=0',[$row['id']])->fetchAll(\PDO::FETCH_ASSOC);}
+        $this->template->storyRows=$rows;$this->template->storyFilter=$filter;$this->template->storyPage=$page;
+    }
     private $users;
     private $clubs;
     private $vouchers;

@@ -35,6 +35,12 @@
         {/foreach}
     </div>
 
+    <section class="ovk-stories" data-story-section="{if $isGlobal}global{else}local{/if}" aria-label="{_stories}">
+        <div class="ovk-stories-heading">{_stories} <span>{_stories_expiry}</span></div>
+        <div class="ovk-stories-list"><button type="button" class="ovk-story-avatar ovk-story-new"><span class="ovk-story-ring">+</span><span>{_stories_new}</span></button></div>
+        <div class="ovk-stories-status" role="status"></div>
+    </section>
+
     <div n:if="$isGlobal || $section == 'local_posts'" n:class="postFeedWrapper, $thisUser->hasMicroblogEnabled() ? postFeedWrapperMicroblog">
         {include "../components/textArea.latte", route => "/wall" . $thisUser->getId() . "/makePost", graffiti => true, polls => true, notes => true, hasSource => true, geo => true, uploadOwner => $thisUser}
     </div>

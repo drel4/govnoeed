@@ -1,6 +1,14 @@
 static: "static"
 
 routes:
+    - url: "/stories/upload"
+      handler: "Stories->upload"
+    - url: "/stories/media/{num}/{text}"
+      handler: "Stories->media"
+    - url: "/story{num}_{num}"
+      handler: "Stories->view"
+    - url: "/admin/stories"
+      handler: "Admin->stories"
     - url: "/"
       handler: "About->index"
     - url: "/id0"
