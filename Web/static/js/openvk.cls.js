@@ -269,6 +269,22 @@ function openJsSettings() {
     u("#_js_settings").append(`
         <tr>
             <td width="120" valign="top">
+                <input type="checkbox" id="funny_setting" data-funny-toggle
+                       onchange="setFunnySetting(this.checked)"
+                       ${localStorage.getItem('ui.funny') === '1' ? 'checked' : ''}>
+            </td>
+            <td><label for="funny_setting">${escapeHtml(tr("funny_setting"))}</label></td>
+        </tr>
+        <tr>
+            <td width="120" valign="top">
+                <input type="checkbox" id="dinnerbone" data-dinnerbone-toggle
+                       onchange="setDinnerbone(this.checked)"
+                       ${localStorage.getItem('ui.dinnerbone') === '1' ? 'checked' : ''}>
+            </td>
+            <td><label for="dinnerbone">Dinnerbone</label></td>
+        </tr>
+        <tr>
+            <td width="120" valign="top">
                 <span class="nobold">
                     <input type='checkbox' onchange="tweakChange(event)" data-act='localstorage_item' data-inverse="1" name='ux.disable_ajax_routing' id="ux.disable_ajax_routing" ${CURRENT_DISABLE_AJAX == 0 ? 'checked' : ''}>
                 </span>

@@ -315,3 +315,147 @@ window.openPluginSettings = () => {
         }
     })
 }
+
+// Device-local interface option, preserved across regular and AJAX navigation.
+(() => {
+    const key = 'ui.dinnerbone';
+    const style = document.createElement('style');
+    style.id = 'govnoeed-dinnerbone-style';
+    style.textContent = `
+        html.govnoeed-dinnerbone > body {
+            transform: rotate(180deg);
+            transform-origin: 50% 50%;
+            min-height: 100vh;
+        }
+    `;
+    document.head.appendChild(style);
+
+    const apply = enabled => {
+        document.documentElement.classList.toggle('govnoeed-dinnerbone', enabled);
+        document.querySelectorAll('[data-dinnerbone-toggle]').forEach(input => {
+            input.checked = enabled;
+        });
+    };
+
+    window.setDinnerbone = enabled => {
+        localStorage.setItem(key, enabled ? '1' : '0');
+        apply(enabled);
+    };
+    apply(localStorage.getItem(key) === '1');
+    window.addEventListener('storage', event => {
+        if (event.key === key || event.key === null) {
+            apply(localStorage.getItem(key) === '1');
+        }
+    });
+})();
+
+
+// Optional, device-local UI mischief. No click handlers or account actions change.
+(() => {
+    const key = 'ui.funny';
+    const selector = 'a[href="/logout"], a[href^="/logout?"], .settings_delete a[onclick*="showProfileDeactivateDialog"]';
+    const style = document.createElement('style');
+    style.id = 'govnoeed-funny-setting-style';
+    style.textContent = `
+        a.govnoeed-funny-runaway {
+            display: inline-block;
+            position: relative;
+            z-index: 1000;
+            translate: var(--funny-x, 0px) var(--funny-y, 0px);
+            transition: none !important;
+            animation: none !important;
+        }
+    `;
+    document.head.appendChild(style);
+
+    let enabled = localStorage.getItem(key) === '1';
+    const moving = new Map();
+
+    function restore(element) {
+        element.classList.remove('govnoeed-funny-runaway');
+        element.style.removeProperty('--funny-x');
+        element.style.removeProperty('--funny-y');
+        moving.delete(element);
+    }
+
+    function reset() {
+        for (const element of moving.keys()) restore(element);
+    }
+
+    function sync() {
+        document.querySelectorAll('[data-funny-toggle]').forEach(input => {
+            input.checked = enabled;
+        });
+    }
+
+    window.setFunnySetting = value => {
+        enabled = Boolean(value);
+        localStorage.setItem(key, enabled ? '1' : '0');
+        if (!enabled) reset();
+        sync();
+    };
+
+    function dodge(pointer) {
+        if (!enabled) return;
+        const direction = document.documentElement.classList.contains('govnoeed-dinnerbone') ? -1 : 1;
+
+        for (const element of moving.keys()) {
+            if (!element.isConnected) restore(element);
+        }
+
+        document.querySelectorAll(selector).forEach(element => {
+            // Let keyboard users reach the real control at its normal position.
+            if (element.matches(':focus-visible')) {
+                if (moving.has(element)) restore(element);
+                return;
+            }
+            let rect = element.getBoundingClientRect();
+            if (!rect.width || !rect.height || rect.bottom < 0 || rect.top > innerHeight) return;
+            let state = moving.get(element);
+            const distance = Math.hypot(
+                Math.max(rect.left - pointer.x, 0, pointer.x - rect.right),
+                Math.max(rect.top - pointer.y, 0, pointer.y - rect.bottom)
+            );
+            if (distance >= 65) return;
+            if (!state) {
+                state = { x: 0, y: 0 };
+                moving.set(element, state);
+                element.classList.add('govnoeed-funny-runaway');
+                rect = element.getBoundingClientRect();
+            }
+            const angle = Math.atan2(rect.top + rect.height / 2 - pointer.y,
+                rect.left + rect.width / 2 - pointer.x);
+            const step = 40;
+            let best = { dx: 0, dy: 0, clearance: -1 };
+            for (const turn of [0, Math.PI / 4, -Math.PI / 4, Math.PI / 2, -Math.PI / 2, Math.PI]) {
+                const dx = Math.max(8 - rect.left, Math.min(innerWidth - 8 - rect.right, Math.cos(angle + turn) * step));
+                const dy = Math.max(8 - rect.top, Math.min(innerHeight - 8 - rect.bottom, Math.sin(angle + turn) * step));
+                const clearance = Math.hypot(
+                    Math.max(rect.left + dx - pointer.x, 0, pointer.x - rect.right - dx),
+                    Math.max(rect.top + dy - pointer.y, 0, pointer.y - rect.bottom - dy)
+                );
+                if (clearance > best.clearance) best = { dx, dy, clearance };
+                if (clearance >= 90) break;
+            }
+            state.x += best.dx * direction;
+            state.y += best.dy * direction;
+            element.style.setProperty('--funny-x', `${state.x}px`);
+            element.style.setProperty('--funny-y', `${state.y}px`);
+        });
+    }
+
+    document.addEventListener('pointermove', event => {
+        if (!enabled || event.pointerType !== 'mouse') return;
+        dodge({ x: event.clientX, y: event.clientY });
+    }, { passive: true });
+    document.addEventListener('focusin', event => {
+        if (event.target.matches?.(':focus-visible') && moving.has(event.target)) restore(event.target);
+    });
+    window.addEventListener('storage', event => {
+        if (event.key !== key && event.key !== null) return;
+        enabled = localStorage.getItem(key) === '1';
+        if (!enabled) reset();
+        sync();
+    });
+    sync();
+})();

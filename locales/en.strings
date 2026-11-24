@@ -2398,8 +2398,8 @@
 
 /* Cookies Pop-up */
 
-"cookies_popup_content" = "Just like how kids love cookies, this website uses Cookies to identify your session and nothing more. Check <a href='/privacy'>our privacy policy</a> for more information.";
-"cookies_popup_agree" = "Accept";
+"cookies_popup_content" = "ДОБРОЕ УТРО СОЛНЫШКЕЕЕЭЭЕЭЕЭЭКЭЕУЭКЭЕЭУКЭПНРУЖЭКЖЭРУЭКЭРОТЭУКЭТОУТИШУРЩОМШОЩКТГОШЩ";ШМ("*ОЛЩГН(ЩГ(ЛН))";
+"cookies_popup_agree" = "фыр-фыр~~";
 
 /* Blacklist */
 
@@ -3533,3 +3533,6 @@
 "moderation_view_restore_title" = "Restore page";
 "moderation_view_unban_confirm" = "You are about to unban $1.";
 "moderation_view_restore_confirm" = "You are about to restore the page of $1.";
+
+"funny_setting" = "Funny setting";
+
