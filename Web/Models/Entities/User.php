@@ -1319,6 +1319,7 @@ class User extends RowModel
         if ($this->isDeleted() && !$this->isDeactivated()) {
             if ($this->getRecord()->verified) {
                 $this->setVerified(0);
+                $this->setVerified_Second(0);
                 $this->save();
             }
 
