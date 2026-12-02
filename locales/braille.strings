@@ -1,0 +1,3423 @@
+#include <ru>
+
+"__locale" = "ru_RU.UTF-8;Rus";
+"__WinEncoding" = "Windows-1251";
+
+/* Check for https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html */
+
+/* Main page */
+
+"home" = "⠨⠛⠇⠁⠺⠝⠁⠫";
+"welcome" = "⠨⠙⠕⠃⠗⠕ ⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾";
+"to_top" = "⠨⠺⠺⠑⠗⠓";
+"show_next" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠙⠁⠇⠑⠑";
+
+/* Login */
+
+"log_in" = "⠨⠺⠕⠯⠞⠊";
+"password" = "⠨⠏⠁⠗⠕⠇⠾";
+"registration" = "⠨⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫";
+"forgot_password" = "⠨⠵⠁⠃⠮⠇⠊ ⠏⠁⠗⠕⠇⠾⠢";
+"checkbox_in_registration" = "⠨⠫ ⠎⠕⠛⠇⠁⠎⠑⠝ ⠎ <a href='/privacy'>⠏⠕⠇⠊⠞⠊⠅⠕⠯ ⠅⠕⠝⠋⠊⠙⠑⠝⠉⠊⠁⠇⠾⠝⠕⠎⠞⠊</a> ⠊ <a href='/terms'>⠏⠗⠁⠺⠊⠇⠁⠍⠊ ⠎⠁⠯⠞⠁</a>";
+"checkbox_in_registration_unchecked" = "⠨⠺⠮ ⠙⠕⠇⠚⠝⠮ ⠎⠕⠛⠇⠁⠎⠊⠞⠾⠎⠫ ⠎ ⠏⠕⠇⠊⠞⠊⠅⠕⠯ ⠅⠕⠝⠋⠊⠙⠑⠝⠉⠊⠁⠇⠾⠝⠕⠎⠞⠊ ⠊ ⠏⠗⠁⠺⠊⠇⠁⠍⠊⠂ ⠟⠞⠕⠃⠮ ⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠕⠺⠁⠞⠾⠎⠫⠲";
+"login_failed" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠺⠕⠯⠞⠊";
+"invalid_username_or_password" = "⠨⠝⠑⠺⠑⠗⠝⠕⠑ ⠊⠍⠫ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠊⠇⠊ ⠏⠁⠗⠕⠇⠾⠲ <a href='/restore'>⠨⠵⠁⠃⠮⠇⠊ ⠏⠁⠗⠕⠇⠾⠢</a>";
+"failed_to_register" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠕⠺⠁⠞⠾⠎⠫";
+"referral_link_invalid" = "⠨⠏⠗⠊⠛⠇⠁⠎⠊⠞⠑⠇⠾⠝⠁⠫ ⠎⠎⠮⠇⠅⠁ ⠝⠑⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠁⠲";
+"registration_disabled" = "⠨⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫ ⠕⠞⠅⠇⠳⠟⠑⠝⠁ ⠎⠊⠎⠞⠑⠍⠝⠮⠍ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍⠲";
+"user_already_exists" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠎ ⠞⠁⠅⠊⠍ ⠑⠍⠁⠊⠇ ⠥⠚⠑ ⠎⠥⠭⠑⠎⠞⠺⠥⠑⠞⠲";
+"access_recovery" = "⠨⠺⠕⠎⠎⠞⠁⠝⠕⠺⠇⠑⠝⠊⠑ ⠙⠕⠎⠞⠥⠏⠁";
+"page_access_recovery" = "⠨⠺⠕⠎⠎⠞⠁⠝⠕⠺⠊⠞⠾ ⠙⠕⠎⠞⠥⠏ ⠅ ⠎⠞⠗⠁⠝⠊⠉⠑";
+"access_recovery_info" = "⠨⠵⠁⠃⠮⠇⠊ ⠏⠁⠗⠕⠇⠾⠢ ⠨⠝⠑ ⠺⠕⠇⠝⠥⠯⠞⠑⠎⠾⠂ ⠺⠺⠑⠙⠊⠞⠑ ⠺⠁⠱⠊ ⠙⠁⠝⠝⠮⠑ ⠊ ⠍⠮ ⠕⠞⠏⠗⠁⠺⠊⠍ ⠺⠁⠍ ⠑⠍⠁⠊⠇ ⠎ ⠊⠝⠎⠞⠗⠥⠅⠉⠊⠫⠍⠊ ⠏⠕ ⠺⠕⠎⠎⠞⠁⠝⠕⠺⠇⠑⠝⠊⠳ ⠁⠅⠅⠁⠥⠝⠞⠁⠲";
+"access_recovery_info_2" = "⠨⠺⠺⠑⠙⠊⠞⠑ ⠺⠁⠱ ⠝⠕⠺⠮⠯ ⠏⠁⠗⠕⠇⠾⠲ ⠨⠺⠎⠑ ⠞⠑⠅⠥⠭⠊⠑ ⠎⠑⠁⠝⠎⠮ ⠃⠥⠙⠥⠞ ⠏⠗⠊⠕⠎⠞⠁⠝⠕⠺⠇⠑⠝⠮ ⠊ ⠞⠕⠅⠑⠝⠮ ⠙⠕⠎⠞⠥⠏⠁ ⠃⠥⠙⠥⠞ ⠁⠝⠝⠥⠇⠊⠗⠕⠺⠁⠝⠮⠲";
+"reset_password" = "⠨⠎⠃⠗⠕⠎⠊⠞⠾ ⠏⠁⠗⠕⠇⠾";
+"2fa_code_2" = "⠨⠅⠕⠙ ⠙⠺⠥⠓⠋⠁⠅⠞⠕⠗⠝⠕⠯ ⠁⠥⠞⠑⠝⠞⠊⠋⠊⠅⠁⠉⠊⠊";
+"password_successfully_reset" = "⠨⠺⠁⠱ ⠏⠁⠗⠕⠇⠾ ⠃⠮⠇ ⠥⠎⠏⠑⠱⠝⠕ ⠎⠃⠗⠕⠱⠑⠝⠲";
+"password_reset_email_sent" = "⠨⠑⠎⠇⠊ ⠺⠮ ⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠕⠺⠁⠝⠮⠂ ⠺⠮ ⠏⠕⠇⠥⠟⠊⠞⠑ ⠊⠝⠎⠞⠗⠥⠅⠉⠊⠊ ⠝⠁ ⠑⠍⠁⠊⠇⠲";
+"password_reset_error" = "⠨⠝⠑⠏⠗⠑⠙⠺⠊⠙⠑⠝⠝⠁⠫ ⠕⠱⠊⠃⠅⠁ ⠏⠗⠊ ⠎⠃⠗⠕⠎⠑ ⠏⠁⠗⠕⠇⠫⠲";
+"password_reset_rate_limit_error" = "⠨⠝⠑⠇⠾⠵⠫ ⠙⠑⠇⠁⠞⠾ ⠪⠞⠕ ⠞⠁⠅ ⠟⠁⠎⠞⠕⠂ ⠊⠵⠺⠊⠝⠊⠞⠑⠲";
+"email_sent" = "⠨⠏⠊⠎⠾⠍⠕ ⠃⠮⠇⠕ ⠥⠎⠏⠑⠱⠝⠕ ⠕⠞⠏⠗⠁⠺⠇⠑⠝⠕⠲";
+"email_sent_desc" = "⠨⠑⠎⠇⠊ ⠺⠁⠱ ⠪⠇⠑⠅⠞⠗⠕⠝⠝⠮⠯ ⠁⠙⠗⠑⠎ ⠎⠥⠭⠑⠎⠞⠺⠥⠑⠞⠂ ⠺⠮ ⠏⠕⠇⠥⠟⠊⠞⠑ ⠏⠊⠎⠾⠍⠕⠲";
+"email_error" = "⠨⠝⠑⠏⠗⠑⠙⠺⠊⠙⠑⠝⠝⠁⠫ ⠕⠱⠊⠃⠅⠁ ⠏⠗⠊ ⠕⠞⠏⠗⠁⠺⠅⠑ ⠏⠊⠎⠾⠍⠁⠲";
+"email_rate_limit_error" = "⠨⠝⠑⠇⠾⠵⠫ ⠙⠑⠇⠁⠞⠾ ⠪⠞⠕ ⠞⠁⠅ ⠟⠁⠎⠞⠕⠂ ⠊⠵⠺⠊⠝⠊⠞⠑⠲";
+"email_verify_success" = "⠨⠺⠁⠱ ⠨⠑⠍⠁⠊⠇ ⠃⠮⠇ ⠏⠕⠙⠞⠺⠑⠗⠚⠙⠡⠝⠲ ⠨⠏⠗⠊⠫⠞⠝⠕⠛⠕ ⠺⠗⠑⠍⠫⠏⠗⠑⠏⠗⠕⠺⠕⠚⠙⠑⠝⠊⠫⠖";
+"email_not_in_whitelist" = "⠨⠊⠵⠺⠊⠝⠊⠞⠑⠂ ⠝⠕ ⠺ ⠙⠁⠝⠝⠮⠯ ⠍⠕⠍⠑⠝⠞ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫ ⠎ ⠺⠁⠱⠊⠍ ⠏⠕⠎⠞⠁⠺⠭⠊⠅⠕⠍ ⠪⠇⠑⠅⠞⠗⠕⠝⠝⠕⠯ ⠏⠕⠟⠞⠮ ⠵⠁⠏⠗⠑⠭⠑⠝⠁⠲";
+"email_whitelist_desc" = "⠨⠗⠁⠵⠗⠑⠱⠡⠝⠝⠮⠑ ⠏⠕⠎⠞⠁⠺⠭⠊⠅⠊ ⠪⠇⠑⠅⠞⠗⠕⠝⠝⠕⠯ ⠏⠕⠟⠞⠮⠒ $1";
+
+"registration_disabled_info" = "⠨⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫ ⠕⠞⠅⠇⠳⠟⠑⠝⠁ ⠎⠊⠎⠞⠑⠍⠝⠮⠍ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍⠲ ⠨⠏⠗⠊ ⠺⠕⠵⠍⠕⠚⠝⠕⠎⠞⠊ ⠏⠕⠏⠗⠕⠎⠊⠞⠑ ⠏⠗⠊⠛⠇⠁⠱⠑⠝⠊⠑ ⠥ ⠺⠁⠱⠑⠛⠕ ⠵⠝⠁⠅⠕⠍⠕⠛⠕⠂ ⠑⠎⠇⠊ ⠕⠝ ⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠕⠺⠁⠝ ⠝⠁ ⠪⠞⠕⠍ ⠎⠁⠯⠞⠑⠲";
+"registration_closed" = "⠨⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫ ⠵⠁⠅⠗⠮⠞⠁⠲";
+"invites_you_to" = "<strong>$1</strong> ⠏⠗⠊⠛⠇⠁⠱⠁⠑⠞ ⠺⠁⠎ ⠺ $2";
+"register_meta_desc" = "⠨⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠥⠯⠞⠑⠎⠾ ⠺ $1 ⠏⠗⠫⠍⠕ ⠎⠑⠯⠟⠁⠎⠖";
+"register_referer_meta_title" = "$1 ⠏⠗⠊⠛⠇⠁⠱⠁⠑⠞ ⠺⠁⠎ ⠺ $2⠖";
+"register_referer_meta_desc" = "⠨⠏⠗⠊⠎⠕⠑⠙⠊⠝⠫⠯⠞⠑⠎⠾ ⠅ $1 ⠊ ⠍⠝⠕⠚⠑⠎⠞⠺⠥ ⠙⠗⠥⠛⠊⠓ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯ ⠺ $2⠖";
+"registration_welcome_1" = "⠤ ⠥⠝⠊⠺⠑⠗⠎⠁⠇⠾⠝⠕⠑ ⠎⠗⠑⠙⠎⠞⠺⠕ ⠏⠕⠊⠎⠅⠁ ⠅⠕⠇⠇⠑⠛ ⠕⠎⠝⠕⠺⠁⠝⠝⠕⠑ ⠝⠁ ⠎⠞⠗⠥⠅⠞⠥⠗⠑ ⠨⠺⠨⠅⠕⠝⠞⠁⠅⠞⠑⠲";
+"registration_welcome_2" = "⠨⠍⠮ ⠓⠕⠞⠊⠍⠂ ⠟⠞⠕⠃⠮ ⠙⠗⠥⠵⠾⠫⠂ ⠕⠙⠝⠕⠅⠥⠗⠎⠝⠊⠅⠊⠂ ⠕⠙⠝⠕⠅⠇⠁⠎⠎⠝⠊⠅⠊⠂ ⠎⠕⠎⠑⠙⠊ ⠊ ⠅⠕⠇⠇⠑⠛⠊ ⠺⠎⠑⠛⠙⠁ ⠍⠕⠛⠇⠊ ⠃⠮⠞⠾ ⠺ ⠅⠕⠝⠞⠁⠅⠞⠑⠲";
+"users" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠊";
+"other_fields" = "⠨⠕⠎⠞⠁⠇⠾⠝⠕⠑";
+
+/* Profile information */
+
+"select_language" = "⠨⠺⠮⠃⠗⠁⠞⠾ ⠫⠵⠮⠅";
+"edit" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾";
+"birth_date" = "⠨⠙⠑⠝⠾ ⠗⠕⠚⠙⠑⠝⠊⠫";
+"registration_date" = "⠨⠙⠁⠞⠁ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊";
+"hometown" = "⠨⠗⠕⠙⠝⠕⠯ ⠛⠕⠗⠕⠙";
+"this_is_you" = "⠪⠞⠕ ⠨⠺⠮";
+"edit_page" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠎⠞⠗⠁⠝⠊⠉⠥";
+"edit_group" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠛⠗⠥⠏⠏⠥";
+"change_status" = "⠊⠵⠍⠑⠝⠊⠞⠾ ⠎⠞⠁⠞⠥⠎";
+"name" = "⠨⠊⠍⠫";
+"surname" = "⠨⠋⠁⠍⠊⠇⠊⠫";
+"pronouns" = "⠨⠍⠑⠎⠞⠕⠊⠍⠑⠝⠊⠫";
+"male" = "⠕⠝/⠑⠛⠕";
+"female" = "⠕⠝⠁/⠑⠡";
+"neutral" = "⠕⠝⠊/⠊⠓";
+"description" = "⠨⠕⠏⠊⠎⠁⠝⠊⠑";
+"save" = "⠨⠎⠕⠓⠗⠁⠝⠊⠞⠾";
+"main_information" = "⠨⠕⠎⠝⠕⠺⠝⠁⠫ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠫";
+"additional_information" = "⠨⠙⠕⠏⠕⠇⠝⠊⠞⠑⠇⠾⠝⠁⠫ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠫";
+"nickname" = "⠨⠝⠊⠅⠝⠑⠯⠍";
+"online" = "⠨⠕⠝⠇⠁⠯⠝";
+"was_online" = "⠃⠮⠇ ⠺ ⠎⠑⠞⠊";
+"was_online_m" = "⠃⠮⠇ ⠺ ⠎⠑⠞⠊";
+"was_online_f" = "⠃⠮⠇⠁ ⠺ ⠎⠑⠞⠊";
+"all_title" = "⠨⠺⠎⠑";
+"information" = "⠨⠊⠝⠋⠕⠗⠍⠁⠉⠊⠫";
+"status" = "⠨⠎⠞⠁⠞⠥⠎";
+"no_information_provided" = "⠨⠊⠝⠋⠕⠗⠍⠁⠉⠊⠫ ⠕⠞⠎⠥⠞⠎⠞⠺⠥⠑⠞⠲";
+"deceased_person" = "⠨⠎⠞⠗⠁⠝⠊⠉⠁ ⠏⠕⠅⠕⠯⠝⠕⠛⠕ ⠟⠑⠇⠕⠺⠑⠅⠁";
+"none" = "⠕⠞⠎⠥⠞⠎⠞⠺⠥⠑⠞";
+"desc_none" = "⠕⠏⠊⠎⠁⠝⠊⠑ ⠕⠞⠎⠥⠞⠎⠞⠺⠥⠑⠞";
+"send" = "⠨⠕⠞⠏⠗⠁⠺⠊⠞⠾";
+"years_zero" = "⠼⠚ ⠇⠑⠞";
+"years_one" = "$1 ⠛⠕⠙";
+"years_few" = "$1 ⠛⠕⠙⠁";
+"years_many" = "$1 ⠇⠑⠞";
+"years_other" = "$1 ⠇⠑⠞";
+"show_my_birthday" = "⠨⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾ ⠙⠁⠞⠥ ⠗⠕⠚⠙⠑⠝⠊⠫";
+"show_only_month_and_day" = "⠨⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾ ⠞⠕⠇⠾⠅⠕ ⠙⠑⠝⠾ ⠊ ⠍⠑⠎⠫⠉";
+"relationship" = "⠨⠎⠑⠍⠑⠯⠝⠕⠑ ⠏⠕⠇⠕⠚⠑⠝⠊⠑";
+"relationship_0" = "⠨⠝⠑ ⠺⠮⠃⠗⠁⠝⠕";
+"relationship_1" = "⠨⠝⠑ ⠚⠑⠝⠁⠞";
+"relationship_2" = "⠨⠺⠎⠞⠗⠑⠟⠁⠳⠎⠾";
+"relationship_3" = "⠨⠏⠕⠍⠕⠇⠺⠇⠑⠝";
+"relationship_4" = "⠨⠚⠑⠝⠁⠞";
+"relationship_5" = "⠨⠺ ⠛⠗⠁⠚⠙⠁⠝⠎⠅⠕⠍ ⠃⠗⠁⠅⠑";
+"relationship_6" = "⠨⠺⠇⠳⠃⠇⠡⠝";
+"relationship_7" = "⠨⠺⠎⠡ ⠎⠇⠕⠚⠝⠕";
+"relationship_8" = "⠨⠺ ⠁⠅⠞⠊⠺⠝⠕⠍ ⠏⠕⠊⠎⠅⠑";
+"relationship_1_fem" = "⠨⠝⠑ ⠵⠁⠍⠥⠚⠑⠍";
+"relationship_3_fem" = "⠨⠏⠕⠍⠕⠇⠺⠇⠑⠝⠁";
+"relationship_4_fem" = "⠨⠵⠁⠍⠥⠚⠑⠍";
+"relationship_6_fem" = "⠨⠺⠇⠳⠃⠇⠑⠝⠁";
+"relationship_2_prefix" = "⠎";
+"relationship_3_prefix" = "⠎";
+"relationship_4_prefix" = "⠝⠁";
+"relationship_4_prefix_fem" = "⠵⠁";
+"relationship_5_prefix" = "⠎";
+"relationship_6_prefix" = "⠺";
+"relationship_7_prefix" = "⠎";
+"politViews" = "⠨⠏⠕⠇⠊⠞⠲ ⠺⠵⠛⠇⠫⠙⠮";
+"politViews_0" = "⠨⠝⠑ ⠺⠮⠃⠗⠁⠝⠮";
+"politViews_1" = "⠨⠊⠝⠙⠊⠋⠋⠑⠗⠑⠝⠞⠝⠮⠑";
+"politViews_2" = "⠨⠅⠕⠍⠍⠥⠝⠊⠎⠞⠊⠟⠑⠎⠅⠊⠑";
+"politViews_3" = "⠨⠎⠕⠉⠊⠁⠇⠊⠎⠞⠊⠟⠑⠎⠅⠊⠑";
+"politViews_4" = "⠨⠥⠍⠑⠗⠑⠝⠝⠮⠑";
+"politViews_5" = "⠨⠇⠊⠃⠑⠗⠁⠇⠾⠝⠮⠑";
+"politViews_6" = "⠨⠅⠕⠝⠎⠑⠗⠺⠁⠞⠊⠺⠝⠮⠑";
+"politViews_7" = "⠨⠍⠕⠝⠁⠗⠓⠊⠟⠑⠎⠅⠊⠑";
+"politViews_8" = "⠨⠥⠇⠾⠞⠗⠁⠅⠕⠝⠎⠑⠗⠺⠁⠞⠊⠺⠝⠮⠑";
+"politViews_9" = "⠨⠇⠊⠃⠑⠗⠞⠁⠗⠊⠁⠝⠎⠅⠊⠑";
+"contact_information" = "⠨⠅⠕⠝⠞⠁⠅⠞⠝⠁⠫ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠫";
+"email" = "⠨⠪⠇⠑⠅⠞⠗⠕⠝⠝⠁⠫ ⠏⠕⠟⠞⠁";
+"phone" = "⠨⠞⠑⠇⠑⠋⠕⠝";
+"telegram" = "⠨⠞⠑⠇⠑⠛⠗⠁⠍";
+"personal_website" = "⠨⠇⠊⠟⠝⠮⠯ ⠎⠁⠯⠞";
+"city" = "⠨⠛⠕⠗⠕⠙";
+"address" = "⠨⠁⠙⠗⠑⠎";
+"personal_information" = "⠨⠇⠊⠟⠝⠁⠫ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠫";
+"interests" = "⠨⠊⠝⠞⠑⠗⠑⠎⠮";
+"additional" = "⠨⠙⠕⠏⠕⠇⠝⠊⠞⠑⠇⠾⠝⠕";
+"additional_fields_description" = "⠨⠵⠙⠑⠎⠾ ⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠥⠅⠁⠵⠁⠞⠾ ⠙⠕⠏⠕⠇⠝⠊⠞⠑⠇⠾⠝⠥⠳ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠳ ⠕ ⠎⠑⠃⠑⠒ ⠙⠗⠥⠛⠊⠑ ⠊⠝⠞⠑⠗⠑⠎⠮⠂ ⠎⠎⠮⠇⠅⠊ ⠝⠁ ⠙⠗⠥⠛⠊⠑ ⠎⠕⠉⠊⠁⠇⠾⠝⠮⠑ ⠎⠑⠞⠊⠲ ⠨⠍⠁⠅⠎⠊⠍⠥⠍ ⠍⠕⠚⠝⠕ ⠙⠕⠃⠁⠺⠊⠞⠾ ⠙⠕ $1 ⠞⠁⠅⠊⠓ ⠏⠕⠇⠑⠯⠲";
+"additional_field_name" = "⠨⠝⠁⠵⠺⠁⠝⠊⠑";
+"additional_field_text" = "⠨⠞⠑⠅⠎⠞";
+"additional_field_place" = "⠨⠕⠞⠕⠃⠗⠁⠚⠑⠝⠊⠑";
+"additional_field_place_contacts" = "⠨⠺ \"⠅⠕⠝⠞⠁⠅⠞⠁⠓\"";
+"additional_field_place_interests" = "⠨⠺ \"⠊⠝⠞⠑⠗⠑⠎⠁⠓\"";
+
+"favorite_music" = "⠨⠇⠳⠃⠊⠍⠁⠫ ⠍⠥⠵⠮⠅⠁";
+"favorite_films" = "⠨⠇⠳⠃⠊⠍⠮⠑ ⠋⠊⠇⠾⠍⠮";
+"favorite_shows" = "⠨⠇⠳⠃⠊⠍⠮⠑ ⠨⠞⠨⠺⠤⠱⠕⠥";
+"favorite_books" = "⠨⠇⠳⠃⠊⠍⠮⠑ ⠅⠝⠊⠛⠊";
+"favorite_quotes" = "⠨⠇⠳⠃⠊⠍⠮⠑ ⠉⠊⠞⠁⠞⠮";
+"favorite_games" = "⠨⠇⠳⠃⠊⠍⠮⠑ ⠊⠛⠗⠮";
+"custom_field_favorite_performers" = "⠨⠇⠳⠃⠊⠍⠮⠑ ⠊⠎⠏⠕⠇⠝⠊⠞⠑⠇⠊";
+"custom_field_favorite_content_makers" = "⠨⠇⠳⠃⠊⠍⠮⠑ ⠅⠕⠝⠞⠑⠝⠞⠤⠍⠑⠯⠅⠑⠗⠮";
+"custom_field_favorite_anime" = "⠨⠇⠳⠃⠊⠍⠮⠑ ⠁⠝⠊⠍⠑";
+"custom_field_favorite_manga" = "⠨⠇⠳⠃⠊⠍⠁⠫ ⠍⠁⠝⠛⠁";
+"custom_field_favorite_vtubers" = "⠨⠇⠳⠃⠊⠍⠮⠑ ⠺⠊⠞⠥⠃⠑⠗⠮";
+"custom_field_favorite_albums" = "⠨⠇⠳⠃⠊⠍⠮⠑ ⠁⠇⠾⠃⠕⠍⠮";
+
+"information_about" = "⠨⠕ ⠎⠑⠃⠑";
+"updated_at" = "⠨⠕⠃⠝⠕⠺⠇⠑⠝⠕ $1";
+"user_banned" = "⠨⠅ ⠎⠕⠚⠁⠇⠑⠝⠊⠳⠂ ⠝⠁⠍ ⠏⠗⠊⠱⠇⠕⠎⠾ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠞⠾ ⠎⠞⠗⠁⠝⠊⠉⠥ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ <b>$1</b>⠲";
+"user_banned_comment" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠍⠕⠙⠑⠗⠁⠞⠕⠗⠁⠒";
+
+"closed_page" = "⠨⠵⠁⠅⠗⠮⠞⠁⠫ ⠎⠞⠗⠁⠝⠊⠉⠁";
+
+"limited_access_to_page_m" = "$1 ⠕⠛⠗⠁⠝⠊⠟⠊⠇ ⠙⠕⠎⠞⠥⠏ ⠅ ⠎⠺⠕⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠑⠲";
+"limited_access_to_page_f" = "$1 ⠕⠛⠗⠁⠝⠊⠟⠊⠇⠁ ⠙⠕⠎⠞⠥⠏ ⠅ ⠎⠺⠕⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠑⠲";
+
+"you_can_add" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑";
+"add_to_friends_m" = "⠙⠕⠃⠁⠺⠊⠞⠾ ⠑⠛⠕ ⠺ ⠙⠗⠥⠵⠾⠫⠲";
+"add_to_friends_f" = "⠙⠕⠃⠁⠺⠊⠞⠾ ⠑⠡ ⠺ ⠙⠗⠥⠵⠾⠫⠲";
+
+"register_to_access_page_m" = "⠨⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠥⠯⠞⠑⠎⠾⠂ ⠟⠞⠕⠃⠮ ⠏⠕⠇⠥⠟⠊⠞⠾ ⠙⠕⠎⠞⠥⠏ ⠅ ⠑⠛⠕ ⠎⠞⠗⠁⠝⠊⠉⠑⠲";
+"register_to_access_page_f" = "⠨⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠥⠯⠞⠑⠎⠾⠂ ⠟⠞⠕⠃⠮ ⠏⠕⠇⠥⠟⠊⠞⠾ ⠙⠕⠎⠞⠥⠏ ⠅ ⠑⠡ ⠎⠞⠗⠁⠝⠊⠉⠑⠲";
+
+"private_profile_warning" = "⠨⠪⠞⠕⠞ ⠏⠗⠕⠋⠊⠇⠾ ⠵⠁⠅⠗⠮⠞⠮⠯⠂ ⠝⠕ ⠺⠮ ⠊⠍⠑⠑⠞⠑ ⠅ ⠝⠑⠍⠥ ⠙⠕⠎⠞⠥⠏⠂ ⠏⠕⠞⠕⠍⠥ ⠟⠞⠕ ⠺⠮ ⠤ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠲";
+"private_profile_warning_desc" = "⠨⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠥⠺⠁⠚⠁⠯⠞⠑ ⠏⠗⠁⠺⠕ ⠝⠁ ⠇⠊⠟⠝⠥⠳ ⠚⠊⠵⠝⠾ ⠊ ⠝⠑ ⠵⠇⠕⠥⠏⠕⠞⠗⠑⠃⠇⠫⠯⠞⠑ ⠪⠞⠕⠯ ⠺⠕⠵⠍⠕⠚⠝⠕⠎⠞⠾⠳⠲";
+
+"verified_page" = "⠨⠏⠕⠙⠞⠺⠑⠗⠚⠙⠡⠝⠝⠁⠫ ⠎⠞⠗⠁⠝⠊⠉⠁";
+"user_is_blocked" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝";
+"before" = "⠙⠕";
+"forever" = "⠝⠁⠺⠎⠑⠛⠙⠁";
+
+/* Wall */
+
+"feed" = "⠨⠝⠕⠺⠕⠎⠞⠊";
+"post_writes_m" = "⠝⠁⠏⠊⠎⠁⠇";
+"post_writes_f" = "⠝⠁⠏⠊⠎⠁⠇⠁";
+"post_writes_g" = "⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠇⠊";
+"post_deact_m" = "⠥⠙⠁⠇⠊⠇ ⠎⠞⠗⠁⠝⠊⠉⠥ ⠎⠕ ⠎⠇⠕⠺⠁⠍⠊⠒";
+"post_deact_f" = "⠥⠙⠁⠇⠊⠇⠁ ⠎⠞⠗⠁⠝⠊⠉⠥ ⠎⠕ ⠎⠇⠕⠺⠁⠍⠊⠒";
+"post_deact_g" = "⠥⠙⠁⠇⠊⠇⠊ ⠎⠞⠗⠁⠝⠊⠉⠥ ⠎⠕ ⠎⠇⠕⠺⠁⠍⠊⠒";
+"post_deact_silent_m" = "⠍⠕⠇⠟⠁ ⠥⠙⠁⠇⠊⠇ ⠎⠺⠕⠳ ⠎⠞⠗⠁⠝⠊⠉⠥⠲";
+"post_deact_silent_f" = "⠍⠕⠇⠟⠁ ⠥⠙⠁⠇⠊⠇⠁ ⠎⠺⠕⠳ ⠎⠞⠗⠁⠝⠊⠉⠥⠲";
+"post_deact_silent_g" = "⠍⠕⠇⠟⠁ ⠥⠙⠁⠇⠊⠇⠊ ⠎⠺⠕⠳ ⠎⠞⠗⠁⠝⠊⠉⠥⠲";
+"post_on_your_wall" = "⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠑⠝⠑";
+"post_on_group_wall" = "⠺ $1";
+"post_on_user_wall" = "⠝⠁ ⠎⠞⠑⠝⠑ $1";
+"wall" = "⠨⠎⠞⠑⠝⠁";
+"post" = "⠨⠵⠁⠏⠊⠎⠾";
+"write" = "⠨⠝⠁⠏⠊⠎⠁⠞⠾";
+"publish" = "⠨⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠞⠾";
+"delete" = "⠨⠥⠙⠁⠇⠊⠞⠾";
+"close_post_comments" = "⠨⠵⠁⠅⠗⠮⠞⠾ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊";
+"open_post_comments" = "⠨⠺⠑⠗⠝⠥⠞⠾ ⠅⠕⠍⠍⠑⠝⠞⠊⠗⠕⠺⠁⠝⠊⠑";
+"comments" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊";
+"share" = "⠨⠏⠕⠙⠑⠇⠊⠞⠾⠎⠫";
+"pin" = "⠨⠵⠁⠅⠗⠑⠏⠊⠞⠾";
+"unpin" = "⠨⠕⠞⠅⠗⠑⠏⠊⠞⠾";
+"pinned" = "⠵⠁⠅⠗⠑⠏⠇⠑⠝⠕";
+"comments_tip" = "⠨⠃⠥⠙⠾⠞⠑ ⠏⠑⠗⠺⠮⠍⠂ ⠅⠞⠕ ⠕⠎⠞⠁⠺⠊⠞ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯⠖";
+"your_comment" = "⠨⠺⠁⠱ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯";
+"auditory" = "⠨⠁⠥⠙⠊⠞⠕⠗⠊⠫";
+"in_wall" = "⠝⠁ ⠎⠞⠑⠝⠥";
+"in_group" = "⠺ ⠛⠗⠥⠏⠏⠥";
+"in_chat" = "⠺ ⠏⠑⠗⠑⠏⠊⠎⠅⠥";
+"shown" = "⠨⠏⠕⠅⠁⠵⠁⠝⠕";
+"x_out_of" = "$1 ⠊⠵";
+"wall_zero" = "⠝⠑⠞ ⠵⠁⠏⠊⠎⠑⠯";
+"wall_one" = "$1 ⠵⠁⠏⠊⠎⠾";
+"wall_few" = "$1 ⠵⠁⠏⠊⠎⠊";
+"wall_many" = "$1 ⠵⠁⠏⠊⠎⠑⠯";
+"wall_other" = "$1 ⠵⠁⠏⠊⠎⠑⠯";
+"archived_posts" = "⠨⠁⠗⠓⠊⠺ ⠵⠁⠏⠊⠎⠑⠯";
+"archive_banner_title" = "⠨⠪⠞⠕ ⠁⠗⠓⠊⠺ ⠵⠁⠏⠊⠎⠑⠯";
+"archive_banner_desc" = "⠨⠵⠙⠑⠎⠾ ⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠎⠕⠓⠗⠁⠝⠫⠞⠾ ⠎⠺⠕⠊ ⠇⠳⠃⠊⠍⠮⠑ ⠵⠁⠏⠊⠎⠊ ⠎⠕ ⠎⠞⠑⠝⠮ ⠺ ⠁⠗⠓⠊⠺ ⠙⠇⠫ ⠊⠎⠞⠕⠗⠊⠊ ⠊ ⠏⠗⠕⠟⠊⠓ ⠺⠕⠎⠏⠕⠍⠊⠝⠁⠝⠊⠯⠲ ⠨⠁⠗⠓⠊⠺ ⠵⠁⠏⠊⠎⠑⠯ ⠺⠊⠙⠊⠞⠑ ⠞⠕⠇⠾⠅⠕ ⠨⠺⠮⠲";
+"archive_action" = "⠨⠁⠗⠓⠊⠺⠊⠗⠕⠺⠁⠞⠾";
+"unarchive_action" = "⠨⠗⠁⠵⠁⠗⠓⠊⠺⠊⠗⠕⠺⠁⠞⠾";
+"post_deleted" = "⠨⠵⠁⠏⠊⠎⠾ ⠥⠙⠁⠇⠑⠝⠁";
+"archive_all_years" = "⠨⠺⠎⠑ ⠛⠕⠙⠮";
+"archive_more" = "⠨⠑⠭⠡";
+"archive_more_year" = "⠨⠑⠭⠡⠒ $1";
+"archive_all_posts_from_year" = "⠨⠁⠗⠓⠊⠺⠊⠗⠕⠺⠁⠞⠾ ⠺⠎⠑ ⠵⠁⠏⠊⠎⠊ ⠵⠁ $1";
+"restore_all_posts_from_year" = "⠨⠗⠁⠵⠁⠗⠓⠊⠺⠊⠗⠕⠺⠁⠞⠾ ⠺⠎⠑ ⠵⠁⠏⠊⠎⠊ ⠵⠁ $1";
+"archive_all_posts" = "⠨⠁⠗⠓⠊⠺⠊⠗⠕⠺⠁⠞⠾ ⠺⠎⠑ ⠵⠁⠏⠊⠎⠊ ⠉⠑⠇⠊⠅⠕⠍";
+"archive_confirm_year" = "⠨⠁⠗⠓⠊⠺⠊⠗⠕⠺⠁⠞⠾ ⠺⠎⠑ ⠵⠁⠏⠊⠎⠊⠂ ⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠝⠝⠮⠑ ⠺ $1 ⠛⠕⠙⠥⠢";
+"restore_confirm_year" = "⠨⠗⠁⠵⠁⠗⠓⠊⠺⠊⠗⠕⠺⠁⠞⠾ ⠺⠎⠑ ⠵⠁⠏⠊⠎⠊⠂ ⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠝⠝⠮⠑ ⠺ $1 ⠛⠕⠙⠥⠢";
+"archive_confirm_all" = "⠨⠁⠗⠓⠊⠺⠊⠗⠕⠺⠁⠞⠾ ⠺⠎⠑ ⠵⠁⠏⠊⠎⠊ ⠝⠁ ⠪⠞⠕⠯ ⠎⠞⠑⠝⠑⠢";
+"archive_invalid_action" = "⠨⠝⠑⠅⠕⠗⠗⠑⠅⠞⠝⠕⠑ ⠙⠑⠯⠎⠞⠺⠊⠑ ⠎ ⠁⠗⠓⠊⠺⠕⠍ ⠵⠁⠏⠊⠎⠑⠯⠲";
+"publish_post" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠵⠁⠏⠊⠎⠾";
+"view_other_comments" = "⠨⠏⠕⠎⠍⠕⠞⠗⠑⠞⠾ ⠕⠎⠞⠁⠇⠾⠝⠮⠑ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊";
+"no_comments" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊ ⠕⠞⠎⠥⠞⠎⠞⠺⠥⠳⠞";
+"my_news" = "⠨⠍⠕⠊ ⠝⠕⠺⠕⠎⠞⠊";
+"all_news" = "⠨⠺⠎⠑ ⠝⠕⠺⠕⠎⠞⠊";
+"posts_per_page" = "⠨⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕ ⠵⠁⠏⠊⠎⠑⠯ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠑";
+"show_ignored_sources" = "⠨⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾ ⠊⠛⠝⠕⠗⠊⠗⠥⠑⠍⠮⠑ ⠊⠎⠞⠕⠟⠝⠊⠅⠊";
+"with_alien_wall_posts" = "⠨⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾ ⠏⠕⠎⠞⠮ ⠝⠁ ⠟⠥⠚⠊⠓ ⠎⠞⠑⠝⠁⠓";
+"auto_scroll" = "⠨⠁⠺⠞⠕⠍⠁⠞⠊⠟⠑⠎⠅⠁⠫ ⠏⠗⠕⠅⠗⠥⠞⠅⠁";
+"ajax_routing" = "⠨⠁⠨⠚⠨⠁⠨⠭⠤⠏⠑⠗⠑⠓⠕⠙⠮";
+"attachment" = "⠨⠺⠇⠕⠚⠑⠝⠊⠑";
+"post_as_group" = "⠨⠕⠞ ⠊⠍⠑⠝⠊ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁";
+"comment_as_group" = "⠨⠕⠞ ⠊⠍⠑⠝⠊ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁";
+
+"add_source" = "⠨⠙⠕⠃⠁⠺⠇⠑⠝⠊⠑ ⠊⠎⠞⠕⠟⠝⠊⠅⠁";
+"set_source" = "⠨⠥⠅⠁⠵⠁⠞⠾ ⠊⠎⠞⠕⠟⠝⠊⠅";
+"source" = "⠨⠊⠎⠞⠕⠟⠝⠊⠅";
+"set_source_tip" = "⠨⠑⠎⠇⠊ ⠺⠮ ⠊⠎⠏⠕⠇⠾⠵⠥⠑⠞⠑ ⠍⠁⠞⠑⠗⠊⠁⠇⠮ ⠙⠗⠥⠛⠊⠓ ⠁⠺⠞⠕⠗⠕⠺⠂ ⠺⠁⠚⠝⠕ ⠥⠅⠁⠵⠮⠺⠁⠞⠾ ⠎⠎⠮⠇⠅⠥ ⠝⠁ ⠕⠗⠊⠛⠊⠝⠁⠇⠲<br>⠨⠎⠙⠑⠇⠁⠞⠾ ⠪⠞⠕ ⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠝⠊⠚⠑⠲";
+
+"add_signature" = "⠨⠏⠕⠙⠏⠊⠎⠾ ⠁⠺⠞⠕⠗⠁";
+"contains_nsfw" = "⠨⠎⠕⠙⠑⠗⠚⠊⠞ ⠨⠝⠨⠎⠨⠋⠨⠺⠤⠅⠕⠝⠞⠑⠝⠞";
+"nsfw_warning" = "⠨⠙⠁⠝⠝⠮⠯ ⠏⠕⠎⠞ ⠍⠕⠚⠑⠞ ⠎⠕⠙⠑⠗⠚⠁⠞⠾ ⠼⠁⠓+ ⠅⠕⠝⠞⠑⠝⠞";
+"report" = "⠨⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫";
+"attach" = "⠨⠏⠗⠊⠅⠗⠑⠏⠊⠞⠾";
+"detach" = "⠨⠕⠞⠅⠗⠑⠏⠊⠞⠾";
+"attach_photo" = "⠨⠏⠗⠊⠅⠗⠑⠏⠊⠞⠾ ⠋⠕⠞⠕";
+"attach_video" = "⠨⠏⠗⠊⠅⠗⠑⠏⠊⠞⠾ ⠺⠊⠙⠑⠕";
+"attach_geotag" = "⠨⠏⠗⠊⠅⠗⠑⠏⠊⠞⠾ ⠛⠑⠕⠍⠑⠞⠅⠥";
+"draw_graffiti" = "⠨⠝⠁⠗⠊⠎⠕⠺⠁⠞⠾ ⠛⠗⠁⠋⠋⠊⠞⠊";
+"no_posts_abstract" = "⠨⠵⠙⠑⠎⠾ ⠝⠊⠅⠞⠕ ⠝⠊⠟⠑⠛⠕ ⠝⠑ ⠝⠁⠏⠊⠎⠁⠇⠲⠲⠲ ⠨⠏⠕⠅⠁⠲";
+"attach_no_longer_available" = "⠨⠪⠞⠕ ⠺⠇⠕⠚⠑⠝⠊⠑ ⠃⠕⠇⠾⠱⠑ ⠝⠑⠙⠕⠎⠞⠥⠏⠝⠕⠲";
+"open_post" = "⠨⠕⠞⠅⠗⠮⠞⠾ ⠵⠁⠏⠊⠎⠾";
+"version_incompatibility" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠕⠞⠕⠃⠗⠁⠵⠊⠞⠾ ⠪⠞⠕ ⠺⠇⠕⠚⠑⠝⠊⠑⠲";
+"graffiti" = "⠨⠛⠗⠁⠋⠋⠊⠞⠊";
+"reply" = "⠨⠕⠞⠺⠑⠞⠊⠞⠾";
+"in_reply" = "⠺ ⠕⠞⠺⠑⠞";
+"reply_to_comment" = "⠨⠕⠞⠺⠑⠞ ⠝⠁ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯";
+"post_is_ad" = "⠨⠪⠞⠕⠞ ⠏⠕⠎⠞ ⠃⠮⠇ ⠗⠁⠵⠍⠑⠭⠡⠝ ⠵⠁ ⠺⠵⠫⠞⠅⠥⠲";
+"edited_short" = "⠗⠑⠙⠲";
+
+"feed_settings" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊ ⠇⠑⠝⠞⠮";
+"ignored_sources" = "⠨⠊⠛⠝⠕⠗⠊⠗⠥⠑⠍⠮⠑ ⠊⠎⠞⠕⠟⠝⠊⠅⠊";
+"ignore_user" = "⠨⠊⠛⠝⠕⠗⠊⠗⠕⠺⠁⠞⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"unignore_user" = "⠨⠝⠑ ⠊⠛⠝⠕⠗⠊⠗⠕⠺⠁⠞⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+
+"ignore_club" = "⠨⠊⠛⠝⠕⠗⠊⠗⠕⠺⠁⠞⠾ ⠛⠗⠥⠏⠏⠥";
+"unignore_club" = "⠨⠝⠑ ⠊⠛⠝⠕⠗⠊⠗⠕⠺⠁⠞⠾ ⠛⠗⠥⠏⠏⠥";
+"no_ignores_count" = "⠨⠊⠛⠝⠕⠗⠊⠗⠥⠑⠍⠮⠓ ⠊⠎⠞⠕⠟⠝⠊⠅⠕⠺ ⠝⠑⠞⠲";
+"stop_ignore" = "⠨⠝⠑ ⠊⠛⠝⠕⠗⠊⠗⠕⠺⠁⠞⠾";
+"start_from_page" = "⠨⠝⠁⠟⠊⠝⠁⠞⠾ ⠎⠕ ⠎⠞⠗⠁⠝⠊⠉⠮";
+
+"all_posts" = "⠨⠺⠎⠑ ⠵⠁⠏⠊⠎⠊";
+"users_posts" = "⠨⠵⠁⠏⠊⠎⠊ $1";
+"clubs_posts" = "⠨⠵⠁⠏⠊⠎⠊ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁";
+"others_posts" = "⠨⠟⠥⠚⠊⠑ ⠵⠁⠏⠊⠎⠊";
+"show_more" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠃⠕⠇⠾⠱⠑";
+"show_less" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠍⠑⠝⠾⠱⠑";
+"has_repost" = "⠨⠎⠕⠙⠑⠗⠚⠊⠞ ⠗⠑⠏⠕⠎⠞";
+"read_in_rss" = "⠨⠟⠊⠞⠁⠞⠾ ⠺ ⠨⠗⠨⠎⠨⠎";
+
+"likers_list" = "⠨⠎⠏⠊⠎⠕⠅ ⠇⠁⠯⠅⠝⠥⠺⠱⠊⠓";
+"liked_verb" = "⠨⠏⠕⠝⠗⠁⠺⠊⠇⠕⠎⠾";
+
+"liked_by_x_people_one" = "⠨⠏⠕⠝⠗⠁⠺⠊⠇⠕⠎⠾ $1 ⠟⠑⠇⠕⠺⠑⠅⠥";
+"liked_by_x_people_few" = "⠨⠏⠕⠝⠗⠁⠺⠊⠇⠕⠎⠾ $1 ⠇⠳⠙⠫⠍";
+"liked_by_x_people_many" = "⠨⠏⠕⠝⠗⠁⠺⠊⠇⠕⠎⠾ $1 ⠇⠳⠙⠫⠍";
+"liked_by_x_people_other" = "⠨⠏⠕⠝⠗⠁⠺⠊⠇⠕⠎⠾ $1 ⠇⠳⠙⠫⠍";
+"liked_by_x_people_zero" = "⠨⠝⠊⠅⠕⠍⠥ ⠝⠑ ⠏⠕⠝⠗⠁⠺⠊⠇⠕⠎⠾";
+
+"geo_place" = "⠨⠍⠑⠎⠞⠕";
+"geotag" = "⠨⠛⠑⠕⠇⠕⠅⠁⠉⠊⠫";
+"nearest_posts" = "⠨⠃⠇⠊⠚⠁⠯⠱⠊⠑ ⠏⠕⠎⠞⠮";
+"Latitude" = "⠨⠱⠊⠗⠕⠞⠁";
+"longitude" = "⠨⠙⠕⠇⠛⠕⠞⠁";
+"name_of_the_place" = "⠨⠝⠁⠵⠺⠁⠝⠊⠑ ⠍⠑⠎⠞⠁";
+"no_nearest_posts" = "⠨⠝⠑⠞ ⠃⠇⠊⠚⠁⠯⠱⠊⠓ ⠏⠕⠎⠞⠕⠺";
+"shown_last_nearest_posts" = "⠨⠏⠕⠅⠁⠵⠁⠝⠮ ⠏⠕⠎⠇⠑⠙⠝⠊⠑ $1 ⠏⠕⠎⠞⠕⠺ ⠵⠁ ⠍⠑⠎⠫⠉";
+
+"change_geo_name" = "⠨⠊⠵⠍⠑⠝⠊⠞⠾ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠞⠕⠟⠅⠊";
+"change_geo_name_new" = "⠨⠝⠕⠺⠕⠑ ⠝⠁⠵⠺⠁⠝⠊⠑";
+
+"pin_confirmation" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠵⠁⠅⠗⠑⠏⠊⠞⠾ ⠪⠞⠥ ⠵⠁⠏⠊⠎⠾⠢";
+"pin_confirmation_2" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠵⠁⠅⠗⠑⠏⠊⠞⠾ ⠪⠞⠥ ⠵⠁⠏⠊⠎⠾⠢ ⠨⠞⠑⠅⠥⠭⠁⠫ ⠵⠁⠏⠊⠎⠾ ⠃⠥⠙⠑⠞ ⠕⠞⠅⠗⠑⠏⠇⠑⠝⠁⠲";
+"unpin_confirmation" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠕⠞⠅⠗⠑⠏⠊⠞⠾ ⠪⠞⠥ ⠵⠁⠏⠊⠎⠾⠢";
+"post_is_deleted" = "⠨⠵⠁⠏⠊⠎⠾ ⠃⠮⠇⠁ ⠥⠙⠁⠇⠑⠝⠁⠲";
+"comment_from_page_is_deleted" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠃⠮⠇ ⠥⠙⠁⠇⠡⠝⠲";
+
+/* Friends */
+
+"friends" = "⠨⠙⠗⠥⠵⠾⠫";
+"followers" = "⠨⠏⠕⠙⠏⠊⠎⠟⠊⠅⠊";
+"follower" = "⠨⠏⠕⠙⠏⠊⠎⠟⠊⠅";
+"friends_add" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠺ ⠙⠗⠥⠵⠾⠫";
+"friends_delete" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠊⠵ ⠙⠗⠥⠵⠑⠯";
+"friends_reject" = "⠨⠕⠞⠍⠑⠝⠊⠞⠾ ⠵⠁⠫⠺⠅⠥";
+"friends_accept" = "⠨⠏⠗⠊⠝⠫⠞⠾ ⠵⠁⠫⠺⠅⠥";
+"friends_leave_in_flw" = "⠨⠕⠎⠞⠁⠺⠊⠞⠾ ⠺ ⠏⠕⠙⠏⠊⠎⠟⠊⠅⠁⠓";
+"friends_add_msg" = "⠨⠞⠑⠏⠑⠗⠾ ⠺⠮ ⠙⠗⠥⠵⠾⠫⠲";
+"friends_rej_msg" = "⠨⠺⠮ ⠕⠎⠞⠁⠺⠊⠇⠊ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠺ ⠏⠕⠙⠏⠊⠎⠟⠊⠅⠁⠓⠲";
+"friends_rem_msg" = "⠨⠺⠮ ⠥⠙⠁⠇⠊⠇⠊ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠊⠵ ⠎⠏⠊⠎⠅⠁ ⠎⠺⠕⠊⠓ ⠙⠗⠥⠵⠑⠯⠲";
+"send_message" = "⠨⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"incoming_req" = "⠨⠺⠓⠕⠙⠫⠭⠊⠑";
+"outcoming_req" = "⠨⠊⠎⠓⠕⠙⠫⠭⠊⠑";
+"req" = "⠨⠵⠁⠫⠺⠅⠊";
+"friends_online" = "⠨⠙⠗⠥⠵⠾⠫ ⠕⠝⠇⠁⠯⠝";
+"friends_common" = "⠨⠕⠃⠭⠊⠑ ⠙⠗⠥⠵⠾⠫";
+"friends_recommended" = "⠨⠙⠗⠥⠵⠾⠫ ⠙⠗⠥⠵⠑⠯";
+"all_friends" = "⠨⠺⠎⠑ ⠙⠗⠥⠵⠾⠫";
+"req_zero" = "⠨⠝⠑ ⠝⠁⠯⠙⠑⠝⠕ ⠝⠊ ⠕⠙⠝⠕⠯ ⠵⠁⠫⠺⠅⠊⠲⠲⠲";
+"req_one" = "⠨⠝⠁⠯⠙⠑⠝⠁ $1 ⠵⠁⠫⠺⠅⠁";
+"req_few" = "⠨⠝⠁⠯⠙⠑⠝⠕ $1 ⠵⠁⠫⠺⠅⠊";
+"req_many" = "⠨⠝⠁⠯⠙⠑⠝⠕ $1 ⠵⠁⠫⠺⠅⠊";
+"req_other" = "⠨⠝⠁⠯⠙⠑⠝⠕ $1 ⠵⠁⠫⠺⠕⠅";
+"friends_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠛⠕ ⠙⠗⠥⠛⠁";
+"friends_one" = "$1 ⠙⠗⠥⠛";
+"friends_few" = "$1 ⠙⠗⠥⠛⠁";
+"friends_many" = "$1 ⠙⠗⠥⠵⠑⠯";
+"friends_other" = "$1 ⠙⠗⠥⠵⠑⠯";
+"friends_online_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠛⠕ ⠙⠗⠥⠛⠁ ⠕⠝⠇⠁⠯⠝";
+"friends_online_one" = "$1 ⠙⠗⠥⠛ ⠕⠝⠇⠁⠯⠝";
+"friends_online_few" = "$1 ⠙⠗⠥⠛⠁ ⠕⠝⠇⠁⠯⠝";
+"friends_online_many" = "$1 ⠙⠗⠥⠵⠑⠯ ⠕⠝⠇⠁⠯⠝";
+"friends_online_other" = "$1 ⠙⠗⠥⠵⠑⠯ ⠕⠝⠇⠁⠯⠝";
+"friends_common_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠛⠕ ⠕⠃⠭⠑⠛⠕ ⠙⠗⠥⠛⠁";
+"friends_common_one" = "$1 ⠕⠃⠭⠊⠯ ⠙⠗⠥⠛";
+"friends_common_few" = "$1 ⠕⠃⠭⠊⠓ ⠙⠗⠥⠛⠁";
+"friends_common_many" = "$1 ⠕⠃⠭⠊⠓ ⠙⠗⠥⠵⠑⠯";
+"friends_common_other" = "$1 ⠕⠃⠭⠊⠓ ⠙⠗⠥⠵⠑⠯";
+"friends_list_zero" = "⠨⠥ ⠨⠺⠁⠎ ⠏⠕⠅⠁ ⠝⠑⠞ ⠙⠗⠥⠵⠑⠯";
+"friends_list_one" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠗⠥⠛";
+"friends_list_few" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠗⠥⠛⠁";
+"friends_list_many" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠗⠥⠵⠑⠯";
+"friends_list_other" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠗⠥⠵⠑⠯";
+"followers_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠛⠕ ⠏⠕⠙⠏⠊⠎⠟⠊⠅⠁";
+"followers_one" = "$1 ⠏⠕⠙⠏⠊⠎⠟⠊⠅";
+"followers_few" = "$1 ⠏⠕⠙⠏⠊⠎⠟⠊⠅⠁";
+"followers_many" = "$1 ⠏⠕⠙⠏⠊⠎⠟⠊⠅⠕⠺";
+"followers_other" = "$1 ⠏⠕⠙⠏⠊⠎⠟⠊⠅⠕⠺";
+"subscriptions_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠯ ⠏⠕⠙⠏⠊⠎⠅⠊";
+"subscriptions_one" = "$1 ⠏⠕⠙⠏⠊⠎⠅⠁";
+"subscriptions_few" = "$1 ⠏⠕⠙⠏⠊⠎⠅⠊";
+"subscriptions_many" = "$1 ⠏⠕⠙⠏⠊⠎⠕⠅";
+"subscriptions_other" = "$1 ⠏⠕⠙⠏⠊⠎⠕⠅";
+"friends_list_online_zero" = "⠨⠥ ⠨⠺⠁⠎ ⠏⠕⠅⠁ ⠝⠑⠞ ⠙⠗⠥⠵⠑⠯ ⠕⠝⠇⠁⠯⠝";
+"friends_list_online_one" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠗⠥⠛ ⠕⠝⠇⠁⠯⠝";
+"friends_list_online_few" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠗⠥⠛⠁ ⠕⠝⠇⠁⠯⠝";
+"friends_list_online_many" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠗⠥⠵⠑⠯ ⠕⠝⠇⠁⠯⠝";
+"friends_list_online_other" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠗⠥⠵⠑⠯ ⠕⠝⠇⠁⠯⠝";
+"friends_list_common_zero" = "⠨⠥ ⠨⠺⠁⠎ ⠏⠕⠅⠁ ⠝⠑⠞ ⠕⠃⠭⠊⠓ ⠙⠗⠥⠵⠑⠯";
+"friends_list_common_one" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠕⠃⠭⠊⠯ ⠙⠗⠥⠛";
+"friends_list_common_few" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠕⠃⠭⠊⠓ ⠙⠗⠥⠛⠁";
+"friends_list_common_many" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠕⠃⠭⠊⠓ ⠙⠗⠥⠵⠑⠯";
+"friends_list_common_other" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠕⠃⠭⠊⠓ ⠙⠗⠥⠵⠑⠯";
+
+/* Group */
+
+"group" = "⠨⠎⠕⠕⠃⠭⠑⠎⠞⠺⠕";
+"name_group" = "⠨⠝⠁⠵⠺⠁⠝⠊⠑";
+"subscribe" = "⠨⠏⠕⠙⠏⠊⠎⠁⠞⠾⠎⠫";
+"unsubscribe" = "⠨⠕⠞⠏⠊⠎⠁⠞⠾⠎⠫";
+"subscriptions" = "⠨⠏⠕⠙⠏⠊⠎⠅⠊";
+"join_community" = "⠨⠺⠎⠞⠥⠏⠊⠞⠾ ⠺ ⠛⠗⠥⠏⠏⠥";
+"leave_community" = "⠨⠺⠮⠯⠞⠊ ⠊⠵ ⠛⠗⠥⠏⠏⠮";
+"clubs_sumbit_request" = "⠨⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠵⠁⠫⠺⠅⠥";
+"clubs_cancel_request" = "⠨⠕⠞⠍⠑⠝⠊⠞⠾ ⠵⠁⠫⠺⠅⠥";
+"check_community" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗ ⠛⠗⠥⠏⠏⠮";
+"view_group_messages" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"add_to_list_event" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠺ ⠎⠏⠊⠎⠕⠅";
+"ill_come_to_meeting" = "⠨⠫ ⠏⠗⠊⠙⠥";
+"i_might_come_to_meeting" = "⠨⠺⠕⠵⠍⠕⠚⠝⠕ ⠏⠗⠊⠙⠥";
+"ill_not_come_to_meeting" = "⠨⠫ ⠝⠑ ⠏⠗⠊⠙⠥";
+"event_comers" = "⠨⠞⠕⠟⠝⠕ ⠏⠗⠊⠙⠥⠞";
+"event_potential_comers" = "⠨⠺⠕⠵⠍⠕⠚⠝⠕ ⠏⠗⠊⠙⠥⠞";
+"min_6_community" = "⠨⠝⠁⠵⠺⠁⠝⠊⠑ ⠙⠕⠇⠚⠝⠕ ⠃⠮⠞⠾ ⠝⠑ ⠍⠑⠝⠑⠑ ⠼⠋ ⠎⠊⠍⠺⠕⠇⠕⠺";
+"participants" = "⠨⠥⠟⠁⠎⠞⠝⠊⠅⠊";
+"groups" = "⠨⠛⠗⠥⠏⠏⠮";
+"meetings" = "⠨⠺⠎⠞⠗⠑⠟⠊";
+"create_group" = "⠨⠎⠕⠵⠙⠁⠞⠾ ⠛⠗⠥⠏⠏⠥";
+"create_event" = "⠨⠎⠕⠵⠙⠁⠞⠾ ⠺⠎⠞⠗⠑⠟⠥";
+"group_managers" = "⠨⠗⠥⠅⠕⠺⠕⠙⠎⠞⠺⠕";
+"group_type" = "⠨⠞⠊⠏ ⠛⠗⠥⠏⠏⠮";
+"group_type_open" = "⠨⠪⠞⠕ ⠕⠞⠅⠗⠮⠞⠁⠫ ⠛⠗⠥⠏⠏⠁⠲ ⠨⠺ ⠝⠑⠡ ⠍⠕⠚⠑⠞ ⠺⠎⠞⠥⠏⠊⠞⠾ ⠇⠳⠃⠕⠯ ⠚⠑⠇⠁⠳⠭⠊⠯⠲";
+"group_type_closed" = "⠨⠪⠞⠕ ⠵⠁⠅⠗⠮⠞⠁⠫ ⠛⠗⠥⠏⠏⠁⠲ ⠨⠙⠇⠫ ⠺⠎⠞⠥⠏⠇⠑⠝⠊⠫ ⠝⠑⠕⠃⠓⠕⠙⠊⠍⠕ ⠏⠕⠙⠁⠺⠁⠞⠾ ⠵⠁⠫⠺⠅⠥⠲";
+"group_type_open_title" = "⠨⠕⠞⠅⠗⠮⠞⠁⠫";
+"group_type_closed_title" = "⠨⠵⠁⠅⠗⠮⠞⠁⠫";
+"event_type" = "⠨⠞⠊⠏ ⠺⠎⠞⠗⠑⠟⠊";
+"event_type_open" = "⠨⠪⠞⠕ ⠕⠞⠅⠗⠮⠞⠁⠫ ⠺⠎⠞⠗⠑⠟⠁⠲ ⠨⠺ ⠝⠑⠯ ⠍⠕⠚⠑⠞ ⠏⠕⠥⠟⠁⠺⠎⠞⠺⠕⠺⠁⠞⠾ ⠇⠳⠃⠕⠯ ⠚⠑⠇⠁⠳⠭⠊⠯⠲";
+"event_type_closed" = "⠨⠪⠞⠕ ⠵⠁⠅⠗⠮⠞⠁⠫ ⠺⠎⠞⠗⠑⠟⠁⠲ ⠨⠙⠇⠫ ⠺⠎⠞⠥⠏⠇⠑⠝⠊⠫ ⠨⠺⠮ ⠙⠕⠇⠚⠝⠮ ⠏⠕⠇⠥⠟⠊⠞⠾ ⠏⠗⠊⠛⠇⠁⠱⠑⠝⠊⠑⠲";
+"creator" = "⠨⠎⠕⠵⠙⠁⠞⠑⠇⠾";
+"administrators" = "⠨⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠮";
+"event_host" = "⠨⠕⠗⠛⠁⠝⠊⠵⠁⠞⠕⠗";
+"add_to_left_menu" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠺ ⠇⠑⠺⠕⠑ ⠍⠑⠝⠳";
+"remove_from_left_menu" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠊⠵ ⠇⠑⠺⠕⠛⠕ ⠍⠑⠝⠳";
+"all_followers" = "⠨⠺⠎⠑ ⠏⠕⠙⠏⠊⠎⠟⠊⠅⠊";
+"only_administrators" = "⠨⠞⠕⠇⠾⠅⠕ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠮";
+"website" = "⠨⠎⠁⠯⠞";
+"location" = "⠨⠍⠑⠎⠞⠕⠏⠕⠇⠕⠚⠑⠝⠊⠑";
+"managed" = "⠨⠥⠏⠗⠁⠺⠇⠫⠑⠍⠮⠑";
+"size" = "⠨⠗⠁⠵⠍⠑⠗";
+"administrators_one" = "$1 ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗";
+"administrators_few" = "$1 ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁";
+"administrators_other" = "$1 ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠺";
+"role" = "⠨⠗⠕⠇⠾";
+"administrator" = "⠨⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗";
+"promote_to_admin" = "⠨⠏⠕⠺⠮⠎⠊⠞⠾ ⠙⠕ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁";
+"promote_to_owner" = "⠨⠝⠁⠵⠝⠁⠟⠊⠞⠾ ⠺⠇⠁⠙⠑⠇⠾⠉⠑⠍";
+"devote" = "⠨⠗⠁⠵⠚⠁⠇⠕⠺⠁⠞⠾";
+"set_comment" = "⠨⠊⠵⠍⠑⠝⠊⠞⠾ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯";
+"hidden_yes" = "⠨⠎⠅⠗⠮⠞⠒ ⠨⠙⠁";
+"hidden_no" = "⠨⠎⠅⠗⠮⠞⠒ ⠨⠝⠑⠞";
+"event_start_date" = "⠨⠝⠁⠟⠁⠇⠕";
+"event_finish_date" = "⠨⠕⠅⠕⠝⠟⠁⠝⠊⠑";
+"event_enable_finish_date" = "⠨⠥⠅⠁⠵⠁⠞⠾ ⠙⠁⠞⠥ ⠕⠅⠕⠝⠟⠁⠝⠊⠫";
+
+"group_allow_post_for_everyone" = "⠨⠕⠞⠅⠗⠮⠞⠁⠫";
+"group_limited_post" = "⠨⠏⠗⠑⠙⠇⠕⠚⠅⠁";
+"group_closed_post" = "⠨⠵⠁⠅⠗⠮⠞⠁⠫";
+"suggest_new" = "⠨⠏⠗⠑⠙⠇⠕⠚⠊⠞⠾ ⠝⠕⠺⠕⠎⠞⠾";
+"suggested_by_you_zero" = "$1 ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠓ ⠺⠁⠍⠊ ⠵⠁⠏⠊⠎⠑⠯";
+"suggested_by_you_one" = "$1 ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠁⠫ ⠺⠁⠍⠊ ⠵⠁⠏⠊⠎⠾";
+"suggested_by_you_few" = "$1 ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠑ ⠺⠁⠍⠊ ⠵⠁⠏⠊⠎⠊";
+"suggested_by_you_many" = "$1 ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠓ ⠺⠁⠍⠊ ⠵⠁⠏⠊⠎⠑⠯";
+"suggested_by_you_other" = "$1 ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠓ ⠺⠁⠍⠊ ⠵⠁⠏⠊⠎⠑⠯";
+
+"suggested_by_everyone_zero" = "$1 ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠓ ⠵⠁⠏⠊⠎⠑⠯";
+"suggested_by_everyone_one" = "$1 ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠁⠫ ⠵⠁⠏⠊⠎⠾";
+"suggested_by_everyone_few" = "$1 ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠑ ⠵⠁⠏⠊⠎⠊";
+"suggested_by_everyone_many" = "$1 ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠓ ⠵⠁⠏⠊⠎⠑⠯";
+"suggested_by_everyone_other" = "$1 ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠓ ⠵⠁⠏⠊⠎⠑⠯";
+
+"group_hide_from_global_feed" = "⠨⠝⠑ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾ ⠏⠥⠃⠇⠊⠅⠁⠉⠊⠊ ⠺ ⠛⠇⠕⠃⠁⠇⠾⠝⠕⠯ ⠇⠑⠝⠞⠑";
+"suggested_posts_by_you" = "⠨⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠑ ⠺⠁⠍⠊ ⠵⠁⠏⠊⠎⠊";
+"suggested_posts_by_everyone" = "⠨⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠑ ⠵⠁⠏⠊⠎⠊";
+"suggested" = "⠨⠏⠗⠑⠙⠇⠕⠚⠑⠝⠕";
+"suggested_posts_everyone" = "⠨⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠑ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫⠍⠊ ⠵⠁⠏⠊⠎⠊";
+"no_suggested_posts_by_you" = "⠨⠺⠮ ⠑⠭⠡ ⠝⠑ ⠏⠗⠑⠙⠇⠁⠛⠁⠇⠊ ⠵⠁⠏⠊⠎⠑⠯ ⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥⠲";
+"no_suggested_posts_by_people" = "⠨⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥ ⠑⠭⠡ ⠝⠑ ⠏⠗⠑⠙⠇⠁⠛⠁⠇⠊ ⠵⠁⠏⠊⠎⠑⠯⠲";
+
+"publish_suggested" = "⠨⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠞⠾ ⠵⠁⠏⠊⠎⠾";
+"decline_suggested" = "⠨⠕⠞⠅⠇⠕⠝⠊⠞⠾";
+
+"error_loading_suggest" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠕⠙⠛⠗⠥⠵⠊⠞⠾ ⠝⠕⠺⠮⠑ ⠏⠕⠎⠞⠮";
+
+"publishing_suggested_post" = "⠨⠏⠥⠃⠇⠊⠅⠁⠉⠊⠫ ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠕⠯ ⠵⠁⠏⠊⠎⠊";
+"suggested_posts_in_group_zero" = "⠨⠺⠮ ⠏⠕⠎⠍⠕⠞⠗⠑⠇⠊ ⠺⠎⠳ ⠏⠗⠑⠙⠇⠕⠚⠅⠥⠂ ⠏⠕⠵⠙⠗⠁⠺⠇⠫⠳⠖";
+"suggested_posts_in_group_one" = "⠨⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥ ⠏⠗⠑⠙⠇⠕⠚⠊⠇⠊ $1 ⠵⠁⠏⠊⠎⠾";
+"suggested_posts_in_group_few" = "⠨⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥ ⠏⠗⠑⠙⠇⠕⠚⠊⠇⠊ $1 ⠵⠁⠏⠊⠎⠊";
+"suggested_posts_in_group_many" = "⠨⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥ ⠏⠗⠑⠙⠇⠕⠚⠊⠇⠊ $1 ⠵⠁⠏⠊⠎⠑⠯";
+"suggested_posts_in_group_other" = "⠨⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥ ⠏⠗⠑⠙⠇⠕⠚⠊⠇⠊ $1 ⠵⠁⠏⠊⠎⠑⠯";
+
+"suggested_posts_in_group_by_you_zero" = "⠨⠺⠮ ⠝⠑ ⠏⠗⠑⠙⠇⠁⠛⠁⠇⠊ ⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥ ⠝⠊⠅⠁⠅⠊⠓ ⠵⠁⠏⠊⠎⠑⠯";
+"suggested_posts_in_group_by_you_one" = "⠨⠺⠮ ⠏⠗⠑⠙⠇⠕⠚⠊⠇⠊ ⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥ $1 ⠵⠁⠏⠊⠎⠾";
+"suggested_posts_in_group_by_you_few" = "⠨⠺⠮ ⠏⠗⠑⠙⠇⠕⠚⠊⠇⠊ ⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥ $1 ⠵⠁⠏⠊⠎⠊";
+"suggested_posts_in_group_by_you_many" = "⠨⠺⠮ ⠏⠗⠑⠙⠇⠕⠚⠊⠇⠊ ⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥ $1 ⠵⠁⠏⠊⠎⠑⠯";
+"suggested_posts_in_group_by_you_other" = "⠨⠺⠮ ⠏⠗⠑⠙⠇⠕⠚⠊⠇⠊ ⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥ $1 ⠵⠁⠏⠊⠎⠑⠯";
+
+"suggestion_succefully_published" = "⠨⠵⠁⠏⠊⠎⠾ ⠥⠎⠏⠑⠱⠝⠕ ⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠝⠁";
+"suggestion_succefully_declined" = "⠨⠵⠁⠏⠊⠎⠾ ⠥⠎⠏⠑⠱⠝⠕ ⠕⠞⠅⠇⠕⠝⠑⠝⠁";
+"suggestion_press_to_go" = "⠨⠝⠁⠚⠍⠊⠞⠑⠂ ⠟⠞⠕⠃⠮ ⠏⠑⠗⠑⠯⠞⠊ ⠅ ⠝⠑⠯";
+
+"error_declining_invalid_post" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠞⠾ ⠕⠞⠅⠇⠕⠝⠊⠞⠾ ⠏⠕⠎⠞⠒ ⠏⠕⠎⠞⠁ ⠝⠑ ⠎⠥⠭⠑⠎⠞⠺⠥⠑⠞";
+"error_declining_not_suggested_post" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠞⠾ ⠕⠞⠅⠇⠕⠝⠊⠞⠾ ⠏⠕⠎⠞⠒ ⠏⠕⠎⠞ ⠝⠑ ⠊⠵ ⠏⠗⠑⠙⠇⠕⠚⠅⠊";
+"error_declining_declined_post" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠞⠾ ⠕⠞⠅⠇⠕⠝⠊⠞⠾ ⠏⠕⠎⠞⠒ ⠏⠕⠎⠞ ⠥⠚⠑ ⠕⠞⠅⠇⠕⠝⠡⠝";
+
+"error_accepting_invalid_post" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠞⠾ ⠏⠗⠊⠝⠫⠞⠾ ⠏⠕⠎⠞⠒ ⠏⠕⠎⠞⠁ ⠝⠑ ⠎⠥⠭⠑⠎⠞⠺⠥⠑⠞";
+"error_accepting_not_suggested_post" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠞⠾ ⠏⠗⠊⠝⠫⠞⠾ ⠏⠕⠎⠞⠒ ⠏⠕⠎⠞ ⠝⠑ ⠊⠵ ⠏⠗⠑⠙⠇⠕⠚⠅⠊";
+"error_accepting_declined_post" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠞⠾ ⠏⠗⠊⠝⠫⠞⠾ ⠏⠕⠎⠞⠒ ⠏⠕⠎⠞ ⠕⠞⠅⠇⠕⠝⠡⠝";
+
+"statistics" = "⠨⠎⠞⠁⠞⠊⠎⠞⠊⠅⠁";
+"group_administrators_list" = "⠨⠎⠏⠊⠎⠕⠅ ⠁⠙⠍⠊⠝⠕⠺";
+"group_display_only_creator" = "⠨⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾ ⠞⠕⠇⠾⠅⠕ ⠎⠕⠵⠙⠁⠞⠑⠇⠫ ⠛⠗⠥⠏⠏⠮";
+"group_display_all_administrators" = "⠨⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾ ⠺⠎⠑⠓ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠺";
+"group_dont_display_administrators_list" = "⠨⠝⠊⠟⠑⠛⠕ ⠝⠑ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾";
+"group_changeowner_modal_title" = "⠨⠏⠑⠗⠑⠙⠁⠟⠁ ⠏⠗⠁⠺ ⠺⠇⠁⠙⠑⠇⠾⠉⠁";
+"group_changeowner_modal_text" = "⠨⠺⠝⠊⠍⠁⠝⠊⠑⠖ ⠨⠺⠮ ⠏⠑⠗⠑⠙⠁⠡⠞⠑ ⠏⠗⠁⠺⠁ ⠺⠇⠁⠙⠑⠇⠾⠉⠁ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠳ $1⠲ ⠨⠪⠞⠕ ⠙⠑⠯⠎⠞⠺⠊⠑ ⠝⠑⠕⠃⠗⠁⠞⠊⠍⠕⠲ ⠨⠏⠕⠎⠇⠑ ⠏⠑⠗⠑⠙⠁⠟⠊ ⠺⠮ ⠕⠎⠞⠁⠝⠑⠞⠑⠎⠾ ⠁⠙⠍⠊⠝⠎⠞⠗⠁⠞⠕⠗⠕⠍⠂ ⠝⠕ ⠎⠍⠕⠚⠑⠞⠑ ⠇⠑⠛⠅⠕ ⠏⠑⠗⠑⠎⠞⠁⠞⠾ ⠊⠍ ⠃⠮⠞⠾⠲";
+"group_owner_setted" = "⠨⠝⠕⠺⠮⠯ ⠺⠇⠁⠙⠑⠇⠑⠉ ⠶$1⠶ ⠥⠎⠏⠑⠱⠝⠕ ⠝⠁⠵⠝⠁⠟⠑⠝ ⠺ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠕ $2⠲ ⠨⠺⠁⠍ ⠺⠮⠙⠁⠝⠮ ⠏⠗⠁⠺⠁ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁ ⠺ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠑⠲ ⠨⠑⠎⠇⠊ ⠨⠺⠮ ⠓⠕⠞⠊⠞⠑ ⠺⠑⠗⠝⠥⠞⠾ ⠗⠕⠇⠾ ⠺⠇⠁⠙⠑⠇⠾⠉⠁⠂ ⠕⠃⠗⠁⠞⠊⠞⠑⠎⠾ ⠺ <a href='/support?act=new'>⠞⠑⠓⠝⠊⠟⠑⠎⠅⠥⠳ ⠏⠕⠙⠙⠑⠗⠚⠅⠥ ⠎⠁⠯⠞⠁</a>⠲";
+"participants_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠛⠕ ⠥⠟⠁⠎⠞⠝⠊⠅⠁";
+"participants_one" = "$1 ⠥⠟⠁⠎⠞⠝⠊⠅";
+"participants_few" = "$1 ⠥⠟⠁⠎⠞⠝⠊⠅⠁";
+"participants_many" = "$1 ⠥⠟⠁⠎⠞⠝⠊⠅⠕⠺";
+"participants_other" = "$1 ⠥⠟⠁⠎⠞⠝⠊⠅⠕⠺";
+"groups_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠯ ⠛⠗⠥⠏⠏⠮";
+"groups_one" = "$1 ⠛⠗⠥⠏⠏⠁";
+"groups_few" = "$1 ⠛⠗⠥⠏⠏⠮";
+"groups_many" = "$1 ⠛⠗⠥⠏⠏";
+"groups_other" = "$1 ⠛⠗⠥⠏⠏";
+"groups_list_zero" = "⠨⠺⠮ ⠝⠑ ⠎⠕⠎⠞⠕⠊⠞⠑ ⠝⠊ ⠺ ⠕⠙⠝⠕⠯ ⠛⠗⠥⠏⠏⠑";
+"groups_list_one" = "⠨⠺⠮ ⠎⠕⠎⠞⠕⠊⠞⠑ ⠺ $1 ⠛⠗⠥⠏⠏⠑";
+"groups_list_other" = "⠨⠺⠮ ⠎⠕⠎⠞⠕⠊⠞⠑ ⠺ $1 ⠛⠗⠥⠏⠏⠁⠓";
+"meetings_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠯ ⠺⠎⠞⠗⠑⠟⠊";
+"meetings_one" = "$1 ⠺⠎⠞⠗⠑⠟⠁";
+"meetings_few" = "$1 ⠺⠎⠞⠗⠑⠟⠊";
+"meetings_many" = "$1 ⠺⠎⠞⠗⠑⠟";
+"meetings_other" = "$1 ⠺⠎⠞⠗⠑⠟";
+"search_by_groups" = "⠨⠏⠕⠊⠎⠅ ⠏⠕ ⠛⠗⠥⠏⠏⠁⠍";
+"events_list_zero" = "⠨⠺⠮ ⠝⠑ ⠥⠟⠁⠺⠎⠞⠺⠥⠑⠞⠑ ⠝⠊ ⠺ ⠕⠙⠝⠕⠯ ⠛⠗⠥⠏⠏⠑";
+"events_list_one" = "⠨⠺⠮ ⠥⠟⠁⠺⠎⠞⠺⠥⠑⠞⠑ ⠺ $1 ⠺⠎⠞⠗⠑⠟⠑";
+"events_list_other" = "⠨⠺⠮ ⠥⠟⠁⠺⠎⠞⠺⠥⠑⠞⠑ ⠺ $1 ⠺⠎⠞⠗⠑⠟⠁⠓";
+"group_banned" = "⠨⠅ ⠎⠕⠚⠁⠇⠑⠝⠊⠳⠂ ⠝⠁⠍ ⠏⠗⠊⠱⠇⠕⠎⠾ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠞⠾ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠕ <b>$1</b>⠲";
+
+"error_suggestions" = "⠨⠕⠱⠊⠃⠅⠁ ⠙⠕⠎⠞⠥⠏⠁ ⠅ ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠍";
+"error_suggestions_closed" = "⠨⠥ ⠪⠞⠕⠯ ⠛⠗⠥⠏⠏⠮ ⠵⠁⠅⠗⠮⠞⠁⠫ ⠎⠞⠑⠝⠁⠲";
+"error_suggestions_open" = "⠨⠥ ⠪⠞⠕⠯ ⠛⠗⠥⠏⠏⠮ ⠕⠞⠅⠗⠮⠞⠁⠫ ⠎⠞⠑⠝⠁⠲";
+"error_suggestions_access" = "⠨⠏⠗⠕⠎⠍⠁⠞⠗⠊⠺⠁⠞⠾ ⠺⠎⠑ ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠮⠑ ⠵⠁⠏⠊⠎⠊ ⠍⠕⠛⠥⠞ ⠞⠕⠇⠾⠅⠕ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠮ ⠛⠗⠥⠏⠏⠮⠲";
+
+/* Albums */
+
+"create" = "⠨⠎⠕⠵⠙⠁⠞⠾";
+"album" = "⠨⠁⠇⠾⠃⠕⠍";
+"albums" = "⠨⠁⠇⠾⠃⠕⠍⠮";
+"photos" = "⠋⠕⠞⠕⠛⠗⠁⠋⠊⠯";
+"photo" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫";
+"create_album" = "⠨⠎⠕⠵⠙⠁⠞⠾ ⠁⠇⠾⠃⠕⠍";
+"edit_album" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠁⠇⠾⠃⠕⠍";
+"edit_photo" = "⠨⠊⠵⠍⠑⠝⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳";
+"creating_album" = "⠨⠎⠕⠵⠙⠁⠝⠊⠑ ⠁⠇⠾⠃⠕⠍⠁";
+"delete_photo" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳";
+"sure_deleting_photo" = "⠨⠺⠮ ⠥⠺⠑⠗⠑⠝⠮⠂ ⠟⠞⠕ ⠓⠕⠞⠊⠞⠑ ⠥⠙⠁⠇⠊⠞⠾ ⠪⠞⠥ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠊⠵ ⠁⠇⠾⠃⠕⠍⠁⠢";
+"upload_photo" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳";
+"photo" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫";
+"upload_button" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾";
+"open_original" = "⠨⠕⠞⠅⠗⠮⠞⠾ ⠕⠗⠊⠛⠊⠝⠁⠇";
+"avatar_album" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊ ⠎⠕ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"wall_album" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊ ⠎⠕ ⠎⠞⠑⠝⠮";
+"albums_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠛⠕ ⠁⠇⠾⠃⠕⠍⠁";
+"albums_one" = "$1 ⠁⠇⠾⠃⠕⠍";
+"albums_few" = "$1 ⠁⠇⠾⠃⠕⠍⠁";
+"albums_many" = "$1 ⠁⠇⠾⠃⠕⠍⠕⠺";
+"albums_other" = "$1 ⠁⠇⠾⠃⠕⠍⠕⠺";
+"albums_list_zero" = "⠨⠥ ⠨⠺⠁⠎ ⠝⠑⠞ ⠝⠊ ⠕⠙⠝⠕⠛⠕ ⠁⠇⠾⠃⠕⠍⠁";
+"albums_list_one" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠁⠇⠾⠃⠕⠍";
+"albums_list_few" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠁⠇⠾⠃⠕⠍⠁";
+"albums_list_many" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠁⠇⠾⠃⠕⠍⠕⠺";
+"albums_list_other" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠁⠇⠾⠃⠕⠍⠕⠺";
+
+"add_image" = "⠨⠏⠕⠎⠞⠁⠺⠊⠞⠾ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑";
+"add_image_group" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳";
+"upload_new_picture" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠝⠕⠺⠥⠳ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳";
+"draw_avatar" = "⠨⠝⠁⠗⠊⠎⠕⠺⠁⠞⠾ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑";
+"uploading_new_image" = "⠨⠵⠁⠛⠗⠥⠵⠅⠁ ⠝⠕⠺⠕⠯ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"friends_avatar" = "⠨⠙⠗⠥⠵⠾⠫⠍ ⠃⠥⠙⠑⠞ ⠏⠗⠕⠭⠑ ⠥⠵⠝⠁⠞⠾ ⠨⠺⠁⠎⠂ ⠑⠎⠇⠊ ⠺⠮ ⠵⠁⠛⠗⠥⠵⠊⠞⠑ ⠎⠺⠕⠳ ⠝⠁⠎⠞⠕⠫⠭⠥⠳ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳⠲";
+"groups_avatar" = "⠨⠓⠕⠗⠕⠱⠑⠑ ⠋⠕⠞⠕ ⠎⠙⠑⠇⠁⠑⠞ ⠨⠺⠁⠱⠑ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠕ ⠃⠕⠇⠑⠑ ⠥⠵⠝⠁⠺⠁⠑⠍⠮⠍⠲";
+"chats_avatar" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫ ⠟⠁⠞⠁ ⠏⠕⠍⠕⠚⠑⠞ ⠃⠮⠎⠞⠗⠑⠑ ⠗⠁⠵⠇⠊⠟⠁⠞⠾ ⠑⠛⠕ ⠺ ⠎⠏⠊⠎⠅⠑ ⠙⠊⠁⠇⠕⠛⠕⠺⠲";
+"formats_avatar" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠺ ⠋⠕⠗⠍⠁⠞⠑ ⠨⠚⠨⠏⠨⠛⠂ ⠨⠛⠨⠊⠨⠋ ⠊⠇⠊ ⠨⠏⠨⠝⠨⠛⠲";
+"troubles_avatar" = "⠨⠑⠎⠇⠊ ⠺⠕⠵⠝⠊⠅⠁⠳⠞ ⠏⠗⠕⠃⠇⠑⠍⠮ ⠎ ⠵⠁⠛⠗⠥⠵⠅⠕⠯⠂ ⠏⠕⠏⠗⠕⠃⠥⠯⠞⠑ ⠺⠮⠃⠗⠁⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠍⠑⠝⠾⠱⠑⠛⠕ ⠗⠁⠵⠍⠑⠗⠁⠲";
+"webcam_avatar" = "⠨⠑⠎⠇⠊ ⠺⠁⠱ ⠅⠕⠍⠏⠾⠳⠞⠑⠗ ⠕⠎⠝⠁⠭⠡⠝ ⠺⠑⠃⠤⠅⠁⠍⠑⠗⠕⠯⠂ ⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ <a id='_takeSelfie'>⠎⠙⠑⠇⠁⠞⠾ ⠍⠕⠍⠑⠝⠞⠁⠇⠾⠝⠥⠳ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳</a>⠲";
+"publish_on_wall" = "⠨⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠞⠾ ⠵⠁⠏⠊⠎⠾ ⠝⠁ ⠎⠞⠑⠝⠑";
+"take_snapshot" = "⠨⠎⠙⠑⠇⠁⠞⠾ ⠎⠝⠊⠍⠕⠅";
+"your_browser_doesnt_support_webcam" = "⠨⠺⠁⠱ ⠃⠗⠁⠥⠵⠑⠗ ⠝⠑ ⠏⠕⠙⠙⠑⠗⠚⠊⠺⠁⠑⠞ ⠎⠷⠡⠍⠅⠥ ⠺⠊⠙⠑⠕ ⠎ ⠺⠑⠃⠤⠅⠁⠍⠑⠗⠮⠲";
+
+"selected_area_user" = "⠨⠺⠮⠃⠗⠁⠝⠝⠁⠫ ⠕⠃⠇⠁⠎⠞⠾ ⠃⠥⠙⠑⠞ ⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠑⠲";
+"selected_area_club" = "⠨⠺⠮⠃⠗⠁⠝⠝⠁⠫ ⠕⠃⠇⠁⠎⠞⠾ ⠃⠥⠙⠑⠞ ⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠑ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁⠲";
+"selected_area_chat" = "⠨⠺⠮⠃⠗⠁⠝⠝⠁⠫ ⠕⠃⠇⠁⠎⠞⠾ ⠃⠥⠙⠑⠞ ⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾⠎⠫ ⠅⠁⠅ ⠵⠝⠁⠟⠕⠅ ⠟⠁⠞⠁⠲";
+"selected_area_rotate" = "⠨⠑⠎⠇⠊ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠕⠗⠊⠑⠝⠞⠊⠗⠕⠺⠁⠝⠕ ⠝⠑⠏⠗⠁⠺⠊⠇⠾⠝⠕⠂ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠍⠕⠚⠝⠕ ⠏⠕⠺⠑⠗⠝⠥⠞⠾⠲";
+
+"deleting_avatar" = "⠨⠥⠙⠁⠇⠑⠝⠊⠑ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"deleting_avatar_sure" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠥⠙⠁⠇⠊⠞⠾ ⠁⠺⠁⠞⠁⠗⠢";
+
+"save_changes" = "⠨⠎⠕⠓⠗⠁⠝⠊⠞⠾ ⠊⠵⠍⠑⠝⠑⠝⠊⠫";
+
+"upd_m" = "⠕⠃⠝⠕⠺⠊⠇ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠝⠁ ⠎⠺⠕⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠑";
+"upd_f" = "⠕⠃⠝⠕⠺⠊⠇⠁ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠝⠁ ⠎⠺⠕⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠑";
+"upd_n" = "⠕⠃⠝⠕⠺⠊⠇⠊ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠝⠁ ⠎⠺⠕⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠑";
+"upd_g" = "⠕⠃⠝⠕⠺⠊⠇⠕ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠛⠗⠥⠏⠏⠮";
+
+"add_photos" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"upload_picts" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"end_uploading" = "⠨⠵⠁⠺⠑⠗⠱⠊⠞⠾ ⠵⠁⠛⠗⠥⠵⠅⠥";
+"photos_successfully_uploaded" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊ ⠥⠎⠏⠑⠱⠝⠕ ⠵⠁⠛⠗⠥⠚⠑⠝⠮";
+"click_to_go_to_album" = "⠨⠝⠁⠚⠍⠊⠞⠑⠂ ⠟⠞⠕⠃⠮ ⠏⠑⠗⠑⠯⠞⠊ ⠅ ⠁⠇⠾⠃⠕⠍⠥⠲";
+"error_uploading_photo" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳";
+"too_many_pictures" = "⠨⠝⠑ ⠃⠕⠇⠾⠱⠑ ⠼⠁⠚ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠯";
+"too_many_attachments" = "⠨⠎⠇⠊⠱⠅⠕⠍ ⠍⠝⠕⠛⠕ ⠺⠇⠕⠚⠑⠝⠊⠯⠲";
+
+"drag_files_here" = "⠨⠏⠑⠗⠑⠞⠁⠭⠊⠞⠑ ⠋⠁⠯⠇⠮ ⠎⠳⠙⠁";
+"only_images_accepted" = "⠨⠋⠁⠯⠇ \"$1\" ⠝⠑ ⠫⠺⠇⠫⠑⠞⠎⠫ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑⠍ ⠊⠇⠊ ⠺⠊⠙⠑⠕⠲";
+"max_filesize" = "⠨⠍⠁⠅⠎⠊⠍⠁⠇⠾⠝⠮⠯ ⠗⠁⠵⠍⠑⠗ ⠋⠁⠯⠇⠁ ⠤ $1 ⠍⠑⠛⠁⠃⠁⠯⠞";
+
+"uploading_photos_from_computer" = "⠨⠵⠁⠛⠗⠥⠵⠅⠁ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠯ ⠎ ⠨⠺⠁⠱⠑⠛⠕ ⠅⠕⠍⠏⠾⠳⠞⠑⠗⠁";
+"supported_formats" = "⠨⠏⠕⠙⠙⠑⠗⠚⠊⠺⠁⠑⠍⠮⠑ ⠋⠕⠗⠍⠁⠞⠮ ⠋⠁⠯⠇⠕⠺⠒ ⠨⠚⠨⠏⠨⠛⠂ ⠨⠏⠨⠝⠨⠛ ⠊ ⠨⠛⠨⠊⠨⠋⠲";
+"max_load_photos" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠵⠁⠛⠗⠥⠚⠁⠞⠾ ⠙⠕ ⠼⠁⠚ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠯ ⠵⠁ ⠕⠙⠊⠝ ⠗⠁⠵⠲";
+"tip" = "⠨⠏⠕⠙⠎⠅⠁⠵⠅⠁";
+"tip_ctrl" = "⠙⠇⠫ ⠞⠕⠛⠕⠂ ⠟⠞⠕⠃⠮ ⠺⠮⠃⠗⠁⠞⠾ ⠎⠗⠁⠵⠥ ⠝⠑⠎⠅⠕⠇⠾⠅⠕ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠯⠂ ⠥⠙⠑⠗⠚⠊⠺⠁⠯⠞⠑ ⠅⠇⠁⠺⠊⠱⠥ ⠨⠉⠞⠗⠇ ⠏⠗⠊ ⠺⠮⠃⠕⠗⠑ ⠋⠁⠯⠇⠕⠺ ⠺ ⠨⠕⠨⠎ ⠨⠺⠊⠝⠙⠕⠺⠎ ⠊⠇⠊ ⠅⠇⠁⠺⠊⠱⠥ ⠨⠉⠨⠍⠨⠙ ⠺ ⠨⠍⠁⠉ ⠨⠕⠨⠎⠲";
+"album_poster" = "⠨⠕⠃⠇⠕⠚⠅⠁ ⠁⠇⠾⠃⠕⠍⠁";
+"select_photo" = "⠨⠺⠮⠃⠑⠗⠊⠞⠑ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳";
+"upload_new_photo" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠝⠕⠺⠥⠳ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳";
+
+"is_x_photos_zero" = "⠨⠺⠎⠑⠛⠕ ⠝⠕⠇⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠯⠲";
+"is_x_photos_one" = "⠨⠺⠎⠑⠛⠕ $1 ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫⠲";
+"is_x_photos_few" = "⠨⠺⠎⠑⠛⠕ $1 ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊⠲";
+"is_x_photos_many" = "⠨⠺⠎⠑⠛⠕ $1 ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠯⠲";
+"is_x_photos_other" = "⠨⠺⠎⠑⠛⠕ $1 ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠯⠲";
+
+"all_photos" = "⠨⠺⠎⠑ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"error_uploading_photo" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳⠲ ⠨⠞⠑⠅⠎⠞ ⠕⠱⠊⠃⠅⠊⠒ ";
+"too_many_photos" = "⠨⠎⠇⠊⠱⠅⠕⠍ ⠍⠝⠕⠛⠕ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠯⠲";
+
+"photo_x_from_y" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫ $1 ⠊⠵ $2";
+
+/* Notes */
+
+"notes" = "⠨⠵⠁⠍⠑⠞⠅⠊";
+"note" = "⠨⠵⠁⠍⠑⠞⠅⠁";
+"name_note" = "⠨⠝⠁⠵⠺⠁⠝⠊⠑";
+"text_note" = "⠨⠎⠕⠙⠑⠗⠚⠁⠝⠊⠑";
+"create_note" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠵⠁⠏⠊⠎⠾";
+"edit_note" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠵⠁⠍⠑⠞⠅⠥";
+"actions" = "⠨⠙⠑⠯⠎⠞⠺⠊⠫";
+"notes_start_screen" = "⠨⠎ ⠏⠕⠍⠕⠭⠾⠳ ⠵⠁⠍⠑⠞⠕⠅ ⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠙⠑⠇⠊⠞⠾⠎⠫ ⠎⠕⠃⠮⠞⠊⠫⠍⠊ ⠊⠵ ⠚⠊⠵⠝⠊ ⠎ ⠙⠗⠥⠵⠾⠫⠍⠊⠂ ⠁ ⠞⠁⠅ ⠚⠑ ⠃⠮⠞⠾ ⠺ ⠅⠥⠗⠎⠑ ⠞⠕⠛⠕⠂ ⠟⠞⠕ ⠏⠗⠕⠊⠎⠓⠕⠙⠊⠞ ⠥ ⠝⠊⠓⠲";
+"note_preview" = "⠨⠏⠗⠑⠙⠏⠗⠕⠎⠍⠕⠞⠗";
+"note_preview_warn" = "⠨⠪⠞⠕ ⠺⠎⠑⠛⠕ ⠇⠊⠱⠾ ⠏⠗⠑⠙⠏⠗⠕⠎⠍⠕⠞⠗";
+"note_preview_warn_details" = "⠨⠏⠕⠎⠇⠑ ⠎⠕⠓⠗⠁⠝⠑⠝⠊⠫ ⠵⠁⠍⠑⠞⠅⠊ ⠍⠕⠛⠥⠞ ⠺⠮⠛⠇⠫⠙⠑⠞⠾ ⠊⠝⠁⠟⠑⠲ ⠨⠅ ⠞⠕⠍⠥ ⠚⠑⠂ ⠝⠑ ⠺⠮⠵⠮⠺⠁⠯⠞⠑ ⠏⠗⠑⠙⠏⠗⠕⠎⠍⠕⠞⠗ ⠎⠇⠊⠱⠅⠕⠍ ⠟⠁⠎⠞⠕⠲";
+"note_preview_empty_err" = "⠨⠵⠁⠟⠑⠍ ⠺⠁⠍ ⠏⠗⠑⠙⠏⠗⠕⠎⠍⠕⠞⠗ ⠙⠇⠫ ⠵⠁⠍⠑⠞⠅⠊ ⠃⠑⠵ ⠊⠍⠑⠝⠊ ⠊⠇⠊ ⠎⠕⠙⠑⠗⠚⠁⠝⠊⠫⠢";
+"edited" = "⠨⠕⠞⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠝⠕";
+"notes_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠯ ⠵⠁⠍⠑⠞⠅⠊";
+"notes_one" = "$1 ⠵⠁⠍⠑⠞⠅⠁";
+"notes_few" = "$1 ⠵⠁⠍⠑⠞⠅⠊";
+"notes_many" = "$1 ⠵⠁⠍⠑⠞⠕⠅";
+"notes_other" = "$1 ⠵⠁⠍⠑⠞⠕⠅";
+"notes_list_zero" = "⠨⠝⠑ ⠝⠁⠯⠙⠑⠝⠕ ⠝⠊ ⠕⠙⠝⠕⠯ ⠵⠁⠍⠑⠞⠅⠊";
+"notes_list_one" = "⠨⠝⠁⠯⠙⠑⠝⠁ $1 ⠵⠁⠍⠑⠞⠅⠁";
+"notes_list_few" = "⠨⠝⠁⠯⠙⠑⠝⠕ $1 ⠵⠁⠍⠑⠞⠅⠊";
+"notes_list_many" = "⠨⠝⠁⠯⠙⠑⠝⠕ $1 ⠵⠁⠍⠑⠞⠕⠅";
+"notes_list_other" = "⠨⠝⠁⠯⠙⠑⠝⠕ $1 ⠵⠁⠍⠑⠞⠕⠅";
+
+"select_note" = "⠨⠺⠮⠃⠕⠗ ⠵⠁⠍⠑⠞⠅⠊";
+"no_notes" = "⠨⠥ ⠺⠁⠎ ⠝⠑⠞ ⠝⠊ ⠕⠙⠝⠕⠯ ⠵⠁⠍⠑⠞⠅⠊";
+
+"error_attaching_note" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠗⠊⠅⠗⠑⠏⠊⠞⠾ ⠵⠁⠍⠑⠞⠅⠥";
+
+"select_or_create_new" = "⠨⠺⠮⠃⠑⠗⠊⠞⠑ ⠎⠥⠭⠑⠎⠞⠺⠥⠳⠭⠥⠳ ⠵⠁⠍⠑⠞⠅⠥ ⠊⠇⠊ <a href='/notes/create'>⠎⠕⠵⠙⠁⠯⠞⠑ ⠝⠕⠺⠥⠳</a>";
+
+"notes_closed" = "⠨⠺⠮ ⠝⠑ ⠍⠕⠚⠑⠞⠑ ⠏⠗⠊⠅⠗⠑⠏⠊⠞⠾ ⠵⠁⠍⠑⠞⠅⠥ ⠅ ⠵⠁⠏⠊⠎⠊⠂ ⠞⠁⠅ ⠅⠁⠅ ⠺⠁⠱⠊ ⠵⠁⠍⠑⠞⠅⠊ ⠺⠊⠙⠝⠮ ⠞⠕⠇⠾⠅⠕ ⠺⠁⠍⠲<br><br> ⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠏⠕⠍⠑⠝⠫⠞⠾ ⠪⠞⠕ ⠺ <a href=\"/settings?act=privacy\">⠝⠁⠎⠞⠗⠕⠯⠅⠁⠓</a>⠲";
+"do_not_attach_note" = "⠨⠝⠑ ⠏⠗⠊⠅⠗⠑⠏⠇⠫⠞⠾ ⠵⠁⠍⠑⠞⠅⠥";
+"something_is_supported_from_xhtml" = "<a href='/kb/notes'>⠨⠅⠕⠑⠤⠟⠞⠕</a> ⠊⠵ ⠶⠨⠭⠶⠨⠓⠨⠞⠨⠍⠨⠇ ⠏⠕⠙⠙⠑⠗⠚⠊⠺⠁⠑⠞⠎⠫⠲";
+"something" = "⠨⠅⠕⠑⠤⠟⠞⠕";
+"supports_xhtml" = "⠊⠵ ⠶⠨⠭⠶⠨⠓⠨⠞⠨⠍⠨⠇ ⠏⠕⠙⠙⠑⠗⠚⠊⠺⠁⠑⠞⠎⠫⠲";
+
+/* Notes: Article Viewer */
+"aw_legacy_ui" = "⠨⠎⠞⠁⠗⠮⠯ ⠊⠝⠞⠑⠗⠋⠑⠯⠎";
+
+/* Menus */
+
+"edit_button" = "⠗⠑⠙⠲";
+
+"my_page" = "⠨⠍⠕⠫ ⠨⠎⠞⠗⠁⠝⠊⠉⠁";
+"my_friends" = "⠨⠍⠕⠊ ⠨⠙⠗⠥⠵⠾⠫";
+"my_photos" = "⠨⠍⠕⠊ ⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"my_videos" = "⠨⠍⠕⠊ ⠨⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"my_messages" = "⠨⠍⠕⠊ ⠨⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"my_notes" = "⠨⠍⠕⠊ ⠨⠵⠁⠍⠑⠞⠅⠊";
+"my_audios" = "⠨⠍⠕⠊ ⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"my_groups" = "⠨⠍⠕⠊ ⠨⠛⠗⠥⠏⠏⠮";
+"my_events" = "⠨⠍⠕⠊ ⠨⠺⠎⠞⠗⠑⠟⠊";
+"my_feed" = "⠨⠍⠕⠊ ⠨⠝⠕⠺⠕⠎⠞⠊";
+"my_feedback" = "⠨⠍⠕⠊ ⠨⠕⠞⠺⠑⠞⠮";
+"my_settings" = "⠨⠍⠕⠊ ⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊";
+"bookmarks" = "⠨⠵⠁⠅⠇⠁⠙⠅⠊";
+"bookmarks_tab" = "⠨⠏⠕⠝⠗⠁⠺⠊⠺⠱⠊⠑⠎⠫ ⠵⠁⠏⠊⠎⠊";
+"own_posts_tab" = "⠨⠝⠁⠏⠊⠎⠁⠝⠝⠮⠑ ⠍⠝⠕⠯ ⠵⠁⠏⠊⠎⠊";
+"bug_tracker" = "⠨⠃⠁⠛⠤⠞⠗⠑⠅⠑⠗";
+
+"menu_settings" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊";
+"menu_login" = "⠨⠺⠓⠕⠙";
+"menu_registration" = "⠨⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫";
+"menu_help" = "⠨⠏⠕⠍⠕⠭⠾";
+"menu_logout" = "⠨⠺⠮⠯⠞⠊";
+"menu_logout_confirm" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠺⠮⠯⠞⠊⠢";
+"menu_support" = "⠨⠏⠕⠙⠙⠑⠗⠚⠅⠁";
+
+"header_home" = "⠛⠇⠁⠺⠝⠁⠫";
+"header_groups" = "⠛⠗⠥⠏⠏⠮";
+"header_people" = "⠇⠳⠙⠊";
+"header_music" = "⠍⠥⠵⠮⠅⠁";
+"header_invite" = "⠏⠗⠊⠛⠇⠁⠎⠊⠞⠾";
+"header_help" = "⠏⠕⠍⠕⠭⠾";
+"header_log_out" = "⠺⠮⠯⠞⠊";
+"header_search" = "⠨⠏⠕⠊⠎⠅";
+"header_login" = "⠺⠓⠕⠙";
+"header_registration" = "⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫";
+
+"left_menu_donate" = "⠨⠏⠕⠙⠙⠑⠗⠚⠁⠞⠾";
+
+"footer_about_instance" = "⠕⠃ ⠊⠝⠎⠞⠁⠝⠉⠊⠊";
+"footer_rules" = "⠏⠗⠁⠺⠊⠇⠁";
+"footer_blog" = "⠃⠇⠕⠛";
+"footer_help" = "⠏⠕⠍⠕⠭⠾";
+"footer_developers" = "⠗⠁⠵⠗⠁⠃⠕⠞⠟⠊⠅⠁⠍";
+"footer_choose_language" = "⠺⠮⠃⠗⠁⠞⠾ ⠫⠵⠮⠅";
+"footer_privacy" = "⠏⠗⠊⠺⠁⠞⠝⠕⠎⠞⠾";
+"language_add_strings" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠎⠞⠗⠕⠅⠊ ⠏⠑⠗⠑⠺⠕⠙⠁";
+
+/* Settings */
+
+"main" = "⠨⠕⠎⠝⠕⠺⠝⠕⠑";
+"contacts" = "⠨⠅⠕⠝⠞⠁⠅⠞⠮";
+"avatar" = "⠨⠁⠺⠁⠞⠁⠗";
+"privacy" = "⠨⠏⠗⠊⠺⠁⠞⠝⠕⠎⠞⠾";
+"interface" = "⠨⠺⠝⠑⠱⠝⠊⠯ ⠺⠊⠙";
+"security" = "⠨⠃⠑⠵⠕⠏⠁⠎⠝⠕⠎⠞⠾";
+"profile_picture" = "⠨⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"picture" = "⠨⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑";
+"change_password" = "⠨⠊⠵⠍⠑⠝⠊⠞⠾ ⠏⠁⠗⠕⠇⠾";
+"old_password" = "⠨⠎⠞⠁⠗⠮⠯ ⠏⠁⠗⠕⠇⠾";
+"new_password" = "⠨⠝⠕⠺⠮⠯ ⠏⠁⠗⠕⠇⠾";
+"repeat_password" = "⠨⠏⠕⠺⠞⠕⠗⠊⠞⠑ ⠏⠁⠗⠕⠇⠾";
+"avatars_style" = "⠨⠕⠞⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠁⠺⠁⠞⠁⠗⠕⠺";
+"style" = "⠨⠎⠞⠊⠇⠾";
+"openvk_themepack1" = "$1 ⠨⠅⠇⠁⠎⠎⠊⠟⠑⠎⠅⠊⠯";
+"default" = "⠏⠕ ⠥⠍⠕⠇⠟⠁⠝⠊⠳";
+"arbitrary_avatars" = "⠨⠏⠗⠕⠊⠵⠺⠕⠇⠾⠝⠮⠑";
+"cut" = "⠨⠅⠺⠁⠙⠗⠁⠞⠝⠮⠑";
+"round_avatars" = "⠨⠅⠗⠥⠛⠇⠮⠑";
+"apply_style_for_this_device" = "⠨⠏⠗⠊⠍⠑⠝⠊⠞⠾ ⠎⠞⠊⠇⠾ ⠞⠕⠇⠾⠅⠕ ⠙⠇⠫ ⠪⠞⠕⠛⠕ ⠥⠎⠞⠗⠕⠯⠎⠞⠺⠁";
+"ui_settings_window" = "⠨⠙⠕⠏⠕⠇⠝⠊⠞⠑⠇⠾⠝⠮⠑ ⠝⠁⠎⠞⠗⠕⠯⠅⠊";
+"search_for_groups" = "⠨⠏⠕⠊⠎⠅ ⠛⠗⠥⠏⠏";
+"search_for_events" = "⠨⠏⠕⠊⠎⠅ ⠺⠎⠞⠗⠑⠟";
+"search_for_users" = "⠨⠏⠕⠊⠎⠅ ⠇⠳⠙⠑⠯";
+"search_for_posts" = "⠨⠏⠕⠊⠎⠅ ⠵⠁⠏⠊⠎⠑⠯";
+"search_for_comments" = "⠨⠏⠕⠊⠎⠅ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠑⠺";
+"search_for_videos" = "⠨⠏⠕⠊⠎⠅ ⠺⠊⠙⠑⠕";
+"search_for_apps" = "⠨⠏⠕⠊⠎⠅ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠯";
+"search_for_notes" = "⠨⠏⠕⠊⠎⠅ ⠵⠁⠏⠊⠎⠕⠅";
+"search_for_audios" = "⠨⠏⠕⠊⠎⠅ ⠍⠥⠵⠮⠅⠊";
+"search_for_audios_playlists" = "⠨⠏⠕⠊⠎⠅ ⠏⠇⠑⠯⠇⠊⠎⠞⠕⠺";
+"search_for_docs" = "⠨⠏⠕⠊⠎⠅ ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+"search_button" = "⠨⠝⠁⠯⠞⠊";
+"search_placeholder" = "⠨⠝⠁⠟⠝⠊⠞⠑ ⠺⠺⠕⠙⠊⠞⠾ ⠇⠳⠃⠕⠑ ⠊⠍⠫⠂ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠊⠇⠊ ⠎⠇⠕⠺⠕";
+"results_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠛⠕ ⠗⠑⠵⠥⠇⠾⠞⠁⠞⠁";
+"results_one" = "$1 ⠗⠑⠵⠥⠇⠾⠞⠁⠞";
+"results_few" = "$1 ⠗⠑⠵⠥⠇⠾⠞⠁⠞⠁";
+"results_many" = "$1 ⠗⠑⠵⠥⠇⠾⠞⠁⠞⠕⠺";
+"results_other" = "$1 ⠗⠑⠵⠥⠇⠾⠞⠁⠞⠕⠺";
+"privacy_setting_access_page" = "⠨⠅⠕⠍⠥ ⠺ ⠊⠝⠞⠑⠗⠝⠑⠞⠑ ⠺⠊⠙⠝⠕ ⠍⠕⠳ ⠎⠞⠗⠁⠝⠊⠉⠥";
+"privacy_setting_read_info" = "⠨⠅⠕⠍⠥ ⠺⠊⠙⠝⠕ ⠕⠎⠝⠕⠺⠝⠥⠳ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠳ ⠍⠕⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"privacy_setting_see_groups" = "⠨⠅⠕⠍⠥ ⠺⠊⠙⠝⠕ ⠍⠕⠊ ⠛⠗⠥⠏⠏⠮ ⠊ ⠺⠎⠞⠗⠑⠟⠊";
+"privacy_setting_see_photos" = "⠨⠅⠕⠍⠥ ⠺⠊⠙⠝⠕ ⠍⠕⠊ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"privacy_setting_see_videos" = "⠨⠅⠕⠍⠥ ⠺⠊⠙⠝⠕ ⠍⠕⠊ ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"privacy_setting_see_notes" = "⠨⠅⠕⠍⠥ ⠺⠊⠙⠝⠕ ⠍⠕⠊ ⠵⠁⠍⠑⠞⠅⠊";
+"privacy_setting_see_friends" = "⠨⠅⠕⠍⠥ ⠺⠊⠙⠝⠕ ⠍⠕⠊⠓ ⠙⠗⠥⠵⠑⠯";
+"privacy_setting_add_to_friends" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠝⠁⠵⠮⠺⠁⠞⠾ ⠍⠑⠝⠫ ⠙⠗⠥⠛⠕⠍";
+"privacy_setting_write_wall" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠏⠊⠎⠁⠞⠾ ⠥ ⠍⠑⠝⠫ ⠝⠁ ⠎⠞⠑⠝⠑";
+"privacy_setting_write_messages" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠏⠊⠎⠁⠞⠾ ⠍⠝⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"privacy_setting_write_messages_tip" = "⠨⠺⠁⠍ ⠎⠍⠕⠛⠥⠞ ⠕⠞⠺⠑⠞⠊⠞⠾⠂ ⠑⠎⠇⠊ ⠺⠮ ⠝⠁⠏⠊⠱⠑⠞⠑ ⠏⠑⠗⠺⠮⠍⠊⠲";
+"privacy_setting_add_in_chats" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠙⠕⠃⠁⠺⠇⠫⠞⠾ ⠍⠑⠝⠫ ⠺ ⠟⠁⠞⠮";
+"privacy_setting_view_audio" = "⠨⠅⠕⠍⠥ ⠺⠊⠙⠝⠕ ⠍⠕⠊ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"privacy_setting_see_likes" = "⠨⠅⠕⠍⠥ ⠺⠊⠙⠝⠮ ⠍⠕⠊ ⠇⠁⠯⠅⠊";
+"privacy_setting_view_gifts" = "⠨⠅⠕⠍⠥ ⠺⠊⠙⠝⠮ ⠍⠕⠊ ⠏⠕⠙⠁⠗⠅⠊";
+"privacy_setting_send_gifts" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠕⠞⠏⠗⠁⠺⠇⠫⠞⠾ ⠍⠝⠑ ⠏⠕⠙⠁⠗⠅⠊";
+"privacy_setting_see_online" = "⠨⠅⠞⠕ ⠺⠊⠙⠊⠞ ⠍⠕⠳ ⠝⠑⠁⠅⠞⠊⠺⠝⠕⠎⠞⠾";
+"privacy_title_info" = "⠨⠊⠝⠋⠕⠗⠍⠁⠉⠊⠫ ⠺ ⠏⠗⠕⠋⠊⠇⠑";
+"privacy_title_content" = "⠨⠅⠕⠝⠞⠑⠝⠞ ⠺ ⠏⠗⠕⠋⠊⠇⠑";
+"privacy_title_wall" = "⠨⠇⠑⠝⠞⠁";
+"privacy_title_messages" = "⠨⠅⠕⠍⠍⠥⠝⠊⠅⠁⠉⠊⠫";
+"privacy_value_anybody" = "⠨⠺⠎⠑ ⠚⠑⠇⠁⠳⠭⠊⠑";
+"privacy_value_anybody_short" = "⠨⠺⠎⠑";
+"privacy_value_anybody_dative" = "⠨⠺⠎⠑⠍ ⠚⠑⠇⠁⠳⠭⠊⠍";
+"privacy_value_users" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠊ ⠊⠝⠎⠞⠁⠝⠎⠁";
+"privacy_value_users_nominative" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠊ ⠨⠕⠏⠑⠝⠨⠧⠨⠅";
+"privacy_value_friends" = "⠨⠙⠗⠥⠵⠾⠫";
+"privacy_value_friends_dative" = "⠨⠙⠗⠥⠵⠾⠫⠍";
+"privacy_value_only_me" = "⠨⠞⠕⠇⠾⠅⠕ ⠫";
+"privacy_value_only_me_dative" = "⠨⠞⠕⠇⠾⠅⠕ ⠍⠝⠑";
+"privacy_value_nobody" = "⠨⠝⠊⠅⠞⠕";
+"profile_type" = "⠨⠞⠊⠏ ⠏⠗⠕⠋⠊⠇⠫";
+"profile_type_open" = "⠨⠕⠞⠅⠗⠮⠞⠮⠯";
+"profile_type_closed" = "⠨⠵⠁⠅⠗⠮⠞⠮⠯";
+"your_email_address" = "⠨⠁⠙⠗⠑⠎ ⠨⠺⠁⠱⠑⠯ ⠪⠇⠑⠅⠞⠗⠕⠝⠝⠕⠯ ⠏⠕⠟⠞⠮";
+"your_page_address" = "⠨⠁⠙⠗⠑⠎ ⠨⠺⠁⠱⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"page_address" = "⠨⠁⠙⠗⠑⠎ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"marital_status_user_id" = "⠨⠊⠨⠙ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"current_email_address" = "⠨⠞⠑⠅⠥⠭⠊⠯ ⠁⠙⠗⠑⠎";
+"new_email_address" = "⠨⠝⠕⠺⠮⠯ ⠁⠙⠗⠑⠎";
+"save_email_address" = "⠨⠎⠕⠓⠗⠁⠝⠊⠞⠾ ⠁⠙⠗⠑⠎";
+"page_id" = "⠨⠊⠨⠙ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"you_can_also" = "⠨⠺⠮ ⠞⠁⠅⠚⠑ ⠍⠕⠚⠑⠞⠑";
+"delete_your_page" = "⠥⠙⠁⠇⠊⠞⠾ ⠎⠺⠕⠳ ⠎⠞⠗⠁⠝⠊⠉⠥";
+"delete_album" = "⠥⠙⠁⠇⠊⠞⠾ ⠁⠇⠾⠃⠕⠍";
+"ui_settings_interface" = "⠨⠊⠝⠞⠑⠗⠋⠑⠯⠎";
+"ui_settings_sidebar" = "⠨⠇⠑⠺⠕⠑ ⠍⠑⠝⠳";
+"ui_settings_rating" = "⠨⠗⠑⠯⠞⠊⠝⠛";
+"ui_settings_rating_show" = "⠨⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾";
+"ui_settings_rating_hide" = "⠨⠎⠅⠗⠮⠺⠁⠞⠾";
+"ui_settings_nsfw_content" = "⠨⠝⠨⠎⠨⠋⠨⠺⠤⠅⠕⠝⠞⠑⠝⠞";
+"ui_settings_nsfw_content_dont_show" = "⠨⠝⠑ ⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾ ⠺ ⠛⠇⠕⠃⠁⠇⠾⠝⠕⠯ ⠇⠑⠝⠞⠑";
+"ui_settings_nsfw_content_blur" = "⠨⠞⠕⠇⠾⠅⠕ ⠵⠁⠍⠁⠵⠮⠺⠁⠞⠾";
+"ui_settings_nsfw_content_show" = "⠨⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾";
+"ui_settings_view_of_posts" = "⠨⠺⠊⠙ ⠏⠕⠎⠞⠕⠺";
+"ui_settings_view_of_posts_old" = "⠨⠎⠞⠁⠗⠮⠯";
+"ui_settings_view_of_posts_microblog" = "⠨⠍⠊⠅⠗⠕⠃⠇⠕⠛";
+"ui_settings_main_page" = "⠨⠛⠇⠁⠺⠝⠁⠫ ⠎⠞⠗⠁⠝⠊⠉⠁";
+"ui_settings_sessions" = "⠨⠎⠑⠎⠎⠊⠊";
+"additional_links" = "⠨⠙⠕⠏⠕⠇⠝⠊⠞⠑⠇⠾⠝⠮⠑ ⠎⠎⠮⠇⠅⠊";
+"ad_poster" = "⠨⠗⠑⠅⠇⠁⠍⠝⠮⠯ ⠏⠇⠁⠅⠁⠞";
+"email_change_confirm_message" = "⠨⠟⠞⠕⠃⠮ ⠊⠵⠍⠑⠝⠑⠝⠊⠑ ⠺⠎⠞⠥⠏⠊⠇⠕ ⠺ ⠎⠊⠇⠥⠂ ⠏⠕⠙⠞⠺⠑⠗⠙⠊⠞⠑ ⠺⠁⠱ ⠝⠕⠺⠮⠯ ⠁⠙⠗⠑⠎ ⠪⠇⠑⠅⠞⠗⠕⠝⠝⠕⠯ ⠏⠕⠟⠞⠮⠲ ⠨⠍⠮ ⠕⠞⠏⠗⠁⠺⠊⠇⠊ ⠊⠝⠎⠞⠗⠥⠅⠉⠊⠊ ⠝⠁ ⠝⠑⠛⠕⠲";
+"profile_deactivate" = "⠨⠥⠙⠁⠇⠑⠝⠊⠑ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"profile_deactivate_button" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠎⠞⠗⠁⠝⠊⠉⠥";
+"profile_deactivate_header" = "⠨⠍⠮ ⠎⠕⠚⠁⠇⠑⠑⠍⠂ ⠟⠞⠕ ⠨⠺⠮ ⠓⠕⠞⠊⠞⠑ ⠥⠙⠁⠇⠊⠞⠾ ⠎⠺⠕⠳ ⠎⠞⠗⠁⠝⠊⠉⠥⠲ ⠨⠏⠕⠪⠞⠕⠍⠥⠂ ⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠥⠅⠁⠵⠁⠞⠾ ⠏⠗⠊⠟⠊⠝⠥ ⠥⠙⠁⠇⠑⠝⠊⠫ ⠊ ⠨⠺⠁⠱⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠏⠕ ⠪⠞⠕⠍⠥ ⠏⠕⠺⠕⠙⠥⠲ ⠨⠍⠮ ⠟⠊⠞⠁⠑⠍ ⠨⠺⠁⠱⠊ ⠕⠞⠵⠮⠺⠮ ⠊ ⠏⠮⠞⠁⠑⠍⠎⠫ ⠎⠙⠑⠇⠁⠞⠾ ⠎⠁⠯⠞ ⠇⠥⠟⠱⠑⠖";
+"profile_deactivate_reason_header" = "⠨⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠥⠅⠁⠚⠊⠞⠑ ⠏⠗⠊⠟⠊⠝⠥ ⠥⠙⠁⠇⠑⠝⠊⠫ ⠨⠺⠁⠱⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"profile_deactivate_reason_1" = "⠨⠥ ⠍⠑⠝⠫ ⠑⠎⠞⠾ ⠙⠗⠥⠛⠁⠫ ⠎⠞⠗⠁⠝⠊⠉⠁ ⠝⠁ ⠎⠁⠯⠞⠑";
+"profile_deactivate_reason_1_text" = "⠨⠫ ⠎⠕⠵⠙⠁⠇ ⠝⠕⠺⠥⠳ ⠎⠞⠗⠁⠝⠊⠉⠥ ⠊ ⠞⠑⠏⠑⠗⠾ ⠓⠕⠟⠥ ⠏⠕⠙⠞⠑⠗⠑⠞⠾ ⠎⠺⠕⠡ ⠏⠗⠕⠱⠇⠕⠑⠲";
+"profile_deactivate_reason_2" = "⠨⠎⠁⠯⠞ ⠕⠞⠝⠊⠍⠁⠑⠞ ⠥ ⠍⠑⠝⠫ ⠎⠇⠊⠱⠅⠕⠍ ⠍⠝⠕⠛⠕ ⠺⠗⠑⠍⠑⠝⠊";
+"profile_deactivate_reason_2_text" = "⠨⠏⠥⠎⠞⠾ ⠪⠞⠕⠞ ⠎⠁⠯⠞ ⠓⠕⠗⠕⠱ ⠊ ⠏⠗⠑⠅⠗⠁⠎⠑⠝⠂ ⠝⠕ ⠕⠝ ⠕⠞⠝⠊⠍⠁⠑⠞ ⠥ ⠍⠑⠝⠫ ⠺⠗⠑⠍⠫⠂ ⠅⠕⠞⠕⠗⠕⠑ ⠍⠝⠑ ⠝⠥⠚⠝⠕ ⠙⠇⠫ ⠗⠁⠃⠕⠞⠮ ⠊ ⠚⠊⠵⠝⠊⠲";
+"profile_deactivate_reason_3" = "⠨⠎⠁⠯⠞ ⠎⠕⠙⠑⠗⠚⠊⠞ ⠎⠇⠊⠱⠅⠕⠍ ⠍⠝⠕⠛⠕ ⠝⠑⠏⠗⠊⠑⠍⠇⠑⠍⠮⠓ ⠍⠁⠞⠑⠗⠊⠁⠇⠕⠺";
+"profile_deactivate_reason_3_text" = "⠨⠫ ⠝⠁⠱⠡⠇ ⠙⠕⠎⠞⠁⠞⠕⠟⠝⠕ ⠏⠕⠗⠝⠕⠛⠗⠁⠋⠊⠊ ⠊ ⠏⠊⠗⠁⠞⠎⠅⠕⠛⠕ ⠅⠕⠝⠞⠑⠝⠞⠁ ⠤ ⠓⠺⠁⠞⠊⠞ ⠝⠁ ⠺⠎⠳ ⠚⠊⠵⠝⠾⠲ ⠨⠞⠑⠏⠑⠗⠾ ⠫ ⠥⠓⠕⠚⠥⠲";
+"profile_deactivate_reason_4" = "⠨⠍⠑⠝⠫ ⠃⠑⠎⠏⠕⠅⠕⠊⠞ ⠃⠑⠵⠕⠏⠁⠎⠝⠕⠎⠞⠾ ⠍⠕⠊⠓ ⠙⠁⠝⠝⠮⠓";
+"profile_deactivate_reason_4_text" = "⠨⠵⠁ ⠍⠝⠕⠯ ⠎⠇⠑⠙⠫⠞ ⠊ ⠍⠝⠑ ⠎⠞⠗⠁⠱⠝⠕ ⠵⠙⠑⠎⠾ ⠝⠁⠓⠕⠙⠊⠞⠎⠫⠲ ⠨⠊⠵⠺⠊⠝⠊⠞⠑⠂ ⠫ ⠺⠮⠝⠥⠚⠙⠑⠝ ⠥⠯⠞⠊⠲";
+"profile_deactivate_reason_5" = "⠨⠍⠕⠳ ⠎⠞⠗⠁⠝⠊⠉⠥ ⠝⠑ ⠅⠕⠍⠍⠑⠝⠞⠊⠗⠥⠳⠞";
+"profile_deactivate_reason_5_text" = "⠨⠍⠑⠝⠫ ⠝⠊⠅⠞⠕ ⠝⠑ ⠎⠍⠕⠞⠗⠊⠞ ⠵⠙⠑⠎⠾ ⠊ ⠪⠞⠕ ⠛⠗⠥⠎⠞⠝⠕⠲ ⠨⠺⠮ ⠏⠕⠚⠁⠇⠑⠑⠞⠑ ⠕ ⠞⠕⠍⠂ ⠟⠞⠕ ⠫ ⠥⠱⠡⠇⠲";
+"profile_deactivate_reason_6" = "⠨⠙⠗⠥⠛⠁⠫ ⠏⠗⠊⠟⠊⠝⠁";
+"profile_deactivated_msg" = "⠨⠺⠁⠱⠁ ⠎⠞⠗⠁⠝⠊⠉⠁ <b>⠥⠙⠁⠇⠑⠝⠁</b>⠲<br/><br/>⠨⠑⠎⠇⠊ ⠨⠺⠮ ⠵⠁⠓⠕⠞⠊⠞⠑ ⠎⠝⠕⠺⠁ ⠝⠁⠟⠁⠞⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠾⠎⠫ ⠎⠁⠯⠞⠕⠍⠂ ⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ <a href='/settings/reactivate'>⠺⠕⠎⠎⠞⠁⠝⠕⠺⠊⠞⠾ ⠎⠺⠕⠳ ⠎⠞⠗⠁⠝⠊⠉⠥</a> ⠙⠕ $1⠲";
+"profile_deactivated_status" = "⠨⠎⠞⠗⠁⠝⠊⠉⠁ ⠥⠙⠁⠇⠑⠝⠁";
+"profile_deactivated_info" = "⠨⠎⠞⠗⠁⠝⠊⠉⠁ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠥⠙⠁⠇⠑⠝⠁⠲<br/>⠨⠊⠝⠋⠕⠗⠍⠁⠉⠊⠫ ⠝⠑⠙⠕⠎⠞⠥⠏⠝⠁⠲";
+"share_with_friends" = "⠨⠗⠁⠎⠎⠅⠁⠵⠁⠞⠾ ⠙⠗⠥⠵⠾⠫⠍";
+"end_all_sessions" = "⠨⠎⠃⠗⠕⠎⠊⠞⠾ ⠺⠎⠑ ⠎⠑⠎⠎⠊⠊";
+"end_all_sessions_description" = "⠨⠑⠎⠇⠊ ⠺⠮ ⠓⠕⠞⠊⠞⠑ ⠺⠮⠯⠞⠊ ⠊⠵ $1 ⠎⠕ ⠺⠎⠑⠓ ⠥⠎⠞⠗⠕⠯⠎⠞⠺⠂ ⠝⠁⠚⠍⠊⠞⠑ ⠝⠁ ⠅⠝⠕⠏⠅⠥ ⠝⠊⠚⠑";
+"end_all_sessions_done" = "⠨⠺⠎⠑ ⠎⠑⠎⠎⠊⠊ ⠎⠃⠗⠕⠱⠑⠝⠮⠂ ⠺⠅⠇⠳⠟⠁⠫ ⠍⠕⠃⠊⠇⠾⠝⠮⠑ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫";
+"backdrop_short" = "⠨⠋⠕⠝";
+"backdrop" = "⠨⠋⠕⠝ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"backdrop_desc" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠥⠎⠞⠁⠝⠕⠺⠊⠞⠾ ⠙⠺⠁ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠫ ⠺ ⠅⠁⠟⠑⠎⠞⠺⠑ ⠋⠕⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠮⠲ ⠨⠕⠝⠊ ⠃⠥⠙⠥⠞ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾⠎⠫ ⠏⠕ ⠃⠕⠅⠁⠍ ⠥ ⠞⠑⠓⠂ ⠅⠞⠕ ⠵⠁⠯⠙⠡⠞ ⠝⠁ ⠺⠁⠱⠥ ⠎⠞⠗⠁⠝⠊⠉⠥⠲ ⠨⠎ ⠏⠕⠍⠕⠭⠾⠳ ⠪⠞⠕⠯ ⠺⠕⠵⠍⠕⠚⠝⠕⠎⠞⠊ ⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠙⠕⠃⠁⠺⠊⠞⠾ ⠎⠺⠕⠑⠍⠥ ⠏⠗⠕⠋⠊⠇⠳ ⠃⠕⠇⠾⠱⠑ ⠊⠝⠙⠊⠺⠊⠙⠥⠁⠇⠾⠝⠕⠎⠞⠊⠲";
+"backdrop_warn" = "⠨⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠫ ⠃⠥⠙⠥⠞ ⠗⠁⠎⠏⠕⠇⠕⠚⠑⠝⠮ ⠞⠁⠅⠂ ⠅⠁⠅ ⠝⠁ ⠎⠓⠑⠍⠑ ⠺⠮⠱⠑⠲ ⠨⠊⠓ ⠺⠮⠎⠕⠞⠁ ⠃⠥⠙⠑⠞ ⠁⠺⠞⠕⠍⠁⠞⠊⠟⠑⠎⠅⠊ ⠥⠺⠑⠇⠊⠟⠑⠝⠁⠂ ⠟⠞⠕⠃⠮ ⠕⠝⠊ ⠵⠁⠝⠊⠍⠁⠇⠊ ⠼⠁⠚⠚％ ⠺⠮⠎⠕⠞⠮ ⠪⠅⠗⠁⠝⠁⠂ ⠏⠕⠎⠑⠗⠑⠙⠊⠝⠑ ⠃⠥⠙⠑⠞ ⠗⠁⠵⠍⠮⠞⠊⠑⠲ ⠨⠵⠁⠍⠑⠝⠊⠞⠾ ⠋⠕⠝ ⠕⠎⠝⠕⠺⠝⠕⠛⠕ ⠊⠝⠞⠑⠗⠋⠑⠯⠎⠁ ⠨⠕⠏⠑⠝⠨⠧⠨⠅ ⠊⠇⠊ ⠙⠕⠃⠁⠺⠊⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾ ⠝⠑⠇⠾⠵⠫⠲ ⠨⠋⠕⠝ ⠃⠥⠙⠑⠞ ⠺⠊⠙⠑⠝ ⠞⠕⠇⠾⠅⠕ ⠝⠁ ⠱⠊⠗⠕⠅⠊⠓ ⠍⠕⠝⠊⠞⠕⠗⠁⠓⠲";
+"backdrop_about_adding" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠥⠎⠞⠁⠝⠕⠺⠊⠞⠾ ⠞⠕⠇⠾⠅⠕ ⠼⠁ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠶⠝⠕ ⠃⠥⠙⠑⠞ ⠝⠑⠅⠗⠁⠎⠊⠺⠕⠶⠂ ⠁ ⠞⠁⠅ ⠚⠑ ⠵⠁⠍⠑⠝⠊⠞⠾ ⠞⠕⠇⠾⠅⠕ ⠕⠙⠝⠕⠒ ⠑⠎⠇⠊ ⠥ ⠺⠁⠎ ⠥⠚⠑ ⠎⠞⠕⠊⠞ ⠙⠺⠁⠂ ⠁ ⠺⠮ ⠓⠕⠞⠊⠞⠑ ⠵⠁⠍⠑⠝⠊⠞⠾ ⠺⠞⠕⠗⠕⠑ ⠤ ⠞⠕ ⠵⠁⠛⠗⠥⠚⠁⠯⠞⠑ ⠞⠕⠇⠾⠅⠕ ⠺⠞⠕⠗⠕⠑⠂ ⠏⠑⠗⠺⠕⠑ ⠎⠕⠓⠗⠁⠝⠊⠞⠎⠫⠂ ⠁ ⠟⠞⠕⠃⠮ ⠥⠙⠁⠇⠊⠞⠾ ⠝⠁⠙⠕ ⠝⠁⠚⠁⠞⠾ ⠝⠁ ⠎⠕⠕⠞⠺⠑⠞⠎⠞⠺⠥⠳⠭⠥⠳ ⠅⠝⠕⠏⠅⠥ ⠺⠝⠊⠵⠥⠂ ⠥⠙⠁⠇⠫⠞⠾ ⠏⠕ ⠕⠙⠝⠕⠯ ⠝⠑⠇⠾⠵⠫⠲";
+"backdrop_save" = "⠨⠎⠕⠓⠗⠁⠝⠊⠞⠾ ⠋⠕⠝";
+"backdrop_remove" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠋⠕⠝";
+"backdrop_error_title" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠎⠕⠓⠗⠁⠝⠊⠞⠾ ⠋⠕⠝";
+"backdrop_error_no_media" = "⠨⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠫ ⠏⠕⠺⠗⠑⠚⠙⠑⠝⠮ ⠊⠇⠊ ⠵⠁⠛⠗⠥⠚⠑⠝⠮ ⠝⠑ ⠏⠕⠇⠝⠕⠎⠞⠾⠳";
+"backdrop_succ" = "⠨⠋⠕⠝ ⠎⠕⠓⠗⠁⠝⠡⠝";
+"backdrop_succ_rem" = "⠨⠋⠕⠝ ⠥⠙⠁⠇⠡⠝";
+"backdrop_succ_desc" = "⠨⠊⠵⠍⠑⠝⠑⠝⠊⠫ ⠃⠥⠙⠥⠞ ⠵⠁⠍⠑⠞⠝⠮ ⠙⠗⠥⠛⠊⠍ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫⠍ ⠟⠑⠗⠑⠵ ⠼⠑ ⠍⠊⠝⠥⠞⠲";
+"browse" = "⠨⠕⠃⠵⠕⠗";
+
+/* Two-factor authentication */
+
+"two_factor_authentication" = "⠨⠙⠺⠥⠓⠋⠁⠅⠞⠕⠗⠝⠁⠫ ⠁⠥⠞⠑⠝⠞⠊⠋⠊⠅⠁⠉⠊⠫";
+"two_factor_authentication_disabled" = "⠨⠕⠃⠑⠎⠏⠑⠟⠊⠺⠁⠑⠞ ⠝⠁⠙⠑⠚⠝⠥⠳ ⠵⠁⠭⠊⠞⠥ ⠕⠞ ⠺⠵⠇⠕⠍⠁⠒ ⠙⠇⠫ ⠺⠓⠕⠙⠁ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠥ ⠝⠑⠕⠃⠓⠕⠙⠊⠍⠕ ⠺⠺⠑⠎⠞⠊ ⠅⠕⠙⠂ ⠏⠕⠇⠥⠟⠑⠝⠝⠮⠯ ⠺ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠊ ⠼⠃⠨⠋⠨⠁⠲";
+"two_factor_authentication_enabled" = "⠨⠙⠺⠥⠓⠋⠁⠅⠞⠕⠗⠝⠁⠫ ⠁⠥⠞⠑⠝⠞⠊⠋⠊⠅⠁⠉⠊⠫ ⠺⠅⠇⠳⠟⠑⠝⠁⠲ ⠨⠺⠁⠱⠁ ⠎⠞⠗⠁⠝⠊⠉⠁ ⠵⠁⠭⠊⠭⠑⠝⠁⠲";
+"two_factor_authentication_login" = "⠨⠥ ⠺⠁⠎ ⠺⠅⠇⠳⠟⠑⠝⠁ ⠙⠺⠥⠓⠋⠁⠅⠞⠕⠗⠝⠁⠫ ⠁⠥⠞⠑⠝⠞⠊⠋⠊⠅⠁⠉⠊⠫⠲ ⠨⠙⠇⠫ ⠺⠓⠕⠙⠁ ⠺⠺⠑⠙⠊⠞⠑ ⠅⠕⠙ ⠏⠕⠇⠥⠟⠑⠝⠝⠮⠯ ⠺ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠊⠲";
+"two_factor_authentication_settings_1" = "⠨⠙⠺⠥⠓⠋⠁⠅⠞⠕⠗⠝⠥⠳ ⠁⠥⠞⠑⠝⠞⠊⠋⠊⠅⠁⠉⠊⠳ ⠟⠑⠗⠑⠵ ⠨⠞⠨⠕⠨⠞⠨⠏ ⠍⠕⠚⠝⠕ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠞⠾ ⠙⠁⠚⠑ ⠃⠑⠵ ⠊⠝⠞⠑⠗⠝⠑⠞⠁⠲ ⠨⠙⠇⠫ ⠪⠞⠕⠛⠕ ⠺⠁⠍ ⠏⠕⠝⠁⠙⠕⠃⠊⠞⠎⠫ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑ ⠙⠇⠫ ⠛⠑⠝⠑⠗⠁⠉⠊⠊ ⠅⠕⠙⠕⠺⠲ ⠨⠝⠁⠏⠗⠊⠍⠑⠗⠂ <b>⠨⠛⠕⠕⠛⠇⠑ ⠨⠁⠥⠞⠓⠑⠝⠞⠊⠉⠁⠞⠕⠗</b> ⠙⠇⠫ ⠨⠁⠝⠙⠗⠕⠊⠙ ⠊ ⠊⠨⠕⠨⠎ ⠊⠇⠊ ⠎⠺⠕⠃⠕⠙⠝⠮⠑ <b>⠨⠁⠑⠛⠊⠎ ⠊ ⠁⠝⠙⠨⠕⠨⠞⠨⠏</b> ⠙⠇⠫ ⠨⠁⠝⠙⠗⠕⠊⠙⠲ ⠨⠥⠃⠑⠙⠊⠞⠑⠎⠾⠂ ⠟⠞⠕ ⠝⠁ ⠞⠑⠇⠑⠋⠕⠝⠑ ⠞⠕⠟⠝⠕ ⠥⠎⠞⠁⠝⠕⠺⠇⠑⠝⠁ ⠙⠁⠞⠁ ⠊ ⠺⠗⠑⠍⠫⠲";
+"two_factor_authentication_settings_2" = "⠨⠊⠎⠏⠕⠇⠾⠵⠥⠫ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑ ⠙⠇⠫ ⠙⠺⠥⠓⠋⠁⠅⠞⠕⠗⠝⠕⠯ ⠁⠥⠞⠑⠝⠞⠊⠋⠊⠅⠁⠉⠊⠊⠂ ⠕⠞⠎⠅⠁⠝⠊⠗⠥⠯⠞⠑ ⠏⠗⠊⠺⠑⠙⠑⠝⠝⠮⠯ ⠝⠊⠚⠑ ⠨⠟⠨⠗⠤⠅⠕⠙⠒";
+"two_factor_authentication_settings_3" = "⠊⠇⠊ ⠺⠗⠥⠟⠝⠥⠳ ⠺⠺⠑⠙⠊⠞⠑ ⠎⠑⠅⠗⠑⠞⠝⠮⠯ ⠅⠇⠳⠟⠒ <b>$1</b>⠲";
+"two_factor_authentication_settings_4" = "⠨⠞⠑⠏⠑⠗⠾ ⠺⠺⠑⠙⠊⠞⠑ ⠅⠕⠙⠂ ⠅⠕⠞⠕⠗⠮⠯ ⠺⠁⠍ ⠏⠗⠑⠙⠕⠎⠞⠁⠺⠊⠇⠕ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑⠂ ⠊ ⠏⠁⠗⠕⠇⠾ ⠕⠞ ⠺⠁⠱⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠮⠂ ⠟⠞⠕⠃⠮ ⠍⠮ ⠍⠕⠛⠇⠊ ⠏⠕⠙⠞⠺⠑⠗⠙⠊⠞⠾⠂ ⠟⠞⠕ ⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠺⠮⠲";
+"connect" = "⠨⠏⠕⠙⠅⠇⠳⠟⠊⠞⠾";
+"enable" = "⠨⠺⠅⠇⠳⠟⠊⠞⠾";
+"disable" = "⠨⠕⠞⠅⠇⠳⠟⠊⠞⠾";
+"code" = "⠨⠅⠕⠙";
+"2fa_code" = "⠨⠅⠕⠙ ⠼⠃⠨⠋⠨⠁";
+"incorrect_password" = "⠨⠝⠑⠺⠑⠗⠝⠮⠯ ⠏⠁⠗⠕⠇⠾";
+"incorrect_code" = "⠨⠝⠑⠺⠑⠗⠝⠮⠯ ⠅⠕⠙";
+"incorrect_2fa_code" = "⠨⠝⠑⠺⠑⠗⠝⠮⠯ ⠅⠕⠙ ⠙⠺⠥⠓⠋⠁⠅⠞⠕⠗⠝⠕⠯ ⠁⠥⠞⠑⠝⠞⠊⠋⠊⠅⠁⠉⠊⠊";
+"two_factor_authentication_enabled_message" = "⠨⠙⠺⠥⠓⠋⠁⠅⠞⠕⠗⠝⠁⠫ ⠁⠥⠞⠑⠝⠞⠊⠋⠊⠅⠁⠉⠊⠫ ⠺⠅⠇⠳⠟⠑⠝⠁";
+"two_factor_authentication_enabled_message_description" = "⠨⠺⠁⠱⠥ ⠎⠞⠗⠁⠝⠊⠉⠥ ⠎⠞⠁⠇⠕ ⠞⠗⠥⠙⠝⠑⠑ ⠺⠵⠇⠕⠍⠁⠞⠾⠲ ⠨⠗⠑⠅⠕⠍⠑⠝⠙⠥⠑⠍ ⠺⠁⠍ ⠎⠅⠁⠟⠁⠞⠾ <a href='javascript:viewBackupCodes()'>⠗⠑⠵⠑⠗⠺⠝⠮⠑ ⠅⠕⠙⠮</a>";
+"two_factor_authentication_disabled_message" = "⠨⠙⠺⠥⠓⠋⠁⠅⠞⠕⠗⠝⠁⠫ ⠁⠥⠞⠑⠝⠞⠊⠋⠊⠅⠁⠉⠊⠫ ⠕⠞⠅⠇⠳⠟⠑⠝⠁";
+"view_backup_codes" = "⠨⠏⠕⠎⠍⠕⠞⠗⠑⠞⠾ ⠗⠑⠵⠑⠗⠺⠝⠮⠑ ⠅⠕⠙⠮";
+"backup_codes" = "⠨⠗⠑⠵⠑⠗⠺⠝⠮⠑ ⠅⠕⠙⠮ ⠙⠇⠫ ⠏⠕⠙⠞⠺⠑⠗⠚⠙⠑⠝⠊⠫ ⠺⠓⠕⠙⠁";
+"two_factor_authentication_backup_codes_1" = "⠨⠗⠑⠵⠑⠗⠺⠝⠮⠑ ⠅⠕⠙⠮ ⠏⠕⠵⠺⠕⠇⠫⠳⠞ ⠏⠕⠙⠞⠺⠑⠗⠚⠙⠁⠞⠾ ⠺⠓⠕⠙⠂ ⠅⠕⠛⠙⠁ ⠥ ⠺⠁⠎ ⠝⠑⠞ ⠙⠕⠎⠞⠥⠏⠁ ⠅ ⠞⠑⠇⠑⠋⠕⠝⠥⠂ ⠝⠁⠏⠗⠊⠍⠑⠗⠂ ⠺ ⠏⠥⠞⠑⠱⠑⠎⠞⠺⠊⠊⠲";
+"two_factor_authentication_backup_codes_2" = "⠨⠥ ⠺⠁⠎ ⠑⠎⠞⠾ ⠑⠭⠡ <b>⠼⠁⠚ ⠅⠕⠙⠕⠺</b>⠂ ⠅⠁⠚⠙⠮⠍ ⠅⠕⠙⠕⠍ ⠍⠕⠚⠝⠕ ⠺⠕⠎⠏⠕⠇⠾⠵⠕⠺⠁⠞⠾⠎⠫ ⠞⠕⠇⠾⠅⠕ ⠕⠙⠊⠝ ⠗⠁⠵⠲ ⠨⠗⠁⠎⠏⠑⠟⠁⠞⠁⠯⠞⠑ ⠊⠓⠂ ⠥⠃⠑⠗⠊⠞⠑ ⠺ ⠝⠁⠙⠑⠚⠝⠕⠑ ⠍⠑⠎⠞⠕ ⠊ ⠊⠎⠏⠕⠇⠾⠵⠥⠯⠞⠑⠂ ⠅⠕⠛⠙⠁ ⠏⠕⠞⠗⠑⠃⠥⠳⠞⠎⠫ ⠅⠕⠙⠮ ⠙⠇⠫ ⠏⠕⠙⠞⠺⠑⠗⠚⠙⠑⠝⠊⠫ ⠺⠓⠕⠙⠁⠲";
+"two_factor_authentication_backup_codes_3" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠏⠕⠇⠥⠟⠊⠞⠾ ⠝⠕⠺⠮⠑ ⠅⠕⠙⠮⠂ ⠑⠎⠇⠊ ⠕⠝⠊ ⠵⠁⠅⠁⠝⠟⠊⠺⠁⠳⠞⠎⠫⠲ ⠨⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠮ ⠞⠕⠇⠾⠅⠕ ⠏⠕⠎⠇⠑⠙⠝⠊⠑ ⠎⠕⠵⠙⠁⠝⠝⠮⠑ ⠗⠑⠵⠑⠗⠺⠝⠮⠑ ⠅⠕⠙⠮⠲";
+"viewing_backup_codes" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗ ⠗⠑⠵⠑⠗⠺⠝⠮⠓ ⠅⠕⠙⠕⠺";
+"disable_2fa" = "⠨⠕⠞⠅⠇⠳⠟⠊⠞⠾ ⠼⠃⠨⠋⠨⠁";
+"viewing" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗⠑⠞⠾";
+
+/* OAuth */
+"identifies_itself_as" = "⠊⠙⠑⠝⠞⠊⠋⠊⠉⠊⠗⠥⠳⠭⠑⠑ ⠎⠑⠃⠫ ⠅⠁⠅ $1";
+"located_at_url" = "⠗⠁⠎⠏⠕⠇⠁⠛⠁⠳⠭⠑⠑⠎⠫ ⠏⠕ ⠁⠙⠗⠑⠎⠥ $1";
+"wants_your_token" = "⠵⠁⠏⠗⠁⠱⠊⠺⠁⠑⠞ ⠙⠕⠎⠞⠥⠏ ⠅ ⠺⠁⠱⠑⠍⠥ ⠁⠅⠅⠁⠥⠝⠞⠥";
+"app_will_have_access_to" = "⠨⠏⠗⠊⠇⠕⠚⠑⠝⠊⠳ ⠃⠥⠙⠥⠞ ⠙⠕⠎⠞⠥⠏⠝⠮⠒";
+"oauth_scope_all" = "⠊⠝⠋⠕⠗⠍⠁⠉⠊⠫ ⠎⠞⠗⠁⠝⠊⠉⠮⠂ ⠕⠃⠝⠕⠺⠇⠑⠝⠊⠑ ⠎⠞⠁⠞⠥⠎⠁⠂ ⠎⠏⠊⠎⠕⠅ ⠙⠗⠥⠵⠑⠯⠂ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊⠂ ⠏⠥⠃⠇⠊⠅⠁⠉⠊⠫ ⠵⠁⠏⠊⠎⠑⠯⠂ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊⠂ ⠺⠊⠙⠑⠕⠂ ⠥⠺⠑⠙⠕⠍⠇⠑⠝⠊⠫⠂ ⠎⠕⠕⠃⠭⠑⠝⠊⠫⠂ ⠏⠕⠙⠁⠗⠅⠊⠂ <b>⠺⠁⠱ ⠁⠙⠗⠑⠎ ⠪⠇⠑⠅⠞⠗⠕⠝⠝⠕⠯ ⠏⠕⠟⠞⠮</b>⠂ ⠕⠏⠗⠕⠎⠮⠂ ⠛⠗⠥⠏⠏⠮⠂ ⠕⠃⠎⠥⠚⠙⠑⠝⠊⠫⠂ ⠵⠁⠍⠑⠞⠅⠊⠂ <b>⠛⠕⠇⠕⠎⠁</b>⠂ ⠇⠁⠯⠅⠊ ⠊ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊";
+"oauth_grant" = "⠨⠗⠁⠵⠗⠑⠱⠊⠞⠾";
+"oauth_deny" = "⠨⠕⠞⠍⠑⠝⠁";
+"oauth_app_twofactor" = "⠨⠏⠑⠗⠑⠙ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠝⠊⠑⠍ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫ $1⠂ ⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠺⠺⠑⠙⠊⠞⠑ ⠅⠕⠙ ⠙⠺⠥⠓⠋⠁⠅⠞⠕⠗⠝⠕⠯ ⠁⠥⠞⠑⠝⠞⠊⠋⠊⠅⠁⠉⠊⠊⠂ ⠏⠕⠇⠥⠟⠑⠝⠝⠮⠯ ⠺ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠊⠲";
+
+/* Sorting */
+
+"sort_randomly" = "⠨⠎⠕⠗⠞⠊⠗⠕⠺⠁⠞⠾ ⠎⠇⠥⠟⠁⠯⠝⠕";
+"sort_up" = "⠨⠎⠕⠗⠞⠊⠗⠕⠺⠁⠞⠾ ⠏⠕ ⠙⠁⠞⠑ ⠎⠕⠵⠙⠁⠝⠊⠫ ⠺⠺⠑⠗⠓";
+"sort_down" = "⠨⠎⠕⠗⠞⠊⠗⠕⠺⠁⠞⠾ ⠏⠕ ⠙⠁⠞⠑ ⠎⠕⠵⠙⠁⠝⠊⠫ ⠺⠝⠊⠵";
+
+"new_first" = "⠨⠎⠝⠁⠟⠁⠇⠁ ⠝⠕⠺⠮⠑";
+"old_first" = "⠨⠎⠝⠁⠟⠁⠇⠁ ⠎⠞⠁⠗⠮⠑";
+
+/* Videos */
+
+"videos" = "⠨⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"video" = "⠨⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠾";
+"upload_video" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠺⠊⠙⠑⠕";
+"video_uploaded" = "⠨⠵⠁⠛⠗⠥⠚⠑⠝⠕";
+"video_updated" = "⠨⠕⠃⠝⠕⠺⠇⠑⠝⠕";
+"video_link_to_yt" = "⠨⠎⠎⠮⠇⠅⠁ ⠝⠁ ⠨⠽⠕⠥⠨⠞⠥⠃⠑";
+"info_name" = "⠨⠝⠁⠵⠺⠁⠝⠊⠑";
+"info_description" = "⠨⠕⠏⠊⠎⠁⠝⠊⠑";
+"info_uploaded_by" = "⠨⠵⠁⠛⠗⠥⠵⠊⠇";
+"info_upload_date" = "⠨⠙⠁⠞⠁ ⠵⠁⠛⠗⠥⠵⠅⠊";
+"videos_zero" = "⠨⠝⠑⠞ ⠺⠊⠙⠑⠕";
+"videos_one" = "$1 ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠾";
+"videos_few" = "$1 ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"videos_many" = "$1 ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠑⠯";
+"videos_other" = "$1 ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠑⠯";
+"view_video" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗";
+"change_video" = "⠨⠊⠵⠍⠑⠝⠊⠞⠾ ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠾";
+"unknown_video" = "⠨⠪⠞⠁ ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠾ ⠝⠑ ⠏⠕⠙⠙⠑⠗⠚⠊⠺⠁⠑⠞⠎⠫ ⠺ ⠺⠁⠱⠑⠯ ⠺⠑⠗⠎⠊⠊ ⠨⠕⠏⠑⠝⠨⠧⠨⠅⠲";
+
+"selecting_video" = "⠨⠺⠮⠃⠕⠗ ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠑⠯";
+"upload_new_video" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠝⠕⠺⠕⠑ ⠺⠊⠙⠑⠕";
+"max_attached_videos" = "⠨⠍⠁⠅⠎⠊⠍⠥⠍ ⠼⠁⠚ ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠑⠯";
+"max_attached_photos" = "⠨⠍⠁⠅⠎⠊⠍⠥⠍ ⠼⠁⠚ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠯";
+"max_attached_audios" = "⠨⠍⠁⠅⠎⠊⠍⠥⠍ ⠼⠁⠚ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯";
+"no_videos" = "⠨⠥ ⠺⠁⠎ ⠝⠑⠞ ⠺⠊⠙⠑⠕⠲";
+"no_videos_results" = "⠨⠝⠑⠞ ⠗⠑⠵⠥⠇⠾⠞⠁⠞⠕⠺⠲";
+
+"video_file_upload" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠋⠁⠯⠇";
+"video_youtube_upload" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠎ ⠨⠽⠕⠥⠨⠞⠥⠃⠑";
+
+/* Audios */
+
+"my" = "⠨⠍⠕⠡";
+"audios" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"audio" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾";
+"playlist" = "⠨⠏⠇⠑⠯⠇⠊⠎⠞";
+"upload_audio" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠁⠥⠙⠊⠕";
+"upload_audio_to_group" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠁⠥⠙⠊⠕ ⠺ ⠛⠗⠥⠏⠏⠥";
+
+"performer" = "⠨⠊⠎⠏⠕⠇⠝⠊⠞⠑⠇⠾";
+"audio_name" = "⠨⠝⠁⠵⠺⠁⠝⠊⠑";
+"genre" = "⠨⠚⠁⠝⠗";
+"lyrics" = "⠨⠞⠑⠅⠎⠞";
+
+"select_another_file" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠑⠭⠡";
+
+"limits" = "⠨⠕⠛⠗⠁⠝⠊⠟⠑⠝⠊⠫";
+"select_audio" = "⠨⠺⠮⠃⠑⠗⠊⠞⠑ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾ ⠝⠁ ⠨⠺⠁⠱⠑⠍ ⠅⠕⠍⠏⠾⠳⠞⠑⠗⠑";
+"audio_requirements" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾ ⠙⠕⠇⠚⠝⠁ ⠃⠮⠞⠾ ⠙⠇⠊⠝⠕⠯ ⠕⠞ $1 ⠉⠑⠅⠥⠝⠙ ⠙⠕ $2 ⠍⠊⠝⠥⠞ ⠊ ⠗⠁⠵⠍⠑⠗⠕⠍ ⠙⠕ $3 ⠨⠍⠨⠃⠂ ⠁ ⠞⠁⠅⠚⠑ ⠙⠕⠇⠚⠝⠁ ⠎⠕⠙⠑⠗⠚⠁⠞⠾ ⠁⠥⠙⠊⠕⠏⠕⠞⠕⠅⠲";
+"audio_requirements_2" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾ ⠝⠑ ⠙⠕⠇⠚⠝⠁ ⠝⠁⠗⠥⠱⠁⠞⠾ ⠁⠺⠞⠕⠗⠎⠅⠊⠑ ⠊ ⠎⠍⠑⠚⠝⠮⠑ ⠏⠗⠁⠺⠁⠲";
+"you_can_also_add_audio_using" = "⠨⠺⠮ ⠞⠁⠅⠚⠑ ⠍⠕⠚⠑⠞⠑ ⠙⠕⠃⠁⠺⠊⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾ ⠊⠵ ⠟⠊⠎⠇⠁ ⠥⠚⠑ ⠵⠁⠛⠗⠥⠚⠑⠝⠝⠮⠓ ⠋⠁⠯⠇⠕⠺⠂ ⠺⠕⠎⠏⠕⠇⠾⠵⠕⠺⠁⠺⠱⠊⠎⠾";
+"search_audio_inst" = "⠏⠕⠊⠎⠅⠕⠍ ⠏⠕ ⠁⠥⠙⠊⠕";
+
+"audio_embed_not_found" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠁";
+"audio_embed_deleted" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾ ⠃⠮⠇⠁ ⠥⠙⠁⠇⠑⠝⠁";
+"audio_embed_withdrawn" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾ ⠃⠮⠇⠁ ⠊⠵⠷⠫⠞⠁ ⠏⠕ ⠕⠃⠗⠁⠭⠑⠝⠊⠳ ⠏⠗⠁⠺⠕⠕⠃⠇⠁⠙⠁⠞⠑⠇⠫⠲";
+"audio_embed_forbidden" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊ ⠏⠗⠊⠺⠁⠞⠝⠕⠎⠞⠊ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠝⠑ ⠏⠕⠵⠺⠕⠇⠫⠳⠞ ⠺⠎⠞⠗⠁⠊⠺⠁⠞⠾ ⠪⠞⠥ ⠅⠕⠍⠏⠕⠵⠊⠉⠊⠳";
+"audio_embed_processing" = "⠨⠁⠥⠙⠊⠕ ⠝⠁⠓⠕⠙⠊⠞⠎⠫ ⠺ ⠕⠃⠗⠁⠃⠕⠞⠅⠑⠲";
+"audio_embed_processing_bait" = "⠨⠺⠎⠡ ⠗⠁⠺⠝⠕ ⠓⠕⠟⠥ ⠺⠕⠎⠏⠗⠕⠊⠵⠺⠑⠎⠞⠊";
+
+"audios_count_zero" = "⠨⠝⠑⠞ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯";
+"audios_count_one" = "$1 ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾";
+"audios_count_few" = "$1 ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"audios_count_many" = "$1 ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯";
+"audios_count_other" = "$1 ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯";
+
+"track_unknown" = "⠨⠝⠑⠊⠵⠺⠑⠎⠞⠑⠝";
+"track_noname" = "⠨⠃⠑⠵ ⠝⠁⠵⠺⠁⠝⠊⠫";
+
+"my_music" = "⠨⠍⠕⠫ ⠍⠥⠵⠮⠅⠁";
+"music_user" = "⠨⠍⠥⠵⠮⠅⠁ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"music_club" = "⠨⠍⠥⠵⠮⠅⠁ ⠛⠗⠥⠏⠏⠮";
+"audio_new" = "⠨⠝⠕⠺⠕⠑";
+"audio_popular" = "⠨⠏⠕⠏⠥⠇⠫⠗⠝⠕⠑";
+"audio_search" = "⠨⠏⠕⠊⠎⠅";
+
+"my_audios_small" = "⠨⠍⠕⠊ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"my_audios_small_uploaded" = "⠨⠵⠁⠛⠗⠥⠚⠑⠝⠝⠕⠑";
+"my_playlists" = "⠨⠍⠕⠊ ⠏⠇⠑⠯⠇⠊⠎⠞⠮";
+"playlists" = "⠨⠏⠇⠑⠯⠇⠊⠎⠞⠮";
+"audios_explicit" = "⠨⠎⠕⠙⠑⠗⠚⠊⠞ ⠝⠑⠉⠑⠝⠵⠥⠗⠝⠥⠳ ⠇⠑⠅⠎⠊⠅⠥";
+"audios_unlisted" = "⠨⠎⠅⠗⠮⠞⠕ ⠊⠵ ⠏⠕⠊⠎⠅⠁";
+"withdrawn" = "⠨⠊⠵⠷⠫⠞⠕";
+"deleted" = "⠨⠥⠙⠁⠇⠑⠝⠕";
+"owner" = "⠨⠺⠇⠁⠙⠑⠇⠑⠉";
+"searchable" = "⠨⠙⠕⠎⠞⠥⠏⠝⠕ ⠺ ⠏⠕⠊⠎⠅⠑";
+
+"select_audio" = "⠨⠺⠮⠃⠗⠁⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"no_playlists_thisuser" = "⠨⠺⠮ ⠑⠭⠡ ⠝⠑ ⠙⠕⠃⠁⠺⠇⠫⠇⠊ ⠏⠇⠑⠯⠇⠊⠎⠞⠕⠺⠲";
+"no_playlists_user" = "⠨⠪⠞⠕⠞ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠑⠭⠡ ⠝⠑ ⠙⠕⠃⠁⠺⠇⠫⠇ ⠏⠇⠑⠯⠇⠊⠎⠞⠕⠺⠲";
+"no_playlists_club" = "⠨⠪⠞⠁ ⠛⠗⠥⠏⠏⠁ ⠑⠭⠡ ⠝⠑ ⠙⠕⠃⠁⠺⠇⠫⠇⠁ ⠏⠇⠑⠯⠇⠊⠎⠞⠕⠺⠲";
+
+"no_audios_thisuser" = "⠨⠺⠮ ⠑⠭⠡ ⠝⠑ ⠙⠕⠃⠁⠺⠇⠫⠇⠊ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯⠲";
+"no_audios_user" = "⠨⠪⠞⠕⠞ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠑⠭⠡ ⠝⠑ ⠙⠕⠃⠁⠺⠇⠫⠇ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯⠲";
+"no_audios_club" = "⠨⠪⠞⠁ ⠛⠗⠥⠏⠏⠁ ⠑⠭⠡ ⠝⠑ ⠙⠕⠃⠁⠺⠇⠫⠇⠁ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯⠲";
+
+"new_playlist" = "⠨⠝⠕⠺⠮⠯ ⠏⠇⠑⠯⠇⠊⠎⠞";
+"created_playlist" = "⠎⠕⠵⠙⠁⠝";
+"updated_playlist" = "⠕⠃⠝⠕⠺⠇⠡⠝";
+"bookmark" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠺ ⠅⠕⠇⠇⠑⠅⠉⠊⠳";
+"unbookmark" = "⠨⠥⠃⠗⠁⠞⠾ ⠊⠵ ⠅⠕⠇⠇⠑⠅⠉⠊⠊";
+"empty_playlist" = "⠨⠺ ⠪⠞⠕⠍ ⠏⠇⠑⠯⠇⠊⠎⠞⠑ ⠝⠑⠞ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯⠲";
+"edit_playlist" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠏⠇⠑⠯⠇⠊⠎⠞";
+"unable_to_load_queue" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠕⠟⠑⠗⠑⠙⠾⠲";
+
+"fully_delete_audio" = "⠨⠏⠕⠇⠝⠕⠎⠞⠾⠳ ⠥⠙⠁⠇⠊⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾";
+"attach_audio" = "⠨⠏⠗⠊⠅⠗⠑⠏⠊⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾";
+"detach_audio" = "⠨⠕⠞⠅⠗⠑⠏⠊⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾";
+
+"show_more_audios" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠃⠕⠇⠾⠱⠑ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯";
+"add_to_playlist" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠺ ⠏⠇⠑⠯⠇⠊⠎⠞";
+"remove_from_playlist" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠊⠵ ⠏⠇⠑⠯⠇⠊⠎⠞⠁";
+"delete_playlist" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠏⠇⠑⠯⠇⠊⠎⠞";
+"playlist_cover" = "⠨⠕⠃⠇⠕⠚⠅⠁ ⠏⠇⠑⠯⠇⠊⠎⠞⠁";
+"playlists_user" = "⠨⠏⠇⠑⠯⠇⠊⠎⠞⠮ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"playlists_club" = "⠨⠏⠇⠑⠯⠇⠊⠎⠞⠮ ⠛⠗⠥⠏⠏⠮";
+"change_cover" = "⠨⠎⠍⠑⠝⠊⠞⠾ ⠕⠃⠇⠕⠚⠅⠥";
+"add_audio_verb" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+
+"add_audio_to_playlist_description" = "⠨⠅⠝⠕⠏⠅⠁ ⠦⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊⠴ ⠏⠕⠅⠁⠵⠮⠺⠁⠑⠞ ⠥⠚⠑ ⠵⠁⠛⠗⠥⠚⠑⠝⠝⠮⠑ ⠏⠑⠎⠝⠊⠲ ⠨⠑⠎⠇⠊ ⠓⠕⠞⠊⠞⠑ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠝⠕⠺⠥⠳ ⠍⠥⠵⠮⠅⠥ ⠺ ⠏⠇⠑⠯⠇⠊⠎⠞ ⠊ ⠁⠺⠞⠕⠍⠁⠞⠊⠟⠑⠎⠅⠊ ⠏⠗⠊⠺⠫⠵⠁⠞⠾ ⠑⠛⠕ ⠅ ⠏⠑⠎⠝⠫⠍⠂ ⠏⠕⠎⠇⠑ ⠎⠕⠵⠙⠁⠝⠊⠫ ⠏⠇⠑⠯⠇⠊⠎⠞⠁ ⠝⠁⠚⠍⠊⠞⠑ ⠅⠝⠕⠏⠅⠥ ⠦⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠁⠥⠙⠊⠕⠴⠲";
+
+"minutes_count_zero" = "⠙⠇⠊⠞⠎⠫ ⠝⠕⠇⠾ ⠍⠊⠝⠥⠞";
+"minutes_count_one" = "⠙⠇⠊⠞⠎⠫ $1 ⠍⠊⠝⠥⠞⠥";
+"minutes_count_few" = "⠙⠇⠊⠞⠎⠫ $1 ⠍⠊⠝⠥⠞⠮";
+"minutes_count_many" = "⠙⠇⠊⠞⠎⠫ $1 ⠍⠊⠝⠥⠞";
+"minutes_count_other" = "⠙⠇⠊⠞⠎⠫ $1 ⠍⠊⠝⠥⠞";
+
+"listens_count_zero" = "⠝⠑⠞ ⠏⠗⠕⠎⠇⠥⠱⠊⠺⠁⠝⠊⠯";
+"listens_count_one" = "$1 ⠏⠗⠕⠎⠇⠥⠱⠊⠺⠁⠝⠊⠑";
+"listens_count_few" = "$1 ⠏⠗⠕⠎⠇⠥⠱⠊⠺⠁⠝⠊⠫";
+"listens_count_many" = "$1 ⠏⠗⠕⠎⠇⠥⠱⠊⠺⠁⠝⠊⠯";
+"listens_count_other" = "$1 ⠏⠗⠕⠎⠇⠥⠱⠊⠺⠁⠝⠊⠯";
+
+"add_audio_to_club" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠁⠥⠙⠊⠕ ⠺ ⠛⠗⠥⠏⠏⠥";
+"add_audio" = "⠨⠙⠕⠃⠁⠺⠇⠑⠝⠊⠑ ⠁⠥⠙⠊⠕";
+"add_audio_limitations" = "⠨⠍⠕⠚⠝⠕ ⠺⠮⠃⠗⠁⠞⠾ ⠙⠕ ⠼⠁⠚ ⠛⠗⠥⠏⠏/⠏⠇⠑⠯⠇⠊⠎⠞⠕⠺⠲";
+"to_club" = "⠨⠺ ⠛⠗⠥⠏⠏⠥";
+"to_playlist" = "⠨⠺ ⠏⠇⠑⠯⠇⠊⠎⠞";
+
+"audio_was_successfully_added" = "⠨⠁⠥⠙⠊⠕ ⠃⠮⠇⠊ ⠥⠎⠏⠑⠱⠝⠕ ⠙⠕⠃⠁⠺⠇⠑⠝⠮⠲";
+
+"what_club_add" = "⠨⠺ ⠅⠁⠅⠥⠳ ⠛⠗⠥⠏⠏⠥ ⠺⠮ ⠓⠕⠞⠊⠞⠑ ⠙⠕⠃⠁⠺⠊⠞⠾ ⠏⠑⠎⠝⠳⠢";
+"group_has_audio" = "⠨⠥ ⠛⠗⠥⠏⠏⠮ ⠥⠚⠑ ⠑⠎⠞⠾ ⠪⠞⠁ ⠏⠑⠎⠝⠫⠲";
+"group_hasnt_audio" = "⠨⠥ ⠛⠗⠥⠏⠏⠮ ⠝⠑⠞ ⠪⠞⠕⠯ ⠏⠑⠎⠝⠊⠲";
+
+"by_name" = "⠏⠕ ⠅⠕⠍⠏⠕⠵⠊⠉⠊⠫⠍";
+"by_performer" = "⠏⠕ ⠊⠎⠏⠕⠇⠝⠊⠞⠑⠇⠳";
+"no_access_clubs" = "⠨⠝⠑⠞ ⠛⠗⠥⠏⠏⠂ ⠛⠙⠑ ⠺⠮ ⠫⠺⠇⠫⠑⠞⠑⠎⠾ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍⠲";
+"no_access_playlists" = "⠨⠺⠮ ⠑⠭⠡ ⠝⠑ ⠎⠕⠵⠙⠁⠺⠁⠇⠊ ⠏⠇⠑⠯⠇⠊⠎⠞⠕⠺⠲";
+"audio_successfully_uploaded" = "⠨⠁⠥⠙⠊⠕ ⠥⠎⠏⠑⠱⠝⠕ ⠵⠁⠛⠗⠥⠚⠑⠝⠕ ⠊ ⠝⠁ ⠙⠁⠝⠝⠮⠯ ⠍⠕⠍⠑⠝⠞ ⠕⠃⠗⠁⠃⠁⠞⠮⠺⠁⠑⠞⠎⠫⠲";
+
+"broadcast_audio" = "⠨⠞⠗⠁⠝⠎⠇⠊⠗⠕⠺⠁⠞⠾ ⠁⠥⠙⠊⠕ ⠺ ⠎⠞⠁⠞⠥⠎";
+"sure_delete_playlist" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠥⠙⠁⠇⠊⠞⠾ ⠪⠞⠕⠞ ⠏⠇⠑⠯⠇⠊⠎⠞⠢";
+"edit_audio" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾";
+"audio_edit_album" = "⠨⠏⠇⠑⠯⠇⠊⠎⠞";
+"audios_group" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊ ⠛⠗⠥⠏⠏⠮";
+"playlists_group" = "⠨⠏⠇⠑⠯⠇⠊⠎⠞⠮ ⠛⠗⠥⠏⠏⠮";
+
+"play_tip" = "⠨⠏⠗⠕⠊⠛⠗⠮⠺⠁⠝⠊⠑/⠏⠁⠥⠵⠁";
+"repeat_tip" = "⠨⠏⠕⠺⠞⠕⠗⠑⠝⠊⠑";
+"shuffle_tip" = "⠨⠏⠑⠗⠑⠍⠑⠱⠁⠞⠾";
+"mute_tip" = "⠨⠵⠁⠛⠇⠥⠱⠊⠞⠾";
+"mute_tip_noun" = "⠨⠵⠁⠛⠇⠥⠱⠑⠝⠕";
+"playlist_hide_from_search" = "⠨⠝⠑ ⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾ ⠺ ⠏⠕⠊⠎⠅⠑";
+"confirm_deleting_audio" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠏⠕⠇⠝⠕⠎⠞⠾⠳ ⠥⠙⠁⠇⠊⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾⠢";
+
+"copy_link_to_audio" = "⠨⠅⠕⠏⠊⠗⠕⠺⠁⠞⠾ ⠎⠎⠮⠇⠅⠥ ⠝⠁ ⠁⠥⠙⠊⠕";
+"copy_link_to_audio_error_not_selected_track" = "⠨⠞⠗⠑⠅ ⠝⠑ ⠺⠮⠃⠗⠁⠝";
+"audio_ctx_add_to_group" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠺ ⠛⠗⠥⠏⠏⠥";
+"audio_ctx_add_to_playlist" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠺ ⠏⠇⠑⠯⠇⠊⠎⠞";
+"audio_ctx_play_next" = "⠨⠺⠕⠎⠏⠗⠕⠊⠵⠺⠑⠎⠞⠊ ⠎⠇⠑⠙⠥⠳⠭⠊⠍";
+"audio_ctx_clear_context" = "⠨⠕⠟⠊⠎⠞⠊⠞⠾ ⠎⠏⠊⠎⠕⠅ ⠞⠗⠑⠅⠕⠺";
+"audio_ctx_show_count" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠏⠁⠛⠊⠝⠁⠞⠕⠗";
+
+"is_x_audio_zero" = "⠨⠝⠑⠞⠥ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯";
+"is_x_audio_one" = "⠨⠺⠎⠑⠛⠕ $1 ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾⠲";
+"is_x_audio_few" = "⠨⠺⠎⠑⠛⠕ $1 ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊⠲";
+"is_x_audio_many" = "⠨⠺⠎⠑⠛⠕ $1 ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯⠲";
+"is_x_audio_other" = "⠨⠺⠎⠑⠛⠕ $1 ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯⠲";
+
+/* Notifications */
+
+"feedback" = "⠨⠕⠞⠺⠑⠞⠮";
+"unread" = "⠨⠝⠑⠏⠗⠕⠟⠊⠞⠁⠝⠝⠕⠑";
+"unread_messages" = "⠨⠝⠑⠏⠗⠕⠟⠊⠞⠁⠝⠝⠮⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"archive" = "⠨⠁⠗⠓⠊⠺";
+"notifications_like" = "$1 ⠕⠉⠑⠝⠊⠇ ⠺⠁⠱⠥ $2⠵⠁⠏⠊⠎⠾$3 ⠕⠞ $4";
+"notifications_repost" = "$1 ⠏⠕⠙⠑⠇⠊⠇⠎⠫⠶⠤⠇⠁⠎⠾⠶ ⠺⠁⠱⠑⠯ $2⠵⠁⠏⠊⠎⠾⠳$3 ⠕⠞ $4";
+"notifications_comment_under" = "$1 ⠕⠎⠞⠁⠺⠊⠇⠶⠤⠇⠁⠶ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠏⠕⠙ $2";
+"notifications_under_note" = "⠺⠁⠱⠑⠯ $3⠵⠁⠍⠑⠞⠅⠕⠯$4";
+"notifications_under_photo" = "⠺⠁⠱⠊⠍ $3⠋⠕⠞⠕$4";
+"notifications_under_post" = "⠺⠁⠱⠑⠯ $3⠵⠁⠏⠊⠎⠾⠳$4 ⠕⠞ $5";
+"notifications_under_video" = "⠺⠁⠱⠊⠍ $3⠺⠊⠙⠑⠕$4";
+"notifications_post" = "$1 ⠝⠁⠏⠊⠎⠁⠇⠶⠤⠇⠁⠶ $2⠵⠁⠏⠊⠎⠾$3 ⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠑⠝⠑⠒ $4";
+"notifications_appoint" = "$1 ⠝⠁⠵⠝⠁⠟⠊⠇ ⠺⠁⠎ ⠗⠥⠅⠕⠺⠕⠙⠊⠞⠑⠇⠑⠍ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁ $2";
+"nt_liked_yours" = "⠏⠕⠝⠗⠁⠺⠊⠇⠎⠫ ⠺⠁⠱";
+"nt_shared_yours" = "⠏⠕⠙⠑⠇⠊⠇⠎⠫⠶⠤⠁⠎⠾⠶ ⠺⠁⠱⠊⠍";
+"nt_commented_yours" = "⠕⠎⠞⠁⠺⠊⠇⠶⠁⠶ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠏⠕⠙";
+"nt_replied_yours" = "⠕⠞⠺⠑⠞⠊⠇⠶⠁⠶ ⠝⠁ ⠺⠁⠱ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠏⠕⠙";
+"nt_written_on_your_wall" = "⠝⠁⠏⠊⠎⠁⠇⠶⠁⠶ ⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠑⠝⠑";
+"nt_accepted_your_post" = "⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠇⠕ ⠺⠁⠱⠥ ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠝⠥⠳";
+"nt_in_club" = "⠨⠺ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠑";
+"nt_new_suggested_posts" = "⠝⠕⠺⠮⠑ ⠵⠁⠏⠊⠎⠊ ⠺ ⠏⠗⠑⠙⠇⠕⠚⠅⠑";
+"nt_made_you_admin" = "⠝⠁⠵⠝⠁⠟⠊⠇⠶⠁⠶ ⠺⠁⠎ ⠗⠥⠅⠕⠺⠕⠙⠊⠞⠑⠇⠑⠍ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁";
+"nt_from" = "⠕⠞";
+"nt_yours_adjective" = "⠺⠁⠱⠊⠍";
+"nt_yours_feminitive_adjective" = "⠺⠁⠱⠑⠯";
+"nt_post_nominative" = "⠏⠕⠎⠞";
+"nt_comment_nominative" = "⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯";
+"nt_post_instrumental" = "⠏⠕⠎⠞⠕⠍";
+"nt_note_instrumental" = "⠵⠁⠍⠑⠞⠅⠕⠯";
+"nt_photo_instrumental" = "⠋⠕⠞⠕⠛⠗⠁⠋⠊⠑⠯";
+"nt_topic_instrumental" = "⠞⠑⠍⠕⠯";
+"nt_playlist_instrumental" = "⠏⠇⠑⠯⠇⠊⠎⠞⠕⠍";
+
+"nt_you_were_mentioned_u" = "⠨⠺⠁⠎ ⠥⠏⠕⠍⠫⠝⠥⠇ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾";
+"nt_you_were_mentioned_g" = "⠨⠺⠁⠎ ⠥⠏⠕⠍⠫⠝⠥⠇⠕ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠕";
+"nt_mention_in_post_or_comms" = "⠺ ⠏⠕⠎⠞⠑ ⠊⠇⠊ ⠺ ⠕⠙⠝⠕⠯ ⠊⠵ ⠺⠑⠞⠕⠅ ⠑⠛⠕ ⠕⠃⠎⠥⠚⠙⠑⠝⠊⠫";
+"nt_mention_in_photo" = "⠺ ⠕⠃⠎⠥⠚⠙⠑⠝⠊⠊ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"nt_mention_in_video" = "⠺ ⠕⠃⠎⠥⠚⠙⠑⠝⠊⠊ ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"nt_mention_in_note" = "⠺ ⠕⠃⠎⠥⠚⠙⠑⠝⠊⠊ ⠵⠁⠍⠑⠞⠅⠊";
+"nt_mention_in_topic" = "⠺ ⠕⠃⠎⠥⠚⠙⠑⠝⠊⠊";
+"nt_post_small" = "⠵⠁⠏⠊⠎⠾";
+"nt_sent_gift" = "⠕⠞⠏⠗⠁⠺⠊⠇ ⠺⠁⠍ ⠏⠕⠙⠁⠗⠕⠅";
+"notif_3_14_18" = "⠨⠺⠁⠍ ⠝⠁⠏⠊⠎⠁⠇⠊ ⠝⠁ ⠎⠞⠑⠝⠑";
+"notif_0_14_18" = "⠨⠺⠁⠱⠥ ⠵⠁⠏⠊⠎⠾ ⠕⠉⠑⠝⠊⠇⠊";
+"notif_0_6_18" = "⠨⠺⠁⠱ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠕⠉⠑⠝⠊⠇⠊";
+"notif_4_18_14" = "⠨⠺⠁⠉ ⠥⠏⠕⠍⠫⠝⠥⠇ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾";
+"notif_4_5_14" = "⠨⠺⠁⠉ ⠥⠏⠕⠍⠫⠝⠥⠇⠕ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠕";
+"notif_2_14_18" = "⠨⠺⠁⠍ ⠕⠎⠞⠁⠺⠊⠇⠊ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯";
+
+/* Time */
+
+"time_at_sp" = " ⠺ ";
+"time_just_now" = "⠞⠕⠇⠾⠅⠕ ⠟⠞⠕";
+"time_exactly_five_minutes_ago" = "⠗⠕⠺⠝⠕ ⠼⠑ ⠍⠊⠝⠥⠞ ⠝⠁⠵⠁⠙";
+"time_minutes_ago" = "$1 ⠍⠊⠝⠥⠞ ⠝⠁⠵⠁⠙";
+"time_today" = "⠎⠑⠛⠕⠙⠝⠫";
+"time_yesterday" = "⠺⠟⠑⠗⠁";
+
+"day_template" = "$1 $2";
+"day_template_with_year" = "$1 $2 $3 ⠛⠲";
+"month_year_template" = "$1 $2 ⠛⠲";
+"month_gen_1" = "⠨⠫⠝⠺⠁⠗⠫";
+"month_gen_2" = "⠨⠋⠑⠺⠗⠁⠇⠫";
+"month_gen_3" = "⠨⠍⠁⠗⠞⠁";
+"month_gen_4" = "⠨⠁⠏⠗⠑⠇⠫";
+"month_gen_5" = "⠨⠍⠁⠫";
+"month_gen_6" = "⠨⠊⠳⠝⠫";
+"month_gen_7" = "⠨⠊⠳⠇⠫";
+"month_gen_8" = "⠨⠁⠺⠛⠥⠎⠞⠁";
+"month_gen_9" = "⠨⠎⠑⠝⠞⠫⠃⠗⠫";
+"month_gen_10" = "⠨⠕⠅⠞⠫⠃⠗⠫";
+"month_gen_11" = "⠨⠝⠕⠫⠃⠗⠫";
+"month_gen_12" = "⠨⠙⠑⠅⠁⠃⠗⠫";
+
+"month_1" = "⠨⠫⠝⠺⠁⠗⠾";
+"month_2" = "⠨⠋⠑⠺⠗⠁⠇⠾";
+"month_3" = "⠨⠍⠁⠗⠞";
+"month_4" = "⠨⠁⠏⠗⠑⠇⠾";
+"month_5" = "⠨⠍⠁⠯";
+"month_6" = "⠨⠊⠳⠝⠾";
+"month_7" = "⠨⠊⠳⠇⠾";
+"month_8" = "⠨⠁⠺⠛⠥⠎⠞";
+"month_9" = "⠨⠎⠑⠝⠞⠫⠃⠗⠾";
+"month_10" = "⠨⠕⠅⠞⠫⠃⠗⠾";
+"month_11" = "⠨⠝⠕⠫⠃⠗⠾";
+"month_12" = "⠨⠙⠑⠅⠁⠃⠗⠾";
+
+"week_day_short_1" = "⠨⠏⠝";
+"week_day_short_2" = "⠨⠺⠞";
+"week_day_short_3" = "⠨⠎⠗";
+"week_day_short_4" = "⠨⠟⠞";
+"week_day_short_5" = "⠨⠏⠞";
+"week_day_short_6" = "⠨⠎⠃";
+"week_day_short_7" = "⠨⠺⠎";
+
+"news" = "⠨⠝⠕⠺⠕⠎⠞⠊";
+"news_more" = "⠨⠏⠕⠙⠗⠕⠃⠝⠑⠑ ⠴";
+"bday_reminder" = "⠨⠝⠁⠏⠕⠍⠊⠝⠁⠝⠊⠑";
+"bday_today" = "⠨⠎⠑⠛⠕⠙⠝⠫";
+"bday_tomorrow" = "⠨⠵⠁⠺⠞⠗⠁";
+"bday_reminder_text" = "$1 ⠙⠑⠝⠾ ⠗⠕⠚⠙⠑⠝⠊⠫ $2⠲";
+"bday_and" = " ⠊ ";
+"event_reminder_text" = "⠨⠺ ⠃⠇⠊⠚⠁⠯⠱⠑⠑ ⠺⠗⠑⠍⠫ ⠎⠕⠎⠞⠕⠊⠞⠎⠫ ⠎⠕⠃⠮⠞⠊⠑ $1⠲";
+"event_reminder_text_multiple" = "⠨⠺ ⠃⠇⠊⠚⠁⠯⠱⠑⠑ ⠺⠗⠑⠍⠫ ⠎⠕⠎⠞⠕⠫⠞⠎⠫ ⠎⠕⠃⠮⠞⠊⠫ $1⠲";
+"points" = "⠨⠛⠕⠇⠕⠎⠁";
+"balance" = "⠨⠃⠁⠇⠁⠝⠎";
+"points_count" = "⠛⠕⠇⠕⠎⠕⠺";
+"on_your_account" = "⠝⠁ ⠺⠁⠱⠑⠍ ⠎⠟⠑⠞⠥";
+"top_up_your_account" = "⠨⠏⠕⠏⠕⠇⠝⠊⠞⠾ ⠃⠁⠇⠁⠝⠎";
+"you_still_have_x_points" = "⠨⠥ ⠨⠺⠁⠎ <b>$1</b> ⠝⠑⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠝⠝⠮⠓ ⠛⠕⠇⠕⠎⠕⠺⠲";
+"vouchers" = "⠨⠺⠁⠥⠟⠑⠗⠮";
+"have_voucher" = "⠨⠑⠎⠞⠾ ⠺⠁⠥⠟⠑⠗";
+"voucher_token" = "⠨⠅⠕⠙ ⠺⠁⠥⠟⠑⠗⠁";
+"voucher_activators" = "⠨⠺⠕⠎⠏⠕⠇⠾⠵⠕⠺⠁⠺⠱⠊⠑⠎⠫";
+"voucher_explanation" = "⠨⠺⠺⠑⠙⠊⠞⠑ ⠎⠑⠗⠊⠯⠝⠮⠯ ⠝⠕⠍⠑⠗ ⠺⠁⠥⠟⠑⠗⠁⠲ ⠨⠕⠃⠮⠟⠝⠕ ⠕⠝ ⠥⠅⠁⠵⠁⠝ ⠺ ⠟⠑⠅⠑ ⠊⠇⠊ ⠺ ⠎⠕⠕⠃⠭⠑⠝⠊⠊⠲";
+"voucher_explanation_ex" = "⠨⠕⠃⠗⠁⠞⠊⠞⠑ ⠺⠝⠊⠍⠁⠝⠊⠑⠂ ⠟⠞⠕ ⠺⠁⠥⠟⠑⠗⠮ ⠍⠕⠛⠥⠞ ⠊⠎⠞⠑⠅⠁⠞⠾ ⠊ ⠺⠕⠎⠏⠕⠇⠾⠵⠕⠺⠁⠞⠾⠎⠫ ⠊⠍⠊ ⠍⠕⠚⠝⠕ ⠞⠕⠇⠾⠅⠕ ⠕⠙⠊⠝ ⠗⠁⠵⠲";
+"invalid_voucher" = "⠨⠺⠁⠥⠟⠑⠗ ⠝⠑⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠮⠯";
+"voucher_bad" = "⠨⠺⠕⠵⠍⠕⠚⠝⠕⠂ ⠺⠮ ⠺⠺⠑⠇⠊ ⠝⠑⠺⠑⠗⠝⠮⠯ ⠎⠑⠗⠊⠯⠝⠮⠯ ⠝⠕⠍⠑⠗⠂ ⠥⠚⠑ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠇⠊ ⠙⠁⠝⠝⠮⠯ ⠺⠁⠥⠟⠑⠗ ⠊⠇⠊ ⠚⠑ ⠕⠝ ⠏⠗⠕⠎⠞⠕ ⠊⠎⠞⠡⠅⠲";
+"voucher_good" = "⠨⠺⠁⠥⠟⠑⠗ ⠁⠅⠞⠊⠺⠊⠗⠕⠺⠁⠝";
+"voucher_redeemed" = "⠨⠺⠁⠥⠟⠑⠗ ⠃⠮⠇ ⠥⠎⠏⠑⠱⠝⠕ ⠁⠅⠞⠊⠺⠊⠗⠕⠺⠁⠝⠲ ⠨⠺⠁⠍ ⠃⠥⠙⠥⠞ ⠝⠁⠟⠊⠎⠇⠑⠝⠮ ⠛⠕⠇⠕⠎⠁⠂ ⠝⠕ ⠪⠞⠊⠍ ⠅⠕⠙⠕⠍ ⠺⠮ ⠃⠕⠇⠾⠱⠑ ⠝⠑ ⠎⠍⠕⠚⠑⠞⠑ ⠁⠅⠞⠊⠺⠊⠗⠕⠺⠁⠞⠾ ⠑⠛⠕⠲";
+"redeem" = "⠨⠁⠅⠞⠊⠺⠊⠗⠕⠺⠁⠞⠾ ⠺⠁⠥⠟⠑⠗";
+"deactivate" = "⠨⠙⠑⠁⠅⠞⠊⠺⠊⠗⠕⠺⠁⠞⠾";
+"usages_total" = "⠨⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠝⠊⠯";
+"usages_left" = "⠨⠕⠎⠞⠁⠇⠕⠎⠾ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠝⠊⠯";
+"points_transfer_dialog_header_1" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠺ ⠏⠕⠙⠁⠗⠕⠅ ⠊⠇⠊ ⠏⠑⠗⠑⠙⠁⠞⠾ ⠟⠁⠎⠞⠾ ⠛⠕⠇⠕⠎⠕⠺ ⠙⠗⠥⠛⠕⠍⠥ ⠟⠑⠇⠕⠺⠑⠅⠥⠲";
+"points_transfer_dialog_header_2" = "⠨⠺⠁⠱ ⠞⠑⠅⠥⠭⠊⠯ ⠃⠁⠇⠁⠝⠎⠒";
+"points_amount_one" = "$1 ⠛⠕⠇⠕⠎";
+"points_amount_few" = "$1 ⠛⠕⠇⠕⠎⠁";
+"points_amount_many" = "$1 ⠛⠕⠇⠕⠎⠕⠺";
+"points_amount_other" = "$1 ⠛⠕⠇⠕⠎⠕⠺";
+"transfer_poins" = "⠨⠏⠑⠗⠑⠙⠁⠟⠁ ⠛⠕⠇⠕⠎⠕⠺";
+"transfer_poins_button" = "⠨⠏⠑⠗⠑⠙⠁⠞⠾ ⠛⠕⠇⠕⠎⠁";
+"also_you_can_transfer_points" = "⠨⠞⠁⠅⠚⠑ ⠺⠮ ⠍⠕⠚⠑⠞⠑ <a href=\"javascript:showCoinsTransferDialog($1, '$2')\">⠏⠑⠗⠑⠙⠁⠞⠾ ⠛⠕⠇⠕⠎⠁</a> ⠙⠗⠥⠛⠕⠍⠥ ⠟⠑⠇⠕⠺⠑⠅⠥⠲";
+"transferred_to_you" = "⠏⠑⠗⠑⠙⠁⠇ ⠺⠁⠍";
+"transfer_trough_ton" = "⠨⠏⠕⠏⠕⠇⠝⠊⠞⠾ ⠎ ⠏⠕⠍⠕⠭⠾⠳ ⠨⠞⠨⠕⠨⠝";
+"transfer_ton_contents" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠏⠕⠏⠕⠇⠝⠊⠞⠾ ⠺⠁⠱ ⠃⠁⠇⠁⠝⠎ ⠎ ⠏⠕⠍⠕⠭⠾⠳ ⠅⠗⠊⠏⠞⠕⠺⠁⠇⠳⠞⠮ ⠨⠞⠨⠕⠨⠝⠲ ⠨⠙⠕⠎⠞⠁⠞⠕⠟⠝⠕ ⠕⠞⠎⠅⠁⠝⠊⠗⠕⠺⠁⠞⠾ ⠨⠟⠨⠗⠤⠉⠕⠙⠑ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑⠍ ⠨⠞⠕⠝⠅⠑⠑⠏⠑⠗⠂ ⠊⠇⠊ ⠺⠗⠥⠟⠝⠥⠳ ⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠨⠞⠨⠕⠨⠝ ⠏⠕ ⠗⠑⠅⠺⠊⠵⠊⠞⠁⠍⠲ ⠨⠺ ⠞⠑⠟⠑⠝⠊⠑ ⠝⠑⠎⠅⠕⠇⠾⠅⠊⠓ ⠍⠊⠝⠥⠞ ⠺⠁⠍ ⠏⠗⠊⠙⠥⠞ ⠕⠏⠗⠑⠙⠑⠇⠑⠝⠝⠕⠑ ⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕ ⠛⠕⠇⠕⠎⠕⠺⠲";
+"transfer_ton_address" = "<b>⠨⠁⠙⠗⠑⠎ ⠅⠕⠱⠑⠇⠾⠅⠁⠒</b> $1<br/><b>⠨⠎⠕⠙⠑⠗⠚⠁⠝⠊⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫⠒</b> $2";
+"transfer_ton_currency_per_ton" = "$1 ⠨⠞⠨⠕⠨⠝";
+"receiver_address" = "⠨⠁⠙⠗⠑⠎ ⠏⠕⠇⠥⠟⠁⠞⠑⠇⠫";
+"coins_count" = "⠨⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕ ⠛⠕⠇⠕⠎⠕⠺";
+"message" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"failed_to_tranfer_points" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠑⠗⠑⠙⠁⠞⠾ ⠛⠕⠇⠕⠎⠁";
+"points_transfer_successful" = "⠨⠺⠮ ⠥⠎⠏⠑⠱⠝⠕ ⠏⠑⠗⠑⠙⠁⠇⠊ <b>$1 <a href=\"$2\">$3</a></b>⠲";
+"not_all_information_has_been_entered" = "⠨⠺⠺⠑⠙⠑⠝⠁ ⠝⠑ ⠺⠎⠫ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠫⠲";
+"negative_transfer_value" = "⠨⠍⠮ ⠝⠑ ⠍⠕⠚⠑⠍ ⠥⠅⠗⠁⠎⠞⠾ ⠛⠕⠇⠕⠎⠁ ⠥ ⠙⠗⠥⠛⠕⠛⠕ ⠟⠑⠇⠕⠺⠑⠅⠁⠂ ⠊⠵⠺⠊⠝⠊⠞⠑⠲";
+"message_is_too_long" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠎⠇⠊⠱⠅⠕⠍ ⠙⠇⠊⠝⠝⠕⠑⠲";
+"receiver_not_found" = "⠨⠏⠕⠇⠥⠟⠁⠞⠑⠇⠾ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠲";
+"you_dont_have_enough_points" = "⠨⠥ ⠺⠁⠎ ⠝⠑⠙⠕⠎⠞⠁⠞⠕⠟⠝⠕ ⠛⠕⠇⠕⠎⠕⠺⠲";
+"increase_rating" = "⠨⠏⠕⠺⠮⠎⠊⠞⠾ ⠗⠑⠯⠞⠊⠝⠛";
+"increase_rating_button" = "⠨⠏⠕⠺⠮⠎⠊⠞⠾";
+"to_whom" = "⠨⠅⠕⠍⠥";
+"increase_by" = "⠨⠏⠕⠺⠮⠎⠊⠞⠾ ⠝⠁";
+"price" = "⠨⠎⠞⠕⠊⠍⠕⠎⠞⠾";
+"you_have_unused_votes" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠝⠑⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠝⠝⠮⠓ ⠛⠕⠇⠕⠎⠁ ⠝⠁ ⠃⠁⠇⠁⠝⠎⠑⠲";
+"apply_voucher" = "⠨⠏⠗⠊⠍⠑⠝⠊⠞⠾ ⠺⠁⠥⠟⠑⠗";
+"failed_to_increase_rating" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠕⠺⠮⠎⠊⠞⠾ ⠗⠑⠯⠞⠊⠝⠛";
+"rating_increase_successful" = "⠨⠺⠮ ⠥⠎⠏⠑⠱⠝⠕ ⠏⠕⠺⠮⠎⠮⠇⠊ ⠗⠑⠯⠞⠊⠝⠛ <b><a href=\"$1\">$2</a></b> ⠝⠁ <b>$3%</b>⠲";
+"negative_rating_value" = "⠨⠍⠮ ⠝⠑ ⠍⠕⠚⠑⠍ ⠥⠅⠗⠁⠎⠞⠾ ⠗⠑⠯⠞⠊⠝⠛ ⠥ ⠙⠗⠥⠛⠕⠛⠕ ⠟⠑⠇⠕⠺⠑⠅⠁⠂ ⠊⠵⠺⠊⠝⠊⠞⠑⠲";
+"increased_your_rating_by" = "⠏⠕⠺⠮⠎⠊⠇ ⠺⠁⠱ ⠗⠑⠯⠞⠊⠝⠛ ⠝⠁";
+
+/* Gifts */
+
+"my_gifts" = "⠨⠍⠕⠊ ⠏⠕⠙⠁⠗⠅⠊";
+"gift" = "⠨⠏⠕⠙⠁⠗⠕⠅";
+"gifts" = "⠨⠏⠕⠙⠁⠗⠅⠊";
+"gifts_zero" = "⠨⠝⠑⠞ ⠏⠕⠙⠁⠗⠅⠕⠺";
+"gifts_one" = "$1 ⠏⠕⠙⠁⠗⠕⠅";
+"gifts_few" = "$1 ⠏⠕⠙⠁⠗⠅⠁";
+"gifts_many" = "$1 ⠏⠕⠙⠁⠗⠅⠕⠺";
+"gifts_other" = "$1 ⠏⠕⠙⠁⠗⠅⠕⠺";
+"gifts_left" = "$1 ⠕⠎⠞⠁⠇⠕⠎⠾";
+"gifts_left_one" = "$1 ⠏⠕⠙⠁⠗⠕⠅ ⠕⠎⠞⠁⠇⠎⠫";
+"gifts_left_few" = "$1 ⠏⠕⠙⠁⠗⠅⠁ ⠕⠎⠞⠁⠇⠕⠎⠾";
+"gifts_left_many" = "$1 ⠏⠕⠙⠁⠗⠅⠕⠺ ⠕⠎⠞⠁⠇⠕⠎⠾";
+"gifts_left_other" = "$1 ⠏⠕⠙⠁⠗⠅⠕⠺ ⠕⠎⠞⠁⠇⠕⠎⠾";
+"back_to_user" = "⠨⠅ ⠎⠞⠗⠁⠝⠊⠉⠑ $1";
+"back_to_my_page" = "⠨⠅ ⠍⠕⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠑";
+"send_gift" = "⠨⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠏⠕⠙⠁⠗⠕⠅";
+"gift_back" = "⠨⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠏⠕⠙⠁⠗⠕⠅ ⠺ ⠕⠞⠺⠑⠞";
+"gift_select" = "⠨⠺⠮⠃⠗⠁⠞⠾ ⠏⠕⠙⠁⠗⠕⠅";
+"collections" = "⠨⠅⠕⠇⠇⠑⠅⠉⠊⠊";
+"confirm" = "⠨⠏⠕⠙⠞⠺⠑⠗⠚⠙⠑⠝⠊⠑";
+"as_anonymous" = "⠨⠁⠝⠕⠝⠊⠍⠝⠕";
+"gift_your_message" = "⠨⠺⠁⠱⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"free_gift" = "⠨⠃⠑⠎⠏⠇⠁⠞⠝⠕";
+"coins" = "⠨⠛⠕⠇⠕⠎⠁";
+"coins_zero" = "⠼⠚ ⠛⠕⠇⠕⠎⠕⠺";
+"coins_one" = "$1 ⠛⠕⠇⠕⠎";
+"coins_few" = "$1 ⠛⠕⠇⠕⠎⠁";
+"coins_many" = "$1 ⠛⠕⠇⠕⠎⠕⠺";
+"coins_other" = "$1 ⠛⠕⠇⠕⠎⠕⠺";
+"users_gifts" = "⠨⠏⠕⠙⠁⠗⠅⠊";
+"sent" = "⠨⠕⠞⠏⠗⠁⠺⠇⠑⠝⠕";
+
+/* Apps */
+"app" = "⠨⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑";
+"apps" = "⠨⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫";
+"my_apps" = "⠨⠍⠕⠊ ⠨⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫";
+"all_apps" = "⠨⠺⠎⠑ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫";
+"installed_apps" = "⠨⠍⠕⠊ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫";
+"own_apps" = "⠨⠥⠏⠗⠁⠺⠇⠑⠝⠊⠑";
+"own_apps_alternate" = "⠨⠍⠕⠊ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫";
+"app_play" = "⠵⠁⠏⠥⠎⠞⠊⠞⠾";
+"app_uninstall" = "⠕⠞⠅⠇⠳⠟⠊⠞⠾";
+"app_edit" = "⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾";
+"app_dev" = "⠨⠗⠁⠵⠗⠁⠃⠕⠞⠟⠊⠅";
+"create_app" = "⠨⠎⠕⠵⠙⠁⠞⠾ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑";
+"edit_app" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑";
+"new_app" = "⠨⠝⠕⠺⠕⠑ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑";
+"app_news" = "⠨⠵⠁⠍⠑⠞⠅⠁ ⠎ ⠝⠕⠺⠕⠎⠞⠫⠍⠊";
+"app_state" = "⠨⠎⠕⠎⠞⠕⠫⠝⠊⠑";
+"app_enabled" = "⠨⠺⠅⠇⠳⠟⠑⠝⠕";
+"app_creation_hint_url" = "⠨⠥⠅⠁⠚⠊⠞⠑ ⠺ ⠨⠥⠨⠗⠨⠇ ⠞⠕⠟⠝⠮⠯ ⠁⠙⠗⠑⠎ ⠺⠍⠑⠎⠞⠑ ⠎⠕ ⠎⠓⠑⠍⠕⠯ ⠶⠓⠞⠞⠏⠎⠶⠂ ⠏⠕⠗⠞⠕⠍ ⠶⠼⠓⠚⠶ ⠊ ⠝⠥⠚⠝⠮⠍⠊ ⠏⠁⠗⠁⠍⠑⠞⠗⠁⠍⠊ ⠵⠁⠏⠗⠕⠎⠁⠲";
+"app_creation_hint_iframe" = "⠨⠺⠁⠱⠑ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑ ⠃⠥⠙⠑⠞ ⠕⠞⠅⠗⠮⠞⠕ ⠺ ⠊⠋⠗⠁⠍⠑⠲";
+"app_balance" = "⠨⠝⠁ ⠎⠟⠑⠞⠥ ⠺⠁⠱⠑⠛⠕ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫ <b>$1</b> ⠛⠕⠇⠕⠎⠕⠺⠲";
+"app_users" = "⠨⠺⠁⠱⠊⠍ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑⠍ ⠏⠕⠇⠾⠵⠥⠳⠞⠎⠫ <b>$1</b> ⠟⠑⠇⠕⠺⠑⠅⠲";
+"app_withdrawal_q" = "⠺⠮⠺⠑⠎⠞⠊⠢";
+"app_withdrawal" = "⠨⠺⠮⠺⠕⠙ ⠎⠗⠑⠙⠎⠞⠺";
+"app_withdrawal_empty" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠺⠮⠺⠑⠎⠞⠊ ⠏⠥⠎⠞⠕⠞⠥⠂ ⠊⠵⠺⠊⠝⠊⠞⠑⠲";
+"app_withdrawal_created" = "⠨⠵⠁⠫⠺⠅⠁ ⠝⠁ ⠺⠮⠺⠕⠙ $1 ⠛⠕⠇⠕⠎⠕⠺ ⠃⠮⠇⠁ ⠎⠕⠵⠙⠁⠝⠁⠲ ⠨⠕⠚⠊⠙⠁⠯⠞⠑ ⠵⠁⠟⠊⠎⠇⠑⠝⠊⠫⠲";
+"appjs_payment" = "⠨⠕⠏⠇⠁⠞⠁ ⠏⠕⠅⠥⠏⠅⠊";
+"appjs_payment_intro" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠕⠏⠇⠁⠞⠊⠞⠾ ⠵⠁⠅⠁⠵ ⠺ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠊";
+"appjs_order_items" = "⠨⠎⠕⠎⠞⠁⠺ ⠵⠁⠅⠁⠵⠁";
+"appjs_payment_total" = "⠨⠊⠞⠕⠛⠕⠺⠁⠫ ⠎⠥⠍⠍⠁ ⠅ ⠕⠏⠇⠁⠞⠑";
+"appjs_payment_confirm" = "⠨⠕⠏⠇⠁⠞⠊⠞⠾";
+"appjs_err_funds" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠕⠏⠇⠁⠞⠊⠞⠾ ⠏⠕⠅⠥⠏⠅⠥⠒ ⠝⠑⠙⠕⠎⠞⠁⠞⠕⠟⠝⠕ ⠎⠗⠑⠙⠎⠞⠺⠲";
+"appjs_wall_post" = "⠨⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠞⠾ ⠵⠁⠏⠊⠎⠾";
+"appjs_wall_post_desc" = "⠓⠕⠟⠑⠞ ⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠞⠾ ⠝⠁ ⠨⠺⠁⠱⠑⠯ ⠎⠞⠑⠝⠑ ⠵⠁⠏⠊⠎⠾";
+"appjs_act_friends" = "⠺⠁⠱⠊⠍ ⠨⠙⠗⠥⠵⠾⠫⠍";
+"appjs_act_friends_desc" = "⠙⠕⠃⠁⠺⠇⠫⠞⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯ ⠺ ⠙⠗⠥⠵⠾⠫ ⠊ ⠟⠊⠞⠁⠞⠾ ⠨⠺⠁⠱ ⠎⠏⠊⠎⠕⠅ ⠙⠗⠥⠵⠑⠯";
+"appjs_act_wall" = "⠺⠁⠱⠑⠯ ⠨⠎⠞⠑⠝⠑";
+"appjs_act_wall_desc" = "⠎⠍⠕⠞⠗⠑⠞⠾ ⠨⠺⠁⠱⠊ ⠝⠕⠺⠕⠎⠞⠊⠂ ⠨⠺⠁⠱⠥ ⠎⠞⠑⠝⠥ ⠊ ⠎⠕⠵⠙⠁⠺⠁⠞⠾ ⠝⠁ ⠝⠑⠯ ⠵⠁⠏⠊⠎⠊";
+"appjs_act_messages" = "⠺⠁⠱⠊⠍ ⠨⠎⠕⠕⠃⠭⠑⠝⠊⠫⠍";
+"appjs_act_messages_desc" = "⠟⠊⠞⠁⠞⠾ ⠊ ⠏⠊⠎⠁⠞⠾ ⠕⠞ ⠨⠺⠁⠱⠑⠛⠕ ⠊⠍⠑⠝⠊ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"appjs_act_groups" = "⠺⠁⠱⠊⠍ ⠨⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁⠍";
+"appjs_act_groups_desc" = "⠎⠍⠕⠞⠗⠑⠞⠾ ⠎⠏⠊⠎⠕⠅ ⠨⠺⠁⠱⠊⠓ ⠛⠗⠥⠏⠏ ⠊ ⠏⠕⠙⠏⠊⠎⠮⠺⠁⠞⠾ ⠺⠁⠎ ⠝⠁ ⠙⠗⠥⠛⠊⠑";
+"appjs_act_likes" = "⠋⠥⠝⠅⠉⠊⠕⠝⠁⠇⠥ ⠨⠇⠁⠯⠅⠕⠺";
+"appjs_act_likes_desc" = "⠎⠞⠁⠺⠊⠞⠾ ⠊ ⠥⠃⠊⠗⠁⠞⠾ ⠕⠞⠍⠑⠞⠅⠊ \"⠨⠍⠝⠑ ⠝⠗⠁⠺⠊⠞⠎⠫\" ⠎ ⠵⠁⠏⠊⠎⠑⠯";
+"appjs_act_request" = "⠨⠵⠁⠏⠗⠕⠎ ⠙⠕⠎⠞⠥⠏⠁";
+"appjs_act_requests" = "⠵⠁⠏⠗⠁⠱⠊⠺⠁⠑⠞ ⠙⠕⠎⠞⠥⠏ ⠅";
+"appjs_act_can" = "⠨⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑ ⠎⠍⠕⠚⠑⠞";
+"appjs_act_allow" = "⠨⠗⠁⠵⠗⠑⠱⠊⠞⠾";
+"appjs_act_disallow" = "⠨⠝⠑ ⠗⠁⠵⠗⠑⠱⠁⠞⠾";
+"app_uninstalled" = "⠨⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑ ⠕⠞⠅⠇⠳⠟⠑⠝⠕";
+"app_uninstalled_desc" = "⠨⠕⠝⠕ ⠃⠕⠇⠾⠱⠑ ⠝⠑ ⠎⠍⠕⠚⠑⠞ ⠺⠮⠏⠕⠇⠝⠫⠞⠾ ⠙⠑⠯⠎⠞⠺⠊⠫ ⠕⠞ ⠨⠺⠁⠱⠑⠛⠕ ⠊⠍⠑⠝⠊⠲";
+"app_err_not_found" = "⠨⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠕";
+"app_err_not_found_desc" = "⠨⠝⠑⠅⠕⠗⠗⠑⠅⠞⠝⠮⠯ ⠊⠙⠑⠝⠞⠊⠋⠊⠅⠁⠞⠕⠗ ⠊⠇⠊ ⠕⠝⠕ ⠃⠮⠇⠕ ⠕⠞⠅⠇⠳⠟⠑⠝⠕⠲";
+"app_err_forbidden_desc" = "⠨⠪⠞⠕ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑ ⠝⠑ ⠨⠺⠁⠱⠑⠲";
+"app_err_url" = "⠨⠝⠑⠏⠗⠁⠺⠊⠇⠾⠝⠮⠯ ⠁⠙⠗⠑⠎";
+"app_err_url_desc" = "⠨⠁⠙⠗⠑⠎ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫ ⠝⠑ ⠏⠗⠕⠱⠡⠇ ⠏⠗⠕⠺⠑⠗⠅⠥⠂ ⠥⠃⠑⠙⠊⠞⠑⠎⠾ ⠟⠞⠕ ⠕⠝ ⠥⠅⠁⠵⠁⠝ ⠏⠗⠁⠺⠊⠇⠾⠝⠕⠲";
+"app_err_ava" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠁⠺⠁⠞⠁⠗⠅⠥";
+"app_err_ava_desc" = "⠨⠁⠺⠁⠞⠁⠗⠅⠁ ⠎⠇⠊⠱⠅⠕⠍ ⠃⠕⠇⠾⠱⠁⠫ ⠊⠇⠊ ⠅⠗⠊⠺⠁⠫⠒ ⠕⠱⠊⠃⠅⠁ ⠕⠃⠭⠑⠛⠕ ⠓⠁⠗⠁⠅⠞⠑⠗⠁ №$⠗⠑⠎⠲";
+"app_err_note" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠗⠊⠅⠗⠑⠏⠊⠞⠾ ⠝⠕⠺⠕⠎⠞⠝⠥⠳ ⠵⠁⠍⠑⠞⠅⠥";
+"app_err_note_desc" = "⠨⠥⠃⠑⠙⠊⠞⠑⠎⠾⠂ ⠟⠞⠕ ⠎⠎⠮⠇⠅⠁ ⠏⠗⠁⠺⠊⠇⠾⠝⠁⠫ ⠊ ⠵⠁⠍⠑⠞⠅⠁ ⠏⠗⠊⠝⠁⠙⠇⠑⠚⠊⠞ ⠨⠺⠁⠍⠲";
+"app_delete_modal_desc" = "⠨⠺⠮ ⠥⠺⠑⠗⠑⠝⠮⠂ ⠟⠞⠕ ⠓⠕⠞⠊⠞⠑ ⠥⠙⠁⠇⠊⠞⠾ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑⠢ ⠨⠪⠞⠕ ⠙⠑⠯⠎⠞⠺⠊⠑ ⠝⠑⠇⠾⠵⠫ ⠕⠞⠍⠑⠝⠊⠞⠾⠲";
+"app_delete_succ" = "⠨⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑ ⠥⠙⠁⠇⠑⠝⠕";
+
+"learn_more" = "⠨⠏⠕⠙⠗⠕⠃⠝⠑⠑";
+
+/* Support */
+
+"support_opened" = "⠨⠕⠞⠅⠗⠮⠞⠮⠑";
+"support_answered" = "⠨⠎ ⠕⠞⠺⠑⠞⠕⠍";
+"support_closed" = "⠨⠵⠁⠅⠗⠮⠞⠮⠑";
+"support_ticket" = "⠨⠕⠃⠗⠁⠭⠑⠝⠊⠑";
+"support_tickets" = "⠨⠕⠃⠗⠁⠭⠑⠝⠊⠫";
+"support_status_0" = "⠨⠺⠕⠏⠗⠕⠎ ⠝⠁ ⠗⠁⠎⠎⠍⠕⠞⠗⠑⠝⠊⠊";
+"support_status_1" = "⠨⠑⠎⠞⠾ ⠕⠞⠺⠑⠞";
+"support_status_2" = "⠨⠵⠁⠅⠗⠮⠞⠕";
+"support_greeting_hi" = "⠨⠵⠙⠗⠁⠺⠎⠞⠺⠥⠯⠞⠑⠂ $1⠖";
+"support_greeting_regards" = "⠨⠎ ⠥⠺⠁⠚⠑⠝⠊⠑⠍⠂<br/>⠅⠕⠍⠁⠝⠙⠁ ⠏⠕⠙⠙⠑⠗⠚⠅⠊ $1⠲";
+"support_faq" = "⠨⠟⠁⠎⠞⠕ ⠵⠁⠙⠁⠺⠁⠑⠍⠮⠑ ⠺⠕⠏⠗⠕⠎⠮";
+"support_list" = "⠨⠎⠏⠊⠎⠕⠅ ⠕⠃⠗⠁⠭⠑⠝⠊⠯";
+"support_new" = "⠨⠝⠕⠺⠕⠑ ⠕⠃⠗⠁⠭⠑⠝⠊⠑";
+"support_new_title" = "⠨⠺⠺⠑⠙⠊⠞⠑ ⠞⠑⠍⠥ ⠺⠁⠱⠑⠛⠕ ⠕⠃⠗⠁⠭⠑⠝⠊⠫";
+"support_new_content" = "⠨⠕⠏⠊⠱⠊⠞⠑ ⠏⠗⠕⠃⠇⠑⠍⠥ ⠊⠇⠊ ⠏⠗⠑⠙⠇⠕⠚⠑⠝⠊⠑";
+
+
+"support_rate_good_answer" = "⠨⠪⠞⠕ ⠓⠕⠗⠕⠱⠊⠯ ⠕⠞⠺⠑⠞";
+"support_rate_bad_answer" = "⠨⠪⠞⠕ ⠏⠇⠕⠓⠕⠯ ⠕⠞⠺⠑⠞";
+"support_good_answer_user" = "⠨⠺⠮ ⠕⠎⠞⠁⠺⠊⠇⠊ ⠏⠕⠇⠕⠚⠊⠞⠑⠇⠾⠝⠮⠯ ⠕⠞⠵⠮⠺⠲";
+"support_bad_answer_user" = "⠨⠺⠮ ⠕⠎⠞⠁⠺⠊⠇⠊ ⠝⠑⠛⠁⠞⠊⠺⠝⠮⠯ ⠕⠞⠵⠮⠺⠲";
+"support_good_answer_agent" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠕⠎⠞⠁⠺⠊⠇ ⠏⠕⠇⠕⠚⠊⠞⠑⠇⠾⠝⠮⠯ ⠕⠞⠵⠮⠺⠲";
+"support_bad_answer_agent" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠕⠎⠞⠁⠺⠊⠇ ⠝⠑⠛⠁⠞⠊⠺⠝⠮⠯ ⠕⠞⠵⠮⠺";
+"support_rated_good" = "⠨⠺⠮ ⠕⠎⠞⠁⠺⠊⠇⠊ ⠏⠕⠇⠕⠚⠊⠞⠑⠇⠾⠝⠮⠯ ⠕⠞⠵⠮⠺ ⠕⠃ ⠕⠞⠺⠑⠞⠑⠲";
+"support_rated_bad" = "⠨⠺⠮ ⠕⠎⠞⠁⠺⠊⠇⠊ ⠝⠑⠛⠁⠞⠊⠺⠝⠮⠯ ⠕⠞⠵⠮⠺ ⠕⠃ ⠕⠞⠺⠑⠞⠑⠲";
+"wrong_parameters" = "⠨⠝⠑⠺⠑⠗⠝⠮⠑ ⠏⠁⠗⠁⠍⠑⠞⠗⠮ ⠵⠁⠏⠗⠕⠎⠁⠲";
+"fast_answers" = "⠨⠃⠮⠎⠞⠗⠮⠑ ⠕⠞⠺⠑⠞⠮";
+
+"reports" = "⠨⠚⠁⠇⠕⠃⠮";
+"ignore_report" = "⠨⠊⠛⠝⠕⠗⠊⠗⠕⠺⠁⠞⠾ ⠚⠁⠇⠕⠃⠥";
+"report_number" = "⠨⠚⠁⠇⠕⠃⠁ №";
+"list_of_reports" = "⠨⠎⠏⠊⠎⠕⠅ ⠚⠁⠇⠕⠃";
+"text_of_the_post" = "⠨⠞⠑⠅⠎⠞ ⠵⠁⠏⠊⠎⠊";
+"delete_content" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠅⠕⠝⠞⠑⠝⠞";
+"today" = "⠎⠑⠛⠕⠙⠝⠫";
+"yesterday" = "⠨⠺⠟⠑⠗⠁";
+
+"will_be_watched" = "⠨⠎⠅⠕⠗⠕ ⠑⠡ ⠗⠁⠎⠎⠍⠕⠞⠗⠫⠞ ⠍⠕⠙⠑⠗⠁⠞⠕⠗⠮";
+
+"report_question" = "⠨⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫⠢";
+"report_question_text" = "⠨⠟⠞⠕ ⠊⠍⠑⠝⠝⠕ ⠺⠁⠍ ⠅⠁⠚⠑⠞⠎⠫ ⠝⠑⠙⠕⠏⠥⠎⠞⠊⠍⠮⠍ ⠺ ⠪⠞⠕⠍ ⠍⠁⠞⠑⠗⠊⠁⠇⠑⠢";
+"report_reason" = "⠨⠏⠗⠊⠟⠊⠝⠁ ⠚⠁⠇⠕⠃⠮";
+"reason" = "⠨⠏⠗⠊⠟⠊⠝⠁";
+"going_to_report_app" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠙⠁⠝⠝⠕⠑ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑⠲";
+"going_to_report_club" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠙⠁⠝⠝⠕⠑ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠕⠲";
+"going_to_report_photo" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠙⠁⠝⠝⠥⠳ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳⠲";
+"going_to_report_user" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠙⠁⠝⠝⠕⠛⠕ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫⠲";
+"going_to_report_video" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠙⠁⠝⠝⠥⠳ ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠾⠲";
+"going_to_report_audio" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠙⠁⠝⠝⠥⠳ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾⠲";
+"going_to_report_doc" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠪⠞⠕⠞ ⠙⠕⠅⠥⠍⠑⠝⠞⠲";
+"going_to_report_post" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠙⠁⠝⠝⠥⠳ ⠵⠁⠏⠊⠎⠾⠲";
+"going_to_report_comment" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠙⠁⠝⠝⠮⠯ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯⠲";
+"going_to_report_message" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠎⠕⠕⠃⠭⠑⠝⠊⠑⠲ ⠨⠕⠏⠊⠱⠊⠞⠑ ⠏⠗⠊⠟⠊⠝⠥ ⠚⠁⠇⠕⠃⠮⠒";
+
+"comment" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯";
+"sender" = "⠨⠕⠞⠏⠗⠁⠺⠊⠞⠑⠇⠾";
+"author" = "⠨⠁⠺⠞⠕⠗";
+"you_have_not_entered_text" = "⠨⠺⠮ ⠝⠑ ⠺⠺⠑⠇⠊ ⠞⠑⠅⠎⠞";
+"you_have_not_entered_name_or_text" = "⠨⠺⠮ ⠝⠑ ⠺⠺⠑⠇⠊ ⠊⠍⠫ ⠊⠇⠊ ⠞⠑⠅⠎⠞";
+"ticket_changed" = "⠨⠞⠊⠅⠑⠞ ⠊⠵⠍⠑⠝⠡⠝";
+"ticket_changed_comment" = "⠨⠊⠵⠍⠑⠝⠑⠝⠊⠫ ⠺⠎⠞⠥⠏⠫⠞ ⠎⠊⠇⠥ ⠟⠑⠗⠑⠵ ⠝⠑⠎⠅⠕⠇⠾⠅⠕ ⠎⠑⠅⠥⠝⠙⠲";
+"banned_in_support_1" = "⠨⠊⠵⠺⠊⠝⠊⠞⠑⠂ <b>$1</b>⠂ ⠝⠕ ⠞⠑⠏⠑⠗⠾ ⠺⠁⠍ ⠝⠑⠇⠾⠵⠫ ⠎⠕⠵⠙⠁⠺⠁⠞⠾ ⠕⠃⠗⠁⠭⠑⠝⠊⠫⠲";
+"banned_in_support_2" = "⠨⠁ ⠏⠗⠊⠟⠊⠝⠁ ⠪⠞⠕⠍⠥ ⠏⠗⠕⠎⠞⠁⠒ <b>$1</b>⠲ ⠨⠅ ⠎⠕⠚⠁⠇⠑⠝⠊⠳⠂ ⠝⠁ ⠪⠞⠕⠞ ⠗⠁⠵ ⠝⠁⠍ ⠏⠗⠊⠱⠇⠕⠎⠾ ⠕⠞⠕⠃⠗⠁⠞⠾ ⠥ ⠺⠁⠎ ⠪⠞⠥ ⠺⠕⠵⠍⠕⠚⠝⠕⠎⠞⠾ ⠝⠁⠺⠎⠑⠛⠙⠁⠲";
+"you_can_close_this_ticket_1" = "⠨⠑⠎⠇⠊ ⠥ ⠨⠺⠁⠎ ⠃⠕⠇⠾⠱⠑ ⠝⠑⠞ ⠺⠕⠏⠗⠕⠎⠕⠺⠂ ⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ";
+"you_can_close_this_ticket_2" = "⠵⠁⠅⠗⠮⠞⠾ ⠪⠞⠕⠞ ⠞⠊⠅⠑⠞";
+"agent_profile_created_1" = "⠨⠏⠗⠕⠋⠊⠇⠾ ⠎⠕⠵⠙⠁⠝";
+"agent_profile_created_2" = "⠨⠞⠑⠏⠑⠗⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠊ ⠺⠊⠙⠫⠞ ⠨⠺⠁⠱⠊ ⠏⠎⠑⠺⠙⠕⠝⠊⠍ ⠊ ⠁⠺⠁⠞⠁⠗⠅⠥ ⠺⠍⠑⠎⠞⠕ ⠎⠞⠁⠝⠙⠁⠗⠞⠝⠮⠓ ⠁⠺⠁⠞⠁⠗⠅⠊ ⠊ ⠝⠕⠍⠑⠗⠁⠲";
+"agent_profile_edited" = "⠨⠏⠗⠕⠋⠊⠇⠾ ⠕⠞⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠝";
+"agent_profile" = "⠨⠅⠁⠗⠞⠕⠟⠅⠁ ⠁⠛⠑⠝⠞⠁";
+
+"reported_message_display_error" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠝⠑ ⠍⠕⠚⠑⠞ ⠃⠮⠞⠾ ⠕⠞⠕⠃⠗⠁⠚⠑⠝⠕⠂ ⠏⠕⠎⠅⠕⠇⠾⠅⠥ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠕⠲";
+"reported_msg_1" = "⠨⠝⠁⠏⠊⠎⠁⠝⠕ ⠺ ⠟⠁⠞⠑ ⠶⠕⠞⠝⠕⠎⠊⠞⠑⠇⠾⠝⠕ ⠏⠕⠚⠁⠇⠕⠺⠁⠺⠱⠑⠛⠕⠎⠫⠶";
+"reported_msg_2" = "⠨⠕⠞⠏⠗⠁⠺⠊⠞⠑⠇⠾";
+"reported_msg_3" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠑⠂ ⠝⠁ ⠅⠕⠞⠕⠗⠕⠑ ⠏⠕⠚⠁⠇⠕⠺⠁⠇⠊⠎⠾⠂ ⠺⠮⠙⠑⠇⠑⠝⠕ ⠅⠗⠁⠎⠝⠮⠍⠲";
+
+"confirm_report_submission" = "⠨⠪⠞⠕ ⠙⠑⠯⠎⠞⠺⠊⠑ ⠃⠥⠙⠑⠞ ⠎⠇⠕⠚⠝⠕ ⠕⠞⠍⠑⠝⠊⠞⠾⠲";
+"confirm_report_submission_2" = "⠨⠅⠁⠅⠕⠯ ⠃⠥⠙⠑⠞ ⠏⠗⠊⠟⠊⠝⠁ ⠥⠙⠁⠇⠑⠝⠊⠫⠢";
+"confirm_report_submission_3" = "⠨⠁ ⠏⠗⠊⠟⠊⠝⠁ ⠃⠁⠝⠁ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫⠢";
+"confirm_report_submission_4" = "⠨⠎⠕⠕⠃⠭⠊⠞⠾ ⠁⠺⠞⠕⠗⠥ ⠚⠁⠇⠕⠃⠮ ⠕⠃ ⠊⠛⠝⠕⠗⠊⠗⠕⠺⠁⠝⠊⠊";
+
+/* Invite */
+
+"invite" = "⠨⠏⠗⠊⠛⠇⠁⠎⠊⠞⠾";
+"you_can_invite" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠏⠗⠊⠛⠇⠁⠎⠊⠞⠾ ⠎⠺⠕⠊⠓ ⠙⠗⠥⠵⠑⠯ ⠊⠇⠊ ⠵⠝⠁⠅⠕⠍⠮⠓ ⠺ ⠎⠑⠞⠾ ⠎ ⠏⠕⠍⠕⠭⠾⠳ ⠊⠝⠙⠊⠺⠊⠙⠥⠁⠇⠾⠝⠕⠯ ⠎⠎⠮⠇⠅⠊⠒";
+"you_can_invite_2" = "⠨⠏⠗⠊⠇⠕⠚⠊⠞⠑ ⠪⠞⠥ ⠎⠎⠮⠇⠅⠥ ⠅ ⠺⠁⠱⠑⠍⠥ ⠎⠕⠕⠃⠭⠑⠝⠊⠳⠲ ⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠥⠑⠞⠎⠫⠂ ⠊ ⠕⠝ ⠎⠗⠁⠵⠥ ⠏⠕⠫⠺⠊⠞⠎⠫ ⠥ ⠺⠁⠎ ⠺ ⠙⠗⠥⠵⠾⠫⠓⠲";
+
+/* Banned */
+
+"banned_title" = "⠨⠺⠁⠍ ⠃⠁⠝";
+"banned_header" = "⠨⠺⠮ ⠃⠮⠇⠊ ⠺⠑⠗⠊⠎⠅⠕⠅⠝⠥⠞⠮";
+"banned_alt" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠲";
+"banned_1" = "⠨⠊⠵⠺⠊⠝⠊⠞⠑⠂ <b>$1</b>⠂ ⠝⠕ ⠺⠮ ⠃⠮⠇⠊ ⠺⠑⠗⠊⠎⠅⠕⠅⠝⠥⠞⠮⠲";
+"banned_2" = "⠨⠁ ⠏⠗⠊⠟⠊⠝⠁ ⠪⠞⠕⠍⠥ ⠏⠗⠕⠎⠞⠁⠒ <b>$1</b>⠲";
+"banned_perm" = "⠨⠅ ⠎⠕⠚⠁⠇⠑⠝⠊⠳⠂ ⠝⠁ ⠪⠞⠕⠞ ⠗⠁⠵ ⠝⠁⠍ ⠏⠗⠊⠱⠇⠕⠎⠾ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠞⠾ ⠺⠁⠎ ⠝⠁⠺⠎⠑⠛⠙⠁⠲";
+"banned_until_time" = "⠨⠝⠁ ⠪⠞⠕⠞ ⠗⠁⠵ ⠝⠁⠍ ⠏⠗⠊⠱⠇⠕⠎⠾ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠞⠾ ⠺⠁⠎ ⠙⠕ <b>$1</b>";
+"banned_3" = "⠨⠺⠮ ⠺⠎⠡ ⠑⠭⠡ ⠍⠕⠚⠑⠞⠑ <a href=\"/support?act=new\">⠝⠁⠏⠊⠎⠁⠞⠾ ⠺ ⠎⠇⠥⠚⠃⠥ ⠏⠕⠙⠙⠑⠗⠚⠅⠊</a>⠂ ⠑⠎⠇⠊ ⠎⠟⠊⠞⠁⠑⠞⠑ ⠟⠞⠕ ⠏⠗⠕⠊⠵⠕⠱⠇⠁ ⠕⠱⠊⠃⠅⠁ ⠊⠇⠊ <a href=\"/logout?hash=$1\">⠺⠮⠯⠞⠊</a>⠲";
+"banned_unban_myself" = "⠨⠗⠁⠵⠍⠕⠗⠕⠵⠊⠞⠾ ⠎⠞⠗⠁⠝⠊⠉⠥";
+"banned_unban_title" = "⠨⠺⠁⠱ ⠁⠅⠅⠁⠥⠝⠞ ⠗⠁⠵⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝";
+"banned_unban_description" = "⠨⠏⠕⠎⠞⠁⠗⠁⠯⠞⠑⠎⠾ ⠃⠕⠇⠾⠱⠑ ⠝⠑ ⠝⠁⠗⠥⠱⠁⠞⠾ ⠏⠗⠁⠺⠊⠇⠁⠲";
+
+/* Registration confirm */
+
+"ec_header" = "⠨⠏⠕⠙⠞⠺⠑⠗⠚⠙⠑⠝⠊⠑ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊";
+"ec_title" = "⠨⠎⠏⠁⠎⠊⠃⠕⠖";
+"ec_1" = "<b>$1</b>⠂ ⠺⠁⠱⠁ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫ ⠏⠕⠟⠞⠊ ⠵⠁⠅⠕⠝⠟⠑⠝⠁⠲ ⠨⠺ ⠞⠑⠟⠑⠝⠊⠑ ⠝⠑⠎⠅⠕⠇⠾⠅⠊⠓ ⠍⠊⠝⠥⠞ ⠝⠁ ⠺⠁⠱ ⠁⠙⠗⠑⠎ ⠨⠑⠤⠍⠁⠊⠇ ⠙⠕⠇⠚⠝⠕ ⠏⠗⠊⠯⠞⠊ ⠏⠊⠎⠾⠍⠕ ⠎⠕ ⠎⠎⠮⠇⠅⠕⠯ ⠙⠇⠫ ⠏⠕⠙⠞⠺⠑⠗⠚⠙⠑⠝⠊⠫ ⠺⠁⠱⠑⠛⠕ ⠁⠙⠗⠑⠎⠁ ⠏⠕⠟⠞⠮⠲";
+"ec_2" = "⠨⠑⠎⠇⠊ ⠏⠕ ⠅⠁⠅⠊⠍⠤⠞⠕ ⠏⠗⠊⠟⠊⠝⠁⠍ ⠺⠁⠍ ⠝⠑ ⠏⠗⠊⠱⠇⠕ ⠏⠊⠎⠾⠍⠕⠂ ⠞⠕ ⠏⠗⠕⠺⠑⠗⠾⠞⠑ ⠏⠁⠏⠅⠥ ⠨⠎⠏⠁⠍⠲ ⠨⠑⠎⠇⠊ ⠏⠊⠎⠾⠍⠁ ⠝⠑ ⠕⠅⠁⠚⠑⠞⠎⠫ ⠊ ⠞⠁⠍⠂ ⠞⠕ ⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠏⠑⠗⠑⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠏⠊⠎⠾⠍⠕⠲";
+"ec_resend" = "⠨⠏⠑⠗⠑⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠏⠊⠎⠾⠍⠕";
+
+/* Messages */
+
+"messages_unavailable" = "⠨⠅ ⠎⠕⠚⠁⠇⠑⠝⠊⠳⠂ ⠎⠕⠕⠃⠭⠑⠝⠊⠫ ⠺⠗⠑⠍⠑⠝⠝⠕ ⠝⠑⠙⠕⠎⠞⠥⠏⠝⠮ ⠊⠇⠊ ⠝⠑ ⠏⠕⠙⠙⠑⠗⠚⠊⠺⠁⠳⠞⠎⠫ ⠝⠁ ⠪⠞⠕⠍ ⠎⠑⠗⠺⠑⠗⠑";
+
+"messages" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"group_messages" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠫ ⠛⠗⠥⠏⠏⠮";
+"all_messages" = "⠨⠺⠎⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"search_messages" = "⠨⠝⠁⠯⠞⠊ ⠎⠕⠕⠃⠭⠑⠝⠊⠫⠲⠲⠲";
+"search_messages_tab" = "⠨⠏⠕⠊⠎⠅";
+"search_sinister_noun" = "⠨⠏⠕⠊⠎⠅⠲⠲⠲";
+"no_messages" = "⠨⠝⠊⠅⠞⠕ ⠨⠺⠁⠍ ⠝⠑ ⠏⠊⠎⠁⠇⠂ ⠏⠕⠅⠁ ⠟⠞⠕⠲";
+"no_messages_in_chat" = "⠨⠵⠙⠑⠎⠾ ⠏⠕⠅⠁ ⠝⠑⠞ ⠎⠕⠕⠃⠭⠑⠝⠊⠯⠲";
+"messages_blocked" = "⠨⠺⠮ ⠝⠑ ⠍⠕⠚⠑⠞⠑ ⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠪⠞⠕⠍⠥ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠳⠂ ⠏⠕⠎⠅⠕⠇⠾⠅⠥ ⠕⠝ ⠕⠛⠗⠁⠝⠊⠟⠊⠇ ⠅⠗⠥⠛ ⠇⠊⠉⠂ ⠅⠕⠞⠕⠗⠮⠑ ⠍⠕⠛⠥⠞ ⠏⠗⠊⠎⠮⠇⠁⠞⠾ ⠑⠍⠥ ⠎⠕⠕⠃⠭⠑⠝⠊⠫⠲";
+"enter_message" = "⠨⠺⠺⠑⠙⠊⠞⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"messages_error_1" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠝⠑ ⠙⠕⠎⠞⠁⠺⠇⠑⠝⠕";
+"messages_error_1_description" = "⠨⠏⠗⠊ ⠕⠞⠏⠗⠁⠺⠅⠑ ⠪⠞⠕⠛⠕ ⠎⠕⠕⠃⠭⠑⠝⠊⠫ ⠏⠗⠕⠊⠵⠕⠱⠇⠁ ⠕⠱⠊⠃⠅⠁ ⠕⠃⠭⠑⠛⠕ ⠓⠁⠗⠁⠅⠞⠑⠗⠁⠲⠲⠲";
+"message_user_typing" = "$1 ⠝⠁⠃⠊⠗⠁⠑⠞ ⠎⠕⠕⠃⠭⠑⠝⠊⠑⠲⠲⠲";
+
+"messenger_tab_conversations" = "⠨⠙⠊⠁⠇⠕⠛⠊";
+"messenger_tab_conversations_forward" = "⠨⠏⠑⠗⠑⠎⠇⠁⠞⠾";
+"messenger_tab_messenger" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗ ⠙⠊⠁⠇⠕⠛⠕⠺";
+"messenger_tab_friends" = "⠨⠙⠗⠥⠵⠾⠫";
+"messenger_tab_contact" = "⠨⠅⠕⠝⠞⠁⠅⠞";
+"messenger_tab_materials" = "⠨⠍⠁⠞⠑⠗⠊⠁⠇⠮ ⠃⠑⠎⠑⠙⠮";
+"messenger_tab_settings" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊";
+"messenger_tab_search" = "⠨⠗⠑⠵⠥⠇⠾⠞⠁⠞⠮ ⠏⠕⠊⠎⠅⠁";
+"search" = "⠨⠏⠕⠊⠎⠅";
+"search_by_date" = "⠨⠏⠕⠊⠎⠅ ⠏⠕ ⠙⠁⠞⠑";
+"im_search_in_chat" = "⠺ ⠃⠑⠎⠑⠙⠥ ⠦$1⠴";
+"im_search_for_user" = "⠙⠇⠫ $1";
+"im_search_not_found" = "⠨⠏⠕ ⠵⠁⠏⠗⠕⠎⠥ ⠝⠊⠟⠑⠛⠕ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠕⠲";
+"im_search_cancel" = "⠨⠕⠞⠍⠑⠝⠁";
+"disable_sound_notifications" = "⠨⠕⠞⠅⠇⠳⠟⠊⠞⠾ ⠵⠺⠥⠅⠕⠺⠮⠑ ⠥⠺⠑⠙⠕⠍⠇⠑⠝⠊⠫";
+"enable_browser_notifications" = "⠨⠺⠅⠇⠳⠟⠊⠞⠾ ⠕⠏⠕⠺⠑⠭⠑⠝⠊⠫ ⠺ ⠃⠗⠁⠥⠵⠑⠗⠑";
+"messenger_tab_chat_preview_topic" = "⠨⠏⠗⠊⠎⠕⠑⠙⠊⠝⠊⠞⠾⠎⠫ ⠅ ⠕⠃⠎⠥⠚⠙⠑⠝⠊⠳";
+"messenger_tab_important" = "⠨⠏⠕⠍⠑⠟⠑⠝⠝⠮⠑ ⠺⠁⠚⠝⠮⠍⠊ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"messenger_switch_current" = "⠨⠏⠑⠗⠑⠅⠇⠳⠟⠊⠞⠾⠎⠫";
+"message_is_deleted" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠥⠙⠁⠇⠑⠝⠕";
+"message_is_deleted_by_admin" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠥⠙⠁⠇⠑⠝⠕ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍";
+"restore" = "⠨⠺⠕⠎⠎⠞⠁⠝⠕⠺⠊⠞⠾";
+"message_viewers" = "⠨⠅⠞⠕ ⠏⠗⠕⠟⠊⠞⠁⠇";
+"message_viewers_title" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗⠑⠇⠊ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"message_viewers_empty" = "⠨⠪⠞⠕ ⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠑⠭⠡ ⠝⠊⠅⠞⠕ ⠝⠑ ⠏⠗⠕⠟⠊⠞⠁⠇";
+"message_viewers_count" = "⠨⠏⠗⠕⠟⠊⠞⠁⠇⠊⠒ $1";
+"messenger_friends_info_1" = "⠨⠏⠗⠊⠛⠇⠁⠎⠊⠞⠾";
+"messenger_friends_info_2" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠊⠵ ⠏⠕⠙⠏⠊⠎⠟⠊⠅⠕⠺";
+
+"messages_new_interface_title" = "⠨⠙⠕⠇⠛⠕⠚⠙⠁⠝⠝⠕⠑ ⠕⠃⠝⠕⠺⠇⠑⠝⠊⠑ ⠙⠊⠁⠇⠕⠛⠕⠺";
+"messages_new_interface_text" = "⠨⠍⠮ ⠏⠕⠇⠝⠕⠎⠞⠾⠳ ⠏⠑⠗⠑⠏⠊⠎⠁⠇⠊ ⠙⠊⠁⠇⠕⠛⠊ ⠎ ⠝⠥⠇⠫⠂ ⠎⠙⠑⠇⠁⠺ ⠕⠃⠭⠑⠝⠊⠑ ⠏⠕⠤⠝⠁⠎⠞⠕⠫⠭⠑⠍⠥ ⠃⠮⠎⠞⠗⠮⠍ ⠊ ⠚⠊⠺⠮⠍⠲ ⠨⠎⠕⠕⠃⠭⠑⠝⠊⠫ ⠞⠑⠏⠑⠗⠾ ⠙⠕⠎⠞⠁⠺⠇⠫⠳⠞⠎⠫ ⠍⠛⠝⠕⠺⠑⠝⠝⠕ ⠺ ⠗⠑⠁⠇⠾⠝⠕⠍ ⠺⠗⠑⠍⠑⠝⠊⠂ ⠏⠕⠫⠺⠊⠇⠊⠎⠾ ⠥⠙⠕⠃⠝⠮⠑ ⠺⠅⠇⠁⠙⠅⠊ ⠙⠊⠁⠇⠕⠛⠕⠺⠂ ⠛⠗⠥⠏⠏⠕⠺⠮⠑ ⠃⠑⠎⠑⠙⠮⠂ ⠕⠞⠺⠑⠞⠮ ⠊ ⠏⠑⠗⠑⠎⠮⠇⠅⠁⠲ ⠨⠎⠞⠁⠗⠮⠑ ⠍⠑⠙⠇⠑⠝⠝⠮⠑ ⠙⠊⠁⠇⠕⠛⠊ ⠥⠓⠕⠙⠫⠞ ⠺ ⠏⠗⠕⠱⠇⠕⠑ ⠤ ⠏⠗⠊⠫⠞⠝⠕⠛⠕ ⠕⠃⠭⠑⠝⠊⠫⠖";
+"messages_new_interface_hide" = "⠨⠃⠕⠇⠾⠱⠑ ⠝⠑ ⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾";
+
+"to_friendslist" = "⠨⠅ ⠎⠏⠊⠎⠅⠥ ⠙⠗⠥⠵⠑⠯";
+"about_peer" = "⠨⠅⠕⠝⠞⠁⠅⠞";
+"about_peer_chat" = "⠨⠕ ⠟⠁⠞⠑";
+"selected_messages" = "⠨⠺⠮⠃⠗⠁⠝⠕ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"selected_messages_one" = "⠨⠺⠮⠃⠗⠁⠝⠕ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"selected_messages_few" = "⠨⠺⠮⠃⠗⠁⠝⠕ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"selected_messages_many" = "⠨⠺⠮⠃⠗⠁⠝⠕ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"selected_messages_other" = "⠨⠺⠮⠃⠗⠁⠝⠕ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"delete_message" = "⠨⠥⠙⠁⠇⠊⠞⠾";
+"reply_to_message" = "⠨⠕⠞⠺⠑⠞⠊⠞⠾";
+"forward_messages" = "⠨⠏⠑⠗⠑⠎⠇⠁⠞⠾";
+"forwarded_messages_noun" = "⠨⠏⠑⠗⠑⠎⠇⠁⠝⠝⠮⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫ ⠶$1⠶";
+"forward_messages_msg" = "⠨⠏⠑⠗⠑⠎⠇⠁⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠫ ⠺⠲⠲⠲";
+"error_sending_msg" = "⠨⠎⠇⠥⠟⠊⠇⠁⠎⠾ ⠕⠱⠊⠃⠅⠁ ⠏⠗⠊ ⠕⠞⠏⠗⠁⠺⠅⠑";
+"msg_resend" = "⠨⠏⠕⠏⠗⠕⠃⠕⠺⠁⠞⠾ ⠎⠝⠕⠺⠁";
+"msg_error_send_to_dev" = "⠨⠝⠁⠏⠊⠎⠁⠞⠾ ⠗⠁⠵⠗⠁⠃⠕⠞⠟⠊⠅⠥";
+
+"conversations_show_unread" = "⠨⠞⠕⠇⠾⠅⠕ ⠝⠑⠏⠗⠕⠟⠊⠞⠁⠝⠝⠮⠑";
+"conversations_show_all" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠺⠎⠑ ⠏⠑⠗⠑⠏⠊⠎⠅⠊";
+
+"message_deletion_one" = "⠨⠥⠙⠁⠇⠑⠝⠊⠑ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"message_deletion_few" = "⠨⠥⠙⠁⠇⠑⠝⠊⠑ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"message_deletion_many" = "⠨⠥⠙⠁⠇⠑⠝⠊⠑ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"message_deletion_other" = "⠨⠥⠙⠁⠇⠑⠝⠊⠑ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"message_deletion" = "⠨⠥⠙⠁⠇⠑⠝⠊⠑ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"message_deletion_confirm" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠪⠞⠊ ⠎⠕⠕⠃⠭⠑⠝⠊⠫⠢ ⠨⠪⠞⠕ ⠙⠑⠯⠎⠞⠺⠊⠑ ⠝⠑⠇⠾⠵⠫ ⠃⠥⠙⠑⠞ ⠕⠞⠍⠑⠝⠊⠞⠾⠲";
+"delete_for_me" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠙⠇⠫ ⠍⠑⠝⠫";
+"delete_for_all" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠙⠇⠫ ⠺⠎⠑⠓";
+
+"conversations_count_title_one" = "$1 ⠏⠑⠗⠑⠏⠊⠎⠅⠁";
+"conversations_count_title_few" = "$1 ⠏⠑⠗⠑⠏⠊⠎⠅⠊";
+"conversations_count_title_many" = "$1 ⠏⠑⠗⠑⠏⠊⠎⠕⠅";
+"conversations_count_title_other" = "$1 ⠏⠑⠗⠑⠏⠊⠎⠕⠅";
+"zero_conversations_error" = "⠨⠥ ⠺⠁⠎ ⠝⠑⠞ ⠏⠑⠗⠑⠏⠊⠎⠕⠅⠲";
+"zero_unread_conversations_error" = "⠨⠺⠎⠑ ⠏⠑⠗⠑⠏⠊⠎⠅⠊ ⠏⠗⠕⠟⠊⠞⠁⠝⠮⠲ ヽ⠶・∀・⠶ﾉ";
+"zero_conversations_error_club" = "⠨⠺ ⠛⠗⠥⠏⠏⠥ ⠑⠭⠡ ⠝⠊⠅⠞⠕ ⠝⠑ ⠏⠊⠎⠁⠇⠲";
+"conversations_load_error" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠃⠑⠎⠑⠙⠮⠲ ⠨⠏⠗⠕⠺⠑⠗⠾⠞⠑ ⠎⠕⠑⠙⠊⠝⠑⠝⠊⠑ ⠎ ⠎⠑⠗⠺⠑⠗⠕⠍⠲";
+
+"conversation_title_user" = "⠨⠏⠑⠗⠑⠏⠊⠎⠅⠁ ⠎ $1";
+"conversation_title_club" = "⠨⠏⠑⠗⠑⠏⠊⠎⠅⠁ ⠎ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠕⠍";
+"conversation_title_chat" = "⠨⠏⠑⠗⠑⠏⠊⠎⠅⠁ ⠺ ⠃⠑⠎⠑⠙⠑";
+
+"contact_info" = "⠨⠅⠕⠝⠞⠁⠅⠞";
+"write_message" = "⠨⠝⠁⠏⠊⠎⠁⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+
+"reply_to" = "⠨⠕⠞⠺⠑⠞ ⠝⠁ ⠎⠕⠕⠃⠭⠑⠝⠊⠑ $1";
+"reply_to_msg" = "⠨⠺ ⠕⠞⠺⠑⠞ ⠝⠁";
+"reply_to_message_user" = "⠺ ⠕⠞⠺⠑⠞ ⠝⠁ ⠎⠕⠕⠃⠭⠑⠝⠊⠑ $1";
+"written_in_chat" = "⠨⠺ ⠏⠑⠗⠑⠏⠊⠎⠅⠑";
+"viewing_old_messages" = "⠨⠺⠑⠗⠝⠥⠞⠾⠎⠫ ⠅ ⠝⠕⠺⠮⠍ ⠎⠕⠕⠃⠭⠑⠝⠊⠫⠍";
+
+"preview_attachment_photo" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫";
+"preview_attachment_video" = "⠨⠺⠊⠙⠑⠕";
+"preview_attachment_doc" = "⠨⠙⠕⠅⠥⠍⠑⠝⠞";
+"preview_attachment_audio" = "⠨⠁⠥⠙⠊⠕";
+"preview_attachment_wall" = "⠨⠗⠑⠏⠕⠎⠞";
+"preview_attachment_gift" = "⠨⠏⠕⠙⠁⠗⠕⠅";
+"preview_attachment_sticker" = "⠨⠎⠞⠊⠅⠑⠗";
+"message_no_text" = "⠨⠃⠑⠵ ⠞⠑⠅⠎⠞⠁";
+"post_attachment_text" = "⠨⠕⠞ $1";
+
+"msg_sent_gift_male" = "⠨⠕⠞⠏⠗⠁⠺⠊⠇ ⠏⠕⠙⠁⠗⠕⠅";
+"msg_sent_gift_female" = "⠨⠕⠞⠏⠗⠁⠺⠊⠇⠁ ⠏⠕⠙⠁⠗⠕⠅";
+"msg_sent_gift_neutral" = "⠨⠕⠞⠏⠗⠁⠺⠊⠇⠊ ⠏⠕⠙⠁⠗⠕⠅";
+
+"saved_messages" = "⠨⠊⠵⠃⠗⠁⠝⠝⠕⠑";
+"you" = "⠨⠺⠮";
+"im_friends_list" = "⠨⠎⠏⠊⠎⠕⠅ ⠙⠗⠥⠵⠑⠯";
+
+"conversation_materials" = "⠨⠍⠁⠞⠑⠗⠊⠁⠇⠮ ⠃⠑⠎⠑⠙⠮";
+"open_all_materials" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠺⠎⠑";
+"voice_messages" = "⠨⠛⠕⠇⠕⠎⠕⠺⠮⠑";
+"no_attachments" = "⠨⠺⠇⠕⠚⠑⠝⠊⠯ ⠪⠞⠕⠛⠕ ⠞⠊⠏⠁ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠕";
+"mark_important" = "⠨⠏⠕⠍⠑⠞⠊⠞⠾ ⠅⠁⠅ ⠺⠁⠚⠝⠕⠑";
+"important" = "⠨⠺⠁⠚⠝⠕⠑";
+"unmark_important" = "⠨⠎⠝⠫⠞⠾ ⠕⠞⠍⠑⠞⠅⠥ ⠺⠁⠚⠝⠕⠛⠕";
+"clear_history" = "⠨⠕⠟⠊⠎⠞⠊⠞⠾ ⠊⠎⠞⠕⠗⠊⠳";
+"clear_history_confirm" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠥⠙⠁⠇⠊⠞⠾ ⠺⠎⠳ ⠊⠎⠞⠕⠗⠊⠳ ⠎⠕⠕⠃⠭⠑⠝⠊⠯ ⠺ ⠪⠞⠕⠍ ⠙⠊⠁⠇⠕⠛⠑⠢ ⠨⠪⠞⠕ ⠙⠑⠯⠎⠞⠺⠊⠑ ⠝⠑⠇⠾⠵⠫ ⠕⠞⠍⠑⠝⠊⠞⠾⠲";
+
+"att_tab_photos" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"att_tab_videos" = "⠨⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"att_tab_audios" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"att_tab_docs" = "⠨⠙⠕⠅⠥⠍⠑⠝⠞⠮";
+"att_tab_links" = "⠨⠎⠎⠮⠇⠅⠊";
+"att_tab_voices" = "⠨⠛⠕⠇⠕⠎⠕⠺⠮⠑";
+"links" = "⠨⠎⠎⠮⠇⠅⠊";
+"photos_title" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+
+"im_online_currently" = "⠨⠕⠝⠇⠊⠝⠑";
+
+"im_was_online_today_male" = "⠨⠃⠮⠇ ⠺ ⠎⠑⠞⠊ ⠺ $1";
+"im_was_online_today_female" = "⠨⠃⠮⠇⠁ ⠺ ⠎⠑⠞⠊ ⠺ $1";
+"im_was_online_today_neutral" = "⠨⠃⠮⠇⠊ ⠺ ⠎⠑⠞⠊ ⠺ $1";
+
+"im_was_online_yesterday_male" = "⠨⠃⠮⠇ ⠺ ⠎⠑⠞⠊ ⠺⠟⠑⠗⠁ ⠺ $1";
+"im_was_online_yesterday_female" = "⠨⠃⠮⠇⠁ ⠺ ⠎⠑⠞⠊ ⠺⠟⠑⠗⠁ ⠺ $1";
+"im_was_online_yesterday_neutral" = "⠨⠃⠮⠇⠊ ⠺ ⠎⠑⠞⠊ ⠺⠟⠑⠗⠁ ⠺ $1";
+
+"im_was_online_other_male" = "⠨⠃⠮⠇ ⠺ ⠎⠑⠞⠊ $2 ⠺ $1";
+"im_was_online_other_female" = "⠨⠃⠮⠇⠁ ⠺ ⠎⠑⠞⠊ $2 ⠺ $1";
+"im_was_online_other_neutral" = "⠨⠃⠮⠇⠊ ⠺ ⠎⠑⠞⠊ $2 ⠺ $1";
+
+"im_was_online_unkown_male" = "⠨⠃⠮⠇ ⠺ ⠎⠑⠞⠊ ⠅⠕⠛⠙⠁⠤⠞⠕";
+"im_was_online_unkown_female" = "⠨⠃⠮⠇⠁ ⠺ ⠎⠑⠞⠊ ⠅⠕⠛⠙⠁⠤⠞⠕";
+"im_was_online_unkown_neutral" = "⠨⠃⠮⠇⠊ ⠺ ⠎⠑⠞⠊ ⠅⠕⠛⠙⠁⠤⠞⠕";
+
+"im_write_bar_offline_today_male" = "$1 ⠃⠮⠇ ⠺ ⠎⠑⠞⠊ ⠎⠑⠛⠕⠙⠝⠫ ⠺ $2";
+"im_write_bar_offline_today_female" = "$1 ⠃⠮⠇⠁ ⠺ ⠎⠑⠞⠊ ⠎⠑⠛⠕⠙⠝⠫ ⠺ $2";
+"im_write_bar_offline_today_neutral" = "$1 ⠃⠮⠇⠊ ⠺ ⠎⠑⠞⠊ ⠎⠑⠛⠕⠙⠝⠫ ⠺ $2";
+"im_write_bar_offline_yesterday_male" = "$1 ⠃⠮⠇ ⠺ ⠎⠑⠞⠊ ⠺⠟⠑⠗⠁ ⠺ $2";
+"im_write_bar_offline_yesterday_female" = "$1 ⠃⠮⠇⠁ ⠺ ⠎⠑⠞⠊ ⠺⠟⠑⠗⠁ ⠺ $2";
+"im_write_bar_offline_yesterday_neutral" = "$1 ⠃⠮⠇⠊ ⠺ ⠎⠑⠞⠊ ⠺⠟⠑⠗⠁ ⠺ $2";
+"im_write_bar_offline_other_male" = "$1 ⠃⠮⠇ ⠺ ⠎⠑⠞⠊ $3 ⠺ $2";
+"im_write_bar_offline_other_female" = "$1 ⠃⠮⠇⠁ ⠺ ⠎⠑⠞⠊ $3 ⠺ $2";
+"im_write_bar_offline_other_neutral" = "$1 ⠃⠮⠇⠊ ⠺ ⠎⠑⠞⠊ $3 ⠺ $2";
+"im_write_bar_offline_unknown_male" = "$1 ⠃⠮⠇ ⠺ ⠎⠑⠞⠊ ⠝⠑⠙⠁⠺⠝⠕";
+"im_write_bar_offline_unknown_female" = "$1 ⠃⠮⠇⠁ ⠺ ⠎⠑⠞⠊ ⠝⠑⠙⠁⠺⠝⠕";
+"im_write_bar_offline_unknown_neutral" = "$1 ⠃⠮⠇⠊ ⠺ ⠎⠑⠞⠊ ⠝⠑⠙⠁⠺⠝⠕";
+
+"you_and" = "⠨⠺⠮ ⠊";
+"create_chat" = "⠨⠝⠕⠺⠁⠫ ⠃⠑⠎⠑⠙⠁";
+"create_chat_f" = "⠨⠎⠕⠵⠙⠁⠞⠾ ⠃⠑⠎⠑⠙⠥";
+"chat_add_members" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾";
+"chat_add_members_ext" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠥⠟⠁⠎⠞⠝⠊⠅⠕⠺";
+"add_chat_members_tip_1" = "⠨⠺⠮⠃⠑⠗⠊⠞⠑ ⠙⠗⠥⠵⠑⠯⠂ ⠅⠕⠞⠕⠗⠮⠓ ⠺⠮ ⠓⠕⠞⠊⠞⠑ ⠙⠕⠃⠁⠺⠊⠞⠾ ⠺ ⠃⠑⠎⠑⠙⠥⠲";
+"create_chat_tip_1" = "⠨⠺⠮⠃⠑⠗⠊⠞⠑ ⠙⠗⠥⠵⠑⠯⠂ ⠅⠕⠞⠕⠗⠮⠓ ⠺⠮ ⠓⠕⠞⠑⠇⠊ ⠃⠮ ⠺⠊⠙⠑⠞⠾ ⠺ ⠎⠺⠕⠑⠯ ⠃⠑⠎⠑⠙⠑⠲";
+"create_chat_tip_2" = "⠨⠅⠕⠛⠙⠁ ⠺⠎⠡ ⠃⠥⠙⠑⠞ ⠛⠕⠞⠕⠺⠕⠂ ⠝⠁⠚⠍⠊⠞⠑⠒";
+"chat_actions" = "⠨⠟⠁⠞";
+"change_chat_title" = "⠨⠕⠃⠝⠕⠺⠊⠞⠾ ⠝⠁⠵⠺⠁⠝⠊⠑";
+"change_chat_avatar" = "⠨⠕⠃⠝⠕⠺⠊⠞⠾ ⠁⠺⠁⠞⠁⠗";
+"leave_chat" = "⠨⠏⠕⠅⠊⠝⠥⠞⠾ ⠟⠁⠞";
+"leave_chat_confirm" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠏⠕⠅⠊⠝⠥⠞⠾ ⠪⠞⠥ ⠃⠑⠎⠑⠙⠥⠢";
+"chat_owner" = "⠎⠕⠵⠙⠁⠞⠑⠇⠾";
+"chat_admin" = "⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗";
+"remove_from_chat" = "⠨⠊⠎⠅⠇⠳⠟⠊⠞⠾ ⠊⠵ ⠃⠑⠎⠑⠙⠮";
+"return_to_chat" = "⠨⠺⠑⠗⠝⠥⠞⠾⠎⠫ ⠺ ⠟⠁⠞";
+"convo_search_messages" = "⠨⠏⠕⠊⠎⠅ ⠏⠕ ⠎⠕⠕⠃⠭⠑⠝⠊⠫⠍";
+"convo_invite_links" = "⠨⠏⠗⠊⠛⠇⠁⠎⠊⠞⠑⠇⠾⠝⠮⠑ ⠎⠎⠮⠇⠅⠊";
+
+"convo_action_kick" = "⠨⠅⠊⠅⠝⠥⠞⠾";
+"chat_media" = "⠨⠍⠑⠙⠊⠁";
+"pinned_message" = "⠨⠵⠁⠅⠗⠑⠏⠇⠡⠝⠝⠕⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"unpin_message" = "⠨⠕⠞⠅⠗⠑⠏⠊⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"chat_view_pinned_single" = "⠨⠏⠑⠗⠑⠯⠞⠊ ⠅ ⠵⠁⠅⠗⠑⠏⠇⠡⠝⠝⠕⠍⠥";
+"chat_media_photo" = "⠨⠋⠕⠞⠕";
+"chat_media_video" = "⠨⠺⠊⠙⠑⠕";
+"chat_media_audio" = "⠨⠁⠥⠙⠊⠕";
+"chat_media_doc" = "⠨⠙⠕⠅⠥⠍⠑⠝⠞⠮";
+"group_deny_messages" = "⠨⠵⠁⠏⠗⠑⠞⠊⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"group_allow_messages" = "⠨⠗⠁⠵⠗⠑⠱⠊⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+
+"error_user_forbid_invites" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠵⠁⠏⠗⠑⠞⠊⠇ ⠙⠕⠃⠁⠺⠇⠫⠞⠾ ⠎⠑⠃⠫ ⠺ ⠃⠑⠎⠑⠙⠮⠲";
+"error_chat_not_enough_friends" = "⠨⠺ ⠃⠑⠎⠑⠙⠑ ⠙⠕⠇⠚⠝⠕ ⠃⠮⠞⠾ ⠅⠁⠅ ⠍⠊⠝⠊⠍⠥⠍ ⠙⠺⠁ ⠙⠗⠥⠛⠊⠓ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"name_your_chat" = "⠨⠺⠺⠑⠙⠊⠞⠑ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠃⠑⠎⠑⠙⠮";
+"chat" = "⠨⠃⠑⠎⠑⠙⠁";
+"chat_title_construction_single" = "⠨⠟⠁⠞ ⠎ ⠺⠁⠍⠊";
+"chat_title_construction_dialogish" = "⠨⠟⠁⠞ ⠎ ⠺⠁⠍⠊ ⠊ $1";
+"chat_title_construction" = "$1 ⠊ $2";
+"chat_title_construction_many" = "$1 ⠊ ⠙⠗⠥⠛⠊⠑";
+"chat_title_self" = "⠨⠺⠮";
+"go_to_dialog" = "⠨⠺ ⠙⠊⠁⠇⠕⠛";
+"message_sent_excl" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠕⠞⠏⠗⠁⠺⠇⠑⠝⠕⠖";
+
+"messenger_typing_between_two" = "⠨⠝⠁⠃⠊⠗⠁⠑⠞ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"messenger_typing_one_user" = "$1 ⠝⠁⠃⠊⠗⠁⠑⠞ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"messenger_typing_two_users" = "$1 ⠊ $2 ⠝⠁⠃⠊⠗⠁⠳⠞";
+"messenger_typing_three_users" = "$1⠂ $2 ⠊ $3 ⠝⠁⠃⠊⠗⠁⠳⠞";
+/* больше трёх */
+"messenger_typing_other" = "$1 ⠝⠁⠃⠊⠗⠁⠳⠞ ⠎⠕⠕⠃⠭⠑⠝⠊⠑⠲⠲⠲";
+"messenger_audiomessage_between_two" = "⠨⠵⠁⠏⠊⠎⠮⠺⠁⠑⠞ ⠛⠕⠇⠕⠎⠕⠺⠕⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"messenger_audiomessage_one_user" = "$1 ⠵⠁⠏⠊⠎⠮⠺⠁⠑⠞ ⠛⠕⠇⠕⠎⠕⠺⠕⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"messenger_audiomessage_two_users" = "$1 ⠊ $2 ⠵⠁⠏⠊⠎⠮⠺⠁⠳⠞ ⠛⠕⠇⠕⠎⠕⠺⠮⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"messenger_audiomessage_three_users" = "$1⠂ $2 ⠊ $3 ⠵⠁⠏⠊⠎⠮⠺⠁⠳⠞ ⠛⠕⠇⠕⠎⠕⠺⠮⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"messenger_audiomessage_other" = "$1 ⠵⠁⠏⠊⠎⠮⠺⠁⠳⠞ ⠛⠕⠇⠕⠎⠕⠺⠮⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+
+
+"messages_search_count_one" = "⠨⠏⠕ ⠙⠁⠝⠝⠕⠍⠥ ⠵⠁⠏⠗⠕⠎⠥ ⠝⠁⠯⠙⠑⠝⠕ ⠕⠙⠝⠕ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"messages_search_count_few" = "⠨⠏⠕ ⠙⠁⠝⠝⠕⠍⠥ ⠵⠁⠏⠗⠕⠎⠥ ⠝⠁⠯⠙⠑⠝⠕ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"messages_search_count_many" = "⠨⠏⠕ ⠙⠁⠝⠝⠕⠍⠥ ⠵⠁⠏⠗⠕⠎⠥ ⠝⠁⠯⠙⠑⠝⠕ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"messages_search_count_other" = "⠨⠝⠁⠯⠙⠑⠝⠕ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+
+"create_topic_as_chat" = "⠨⠎⠕⠵⠙⠁⠞⠾ ⠞⠑⠍⠥ ⠺ ⠟⠁⠞⠑";
+"create_topic_as_chat_v_1" = "⠨⠎⠕⠵⠙⠁⠞⠾ ⠝⠕⠺⠮⠯ ⠟⠁⠞";
+"create_topic_as_chat_v_2" = "⠨⠏⠗⠊⠺⠫⠵⠁⠞⠾ ⠊⠍⠑⠳⠭⠊⠯⠎⠫";
+"create_topic_as_chat_desc" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠎⠕⠵⠙⠁⠞⠾ ⠞⠑⠍⠥⠂ ⠅ ⠅⠕⠞⠕⠗⠕⠯ ⠃⠥⠙⠑⠞ ⠏⠗⠊⠅⠗⠑⠏⠇⠡⠝ ⠟⠁⠞⠲ ⠨⠎⠞⠕⠊⠞ ⠥⠟⠑⠎⠞⠾⠂ ⠟⠞⠕ ⠺⠮ ⠃⠥⠙⠑⠞⠑ ⠏⠊⠎⠁⠞⠾ ⠕⠞ ⠎⠺⠕⠑⠛⠕ ⠇⠊⠉⠁⠂ ⠁ ⠊⠎⠞⠕⠗⠊⠫ ⠎⠕⠕⠃⠭⠑⠝⠊⠯ ⠃⠥⠙⠑⠞ ⠺⠊⠙⠝⠁ ⠝⠕⠺⠊⠟⠅⠁⠍⠲";
+"create_topic_as_chat_desc_2" = "⠨⠺⠮⠃⠑⠗⠊⠞⠑ ⠟⠁⠞";
+"create_topic_as_chat_desc_3" = "⠨⠺⠺⠑⠙⠊⠞⠑ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠃⠑⠎⠑⠙⠮";
+"topic_going_in_chat" = "⠨⠕⠃⠎⠥⠚⠙⠑⠝⠊⠑ ⠊⠙⠡⠞ ⠺ ⠟⠁⠞⠑⠒";
+"chat_join" = "⠨⠏⠗⠊⠎⠕⠑⠙⠊⠝⠊⠞⠾⠎⠫";
+
+"members_count_zero" = "⠨⠝⠑⠞ ⠥⠟⠁⠎⠞⠝⠊⠅⠕⠺";
+"members_count_one" = "$1 ⠥⠟⠁⠎⠞⠝⠊⠅";
+"members_count_few" = "$1 ⠥⠟⠁⠎⠞⠝⠊⠅⠁";
+"members_count_many" = "$1 ⠥⠟⠁⠎⠞⠝⠊⠅⠕⠺";
+"members_count_other" = "$1 ⠥⠟⠁⠎⠞⠝⠊⠅⠕⠺";
+
+"pin_button_click" = "⠨⠵⠁⠅⠗⠑⠏⠊⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑⠢ ⠨⠍⠕⠚⠝⠕ ⠵⠁⠅⠗⠑⠏⠊⠞⠾ ⠇⠊⠱⠾ ⠕⠙⠝⠕ ⠎⠕⠕⠃⠭⠑⠝⠊⠑⠲";
+"unpin_button_click" = "⠨⠕⠞⠅⠗⠑⠏⠊⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑⠢";
+"cancel_edit_confirmation" = "⠨⠕⠞⠍⠑⠝⠊⠞⠾ ⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠝⠊⠑⠢ ⠨⠺⠎⠑ ⠊⠵⠍⠑⠝⠑⠝⠊⠫ ⠏⠕⠞⠑⠗⠫⠳⠞⠎⠫⠲";
+"cancel_sending_confirmation" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠊ ⠝⠑ ⠕⠞⠏⠗⠁⠺⠇⠫⠞⠾ ⠪⠞⠕ ⠎⠕⠕⠃⠭⠑⠝⠊⠑⠢";
+"edit_of_message" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠝⠊⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+
+"messages_agreement_1" = "⠨⠊⠎⠏⠕⠇⠾⠵⠥⠫ ⠎⠑⠅⠉⠊⠳ ⠎⠕⠕⠃⠭⠑⠝⠊⠯⠂ ⠺⠮ ⠎⠕⠛⠇⠁⠱⠁⠑⠞⠑⠎⠾ ⠎ ⠞⠑⠍⠂ ⠟⠞⠕⠒";
+"messages_agreement_2" = "⠨⠺⠮ ⠎⠕⠛⠇⠁⠎⠝⠮ ⠎ <a href=\"/terms\">⠏⠗⠁⠺⠊⠇⠁⠍⠊</a> ⠊ <a href=\"/privacy\">⠏⠕⠇⠊⠞⠊⠅⠕⠯ ⠅⠕⠝⠋⠊⠙⠑⠝⠉⠊⠁⠇⠾⠝⠕⠎⠞⠊</a> ⠎⠁⠯⠞⠁⠲";
+"messages_agreement_3" = "⠨⠵⠁⠛⠗⠥⠚⠑⠝⠝⠮⠑ ⠺ ⠃⠑⠎⠑⠙⠑ ⠍⠑⠙⠊⠁⠋⠁⠯⠇⠮ ⠍⠕⠛⠥⠞ ⠃⠮⠞⠾ ⠙⠕⠎⠞⠥⠏⠝⠮ ⠏⠕ ⠎⠎⠮⠇⠅⠑ ⠙⠁⠚⠑ ⠏⠕⠎⠇⠑ ⠥⠙⠁⠇⠑⠝⠊⠫⠲";
+"messages_agreement_4" = "⠨⠺ ⠎⠇⠥⠟⠁⠑ ⠚⠁⠇⠕⠃⠮ ⠝⠁ ⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠍⠕⠙⠑⠗⠁⠞⠕⠗ ⠍⠕⠚⠑⠞ ⠏⠕⠎⠍⠕⠞⠗⠑⠞⠾ ⠙⠊⠁⠇⠕⠛⠂ ⠺ ⠅⠕⠞⠕⠗⠕⠍ ⠑⠛⠕ ⠕⠞⠏⠗⠁⠺⠊⠇⠊⠂ ⠙⠇⠫ ⠺⠮⠫⠎⠝⠑⠝⠊⠫ ⠅⠕⠝⠞⠑⠅⠎⠞⠁⠲ ⠨⠞⠁⠅ ⠚⠑ ⠇⠳⠃⠕⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠍⠕⠚⠑⠞ ⠃⠮⠞⠾ ⠏⠑⠗⠑⠎⠇⠁⠝⠕ ⠟⠑⠇⠕⠺⠑⠅⠕⠍⠂ ⠅⠕⠞⠕⠗⠮⠯ ⠝⠁⠓⠕⠙⠊⠞⠎⠫ ⠺ ⠎⠍⠑⠚⠝⠕⠍ ⠎ ⠺⠁⠍⠊ ⠙⠊⠁⠇⠕⠛⠑⠲";
+"messages_agreement_5" = "⠨⠝⠥⠚⠝⠕ ⠙⠑⠗⠚⠁⠞⠾ ⠁⠅⠅⠁⠥⠝⠞ ⠺ ⠃⠑⠵⠕⠏⠁⠎⠝⠕⠎⠞⠊⠲";
+"messages_agreement_declined_title" = "⠨⠎⠕⠛⠇⠁⠱⠑⠝⠊⠑ ⠕⠞⠅⠇⠕⠝⠑⠝⠕";
+"messages_agreement_declined" = "⠨⠺⠮ ⠕⠞⠅⠇⠕⠝⠊⠇⠊ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾⠎⠅⠕⠑ ⠎⠕⠛⠇⠁⠱⠑⠝⠊⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠯⠲ ⠨⠟⠞⠕⠃⠮ ⠏⠕⠇⠥⠟⠊⠞⠾ ⠙⠕⠎⠞⠥⠏ ⠅ ⠎⠕⠕⠃⠭⠑⠝⠊⠫⠍⠂ ⠝⠑⠕⠃⠓⠕⠙⠊⠍⠕ ⠏⠗⠊⠝⠫⠞⠾ ⠎⠕⠛⠇⠁⠱⠑⠝⠊⠑⠲";
+"messages_agreement_accept_btn" = "⠨⠏⠗⠊⠝⠫⠞⠾ ⠎⠕⠛⠇⠁⠱⠑⠝⠊⠑";
+
+"day_selection" = "⠨⠺⠮⠃⠕⠗ ⠙⠝⠫";
+"report_bug" = "⠨⠎⠕⠕⠃⠭⠊⠞⠾ ⠕⠃ ⠕⠱⠊⠃⠅⠑";
+
+/* FastChats */
+"friends_online_count_zero" = "⠼⠚ ⠟⠑⠇⠕⠺⠑⠅ ⠕⠝⠇⠁⠯⠝";
+"friends_online_count_one" = "$1 ⠟⠑⠇⠕⠺⠑⠅ ⠕⠝⠇⠁⠯⠝";
+"friends_online_count_few" = "$1 ⠟⠑⠇⠕⠺⠑⠅⠁ ⠕⠝⠇⠁⠯⠝";
+"friends_online_count_many" = "$1 ⠟⠑⠇⠕⠺⠑⠅ ⠕⠝⠇⠁⠯⠝";
+"friends_online_count_other" = "$1 ⠟⠑⠇⠕⠺⠑⠅ ⠕⠝⠇⠁⠯⠝";
+"start_typing_name" = "⠨⠝⠁⠟⠝⠊⠞⠑ ⠺⠺⠕⠙⠊⠞⠾ ⠊⠍⠫⠲⠲⠲";
+"fastchat_search_hint" = "⠨⠺⠺⠑⠙⠊⠞⠑ ⠊⠍⠫ ⠊ ⠺⠮⠃⠑⠗⠊⠞⠑ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫⠂ ⠟⠞⠕⠃⠮ ⠝⠁⠟⠁⠞⠾ ⠙⠊⠁⠇⠕⠛⠲";
+"show_previous_messages" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠏⠗⠑⠙⠮⠙⠥⠭⠊⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"enter_your_message" = "⠨⠺⠺⠑⠙⠊⠞⠑ ⠨⠺⠁⠱⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠑⠲⠲⠲";
+"was_n_mins_ago_one" = "⠃⠮⠇⠶⠁⠶ $1 ⠍⠊⠝⠥⠞⠥ ⠝⠁⠵⠁⠙";
+"was_n_mins_ago_few" = "⠃⠮⠇⠶⠁⠶ $1 ⠍⠊⠝⠥⠞⠮ ⠝⠁⠵⠁⠙";
+"was_n_mins_ago_many" = "⠃⠮⠇⠶⠁⠶ $1 ⠍⠊⠝⠥⠞ ⠝⠁⠵⠁⠙";
+"was_n_mins_ago_other" = "⠃⠮⠇⠶⠁⠶ $1 ⠍⠊⠝⠥⠞ ⠝⠁⠵⠁⠙";
+"show_all_friends" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠺⠎⠑⠓ ⠙⠗⠥⠵⠑⠯ ⠶$1⠶";
+"show_online_only" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠞⠕⠇⠾⠅⠕ ⠕⠝⠇⠁⠯⠝ ⠶$1⠶";
+"offline_divider" = "⠨⠝⠑ ⠺ ⠎⠑⠞⠊";
+"no_messages_in_dialog" = "⠨⠵⠙⠑⠎⠾ ⠏⠕⠅⠁ ⠝⠑⠞ ⠎⠕⠕⠃⠭⠑⠝⠊⠯⠲";
+"im_empty_dialog_hint" = "⠨⠟⠞⠕⠃⠮ ⠝⠁⠟⠁⠞⠾ ⠕⠃⠭⠑⠝⠊⠑⠂ ⠺⠮⠃⠑⠗⠊⠞⠑ ⠙⠊⠁⠇⠕⠛ ⠊⠇⠊ ⠛⠗⠥⠏⠏⠕⠺⠕⠯ ⠟⠁⠞ ⠎⠇⠑⠺⠁";
+"im_forward_dialog_hint" = "⠨⠺⠮ ⠏⠕⠟⠞⠊ ⠥ ⠉⠑⠇⠊⠖ ⠨⠺⠮⠃⠑⠗⠊⠞⠑ ⠙⠊⠁⠇⠕⠛ ⠎⠇⠑⠺⠁⠂ ⠅⠕⠞⠕⠗⠕⠍⠥ ⠨⠺⠮ ⠓⠕⠞⠊⠞⠑ ⠏⠑⠗⠑⠎⠇⠁⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠊⠵ ⠟⠁⠞⠁";
+"im_option_compact_mode" = "⠨⠱⠊⠗⠕⠅⠕⠪⠅⠗⠁⠝⠝⠮⠯ ⠗⠑⠚⠊⠍";
+"im_option_debug" = "⠨⠋⠥⠝⠅⠉⠊⠊ ⠕⠞⠇⠁⠙⠅⠊";
+"im_option_photo_viewer" = "⠨⠇⠑⠝⠞⠁ ⠺ ⠏⠗⠕⠎⠍⠕⠞⠗⠭⠊⠅⠑ ⠋⠕⠞⠕";
+"im_option_skin_tones" = "⠨⠺⠁⠗⠊⠁⠉⠊⠊ ⠪⠍⠕⠙⠵⠊ ⠎ ⠗⠁⠵⠝⠮⠍⠊ ⠉⠺⠑⠞⠁⠍⠊ ⠅⠕⠚⠊";
+"im_option_24h_format" = "⠼⠃⠙⠤⠟⠁⠎⠕⠺⠕⠯ ⠋⠕⠗⠍⠁⠞ ⠺⠗⠑⠍⠑⠝⠊";
+"im_option_mute_local" = "⠨⠕⠞⠅⠇⠳⠟⠊⠞⠾ ⠥⠺⠑⠙⠕⠍⠇⠑⠝⠊⠫ ⠺ ⠪⠞⠕⠍ ⠃⠗⠁⠥⠵⠑⠗⠑";
+"im_option_disable_animated_stickers" = "⠨⠕⠞⠅⠇⠳⠟⠊⠞⠾ ⠁⠝⠊⠍⠊⠗⠕⠺⠁⠝⠝⠮⠑ ⠎⠞⠊⠅⠑⠗⠮";
+"im_option_read_all" = "⠨⠏⠗⠕⠟⠊⠞⠁⠞⠾ ⠺⠎⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"im_all_messages_marked_as_read" = "⠨⠺⠎⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫ ⠏⠗⠕⠟⠊⠞⠁⠝⠮";
+"open_message" = "› ⠨⠕⠞⠅⠗⠮⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"important_messages" = "⠨⠺⠁⠚⠝⠮⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"no_important_messages" = "⠨⠵⠙⠑⠎⠾ ⠏⠕⠅⠁ ⠝⠑⠞ ⠺⠁⠚⠝⠮⠓ ⠎⠕⠕⠃⠭⠑⠝⠊⠯⠲";
+"clear_history" = "⠨⠕⠟⠊⠎⠞⠊⠞⠾ ⠊⠎⠞⠕⠗⠊⠳ ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"clear_history_confirm" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠥⠙⠁⠇⠊⠞⠾ ⠺⠎⠳ ⠊⠎⠞⠕⠗⠊⠳ ⠎⠕⠕⠃⠭⠑⠝⠊⠯ ⠺ ⠪⠞⠕⠍ ⠙⠊⠁⠇⠕⠛⠑⠢ ⠨⠪⠞⠕ ⠙⠑⠯⠎⠞⠺⠊⠑ ⠝⠑⠇⠾⠵⠫ ⠕⠞⠍⠑⠝⠊⠞⠾⠲";
+"convo_invite_link" = "⠨⠎⠎⠮⠇⠅⠁ ⠙⠇⠫ ⠏⠗⠊⠛⠇⠁⠱⠑⠝⠊⠫";
+"get_invite_link" = "⠨⠏⠕⠇⠥⠟⠊⠞⠾ ⠎⠎⠮⠇⠅⠥ ⠙⠇⠫ ⠏⠗⠊⠛⠇⠁⠱⠑⠝⠊⠫";
+"reset_invite_link" = "⠨⠎⠃⠗⠕⠎⠊⠞⠾ ⠎⠎⠮⠇⠅⠥";
+"no_attachments" = "⠨⠝⠑⠞ ⠺⠇⠕⠚⠑⠝⠊⠯ ⠪⠞⠕⠛⠕ ⠞⠊⠏⠁";
+"jump_to_date" = "⠨⠺⠮⠃⠗⠁⠞⠾ ⠙⠁⠞⠥ ⠺ ⠅⠁⠇⠑⠝⠙⠁⠗⠑";
+"mark_important" = "⠨⠏⠕⠍⠑⠞⠊⠞⠾ ⠅⠁⠅ ⠺⠁⠚⠝⠕⠑";
+"unmark_important" = "⠨⠎⠝⠫⠞⠾ ⠕⠞⠍⠑⠞⠅⠥ ⠺⠁⠚⠝⠕⠛⠕";
+"join_chat_error" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠗⠊⠎⠕⠑⠙⠊⠝⠊⠞⠾⠎⠫ ⠅ ⠃⠑⠎⠑⠙⠑ ⠏⠕ ⠎⠎⠮⠇⠅⠑⠲";
+"chat_invite_preview_title" = "⠨⠏⠗⠊⠛⠇⠁⠱⠑⠝⠊⠑ ⠺ ⠃⠑⠎⠑⠙⠥";
+"chat_invite_accept_btn" = "⠨⠏⠗⠊⠝⠫⠞⠾ ⠏⠗⠊⠛⠇⠁⠱⠑⠝⠊⠑";
+"chat_invite_join_btn" = "⠨⠏⠗⠊⠎⠕⠑⠙⠊⠝⠊⠞⠾⠎⠫ ⠅ ⠃⠑⠎⠑⠙⠑";
+"chat_invite_open_btn" = "⠨⠏⠑⠗⠑⠯⠞⠊ ⠅ ⠃⠑⠎⠑⠙⠑";
+"chat_invite_already_member" = "⠨⠺⠮ ⠥⠚⠑ ⠫⠺⠇⠫⠑⠞⠑⠎⠾ ⠥⠟⠁⠎⠞⠝⠊⠅⠕⠍ ⠪⠞⠕⠯ ⠃⠑⠎⠑⠙⠮";
+
+"cannot_write_default" = "⠨⠺⠮ ⠝⠑ ⠍⠕⠚⠑⠞⠑ ⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠪⠞⠕⠍⠥ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠳⠲";
+"cannot_write_user_deleted" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠥⠙⠁⠇⠡⠝ ⠇⠊⠃⠕ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠲";
+"cannot_write_user_banned" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠲";
+"cannot_write_user_deactivated" = "⠨⠎⠞⠗⠁⠝⠊⠉⠁ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠁ ⠊⠇⠊ ⠥⠙⠁⠇⠑⠝⠁⠲";
+"cannot_write_blacklist" = "⠨⠺⠮ ⠝⠑ ⠍⠕⠚⠑⠞⠑ ⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠪⠞⠕⠍⠥ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠳⠂ ⠞⠁⠅ ⠅⠁⠅ ⠕⠝ ⠕⠛⠗⠁⠝⠊⠟⠊⠇ ⠅⠗⠥⠛ ⠇⠊⠉⠂ ⠅⠕⠞⠕⠗⠮⠑ ⠍⠕⠛⠥⠞ ⠏⠗⠊⠎⠮⠇⠁⠞⠾ ⠑⠍⠥ ⠎⠕⠕⠃⠭⠑⠝⠊⠫⠲";
+"cannot_write_group_disabled" = "⠨⠺ ⠪⠞⠕⠯ ⠛⠗⠥⠏⠏⠑ ⠕⠞⠅⠇⠳⠟⠑⠝⠮ ⠎⠕⠕⠃⠭⠑⠝⠊⠫⠲";
+"cannot_write_chat_kicked" = "⠨⠺⠮ ⠃⠮⠇⠊ ⠊⠎⠅⠇⠳⠟⠑⠝⠮ ⠊⠵ ⠪⠞⠕⠯ ⠃⠑⠎⠑⠙⠮⠲";
+"cannot_write_chat_left" = "⠨⠺⠮ ⠏⠕⠅⠊⠝⠥⠇⠊ ⠪⠞⠥ ⠃⠑⠎⠑⠙⠥⠲";
+"cannot_write_chat_readonly" = "⠨⠺⠮ ⠝⠑ ⠍⠕⠚⠑⠞⠑ ⠏⠊⠎⠁⠞⠾ ⠺ ⠪⠞⠥ ⠃⠑⠎⠑⠙⠥⠲";
+
+/* System messages */
+
+"event_chat_creation_male" = "⠨⠎⠕⠵⠙⠁⠇ ⠃⠑⠎⠑⠙⠥ ⠦$1⠴";
+"event_chat_creation_female" = "⠨⠎⠕⠵⠙⠁⠇⠁ ⠃⠑⠎⠑⠙⠥ ⠦$1⠴";
+"event_chat_creation_neutral" = "⠨⠎⠕⠵⠙⠁⠇⠊ ⠃⠑⠎⠑⠙⠥ ⠦$1⠴";
+"event_chat_creation_no_title_male" = "⠨⠎⠕⠵⠙⠁⠇ ⠃⠑⠎⠑⠙⠥";
+"event_chat_creation_no_title_female" = "⠨⠎⠕⠵⠙⠁⠇⠁ ⠃⠑⠎⠑⠙⠥";
+"event_chat_creation_no_title_neutral" = "⠨⠎⠕⠵⠙⠁⠇⠊ ⠃⠑⠎⠑⠙⠥";
+"event_chat_create_impersonal" = "⠨⠝⠕⠺⠮⠯ ⠟⠁⠞";
+"event_chat_user_up_your_rating_male" = "$1 ⠏⠕⠺⠮⠎⠊⠇ ⠺⠁⠱ ⠗⠑⠯⠞⠊⠝⠛ ⠝⠁ $2 ⠑⠙⠊⠝⠊⠉⠮⠲";
+"event_chat_user_up_your_rating_female" = "$1 ⠏⠕⠺⠮⠎⠊⠇⠁ ⠺⠁⠱ ⠗⠑⠯⠞⠊⠝⠛ ⠝⠁ $2 ⠑⠙⠊⠝⠊⠉⠮⠲";
+"event_chat_user_up_your_rating_neutral" = "$1 ⠏⠕⠺⠮⠎⠊⠇⠊ ⠺⠁⠱ ⠗⠑⠯⠞⠊⠝⠛ ⠝⠁ $2 ⠑⠙⠊⠝⠊⠉⠮⠲";
+"event_chat_rating_up_impersonal" = "⠨⠺⠁⠍ ⠏⠕⠺⠮⠎⠊⠇⠊ ⠗⠑⠯⠞⠊⠝⠛";
+"event_chat_user_added_voices_self" = "⠨⠺⠮ ⠏⠑⠗⠑⠙⠁⠇⠊ $1 $2 ⠛⠕⠇⠕⠎⠕⠺⠲";
+"event_chat_user_added_voices_self_silent" = "⠨⠺⠮ ⠏⠑⠗⠑⠙⠁⠇⠊ $1 $2 ⠛⠕⠇⠕⠎⠕⠺ ⠊ ⠝⠊⠟⠑⠛⠕ ⠝⠑ ⠎⠅⠁⠵⠁⠇⠊⠲";
+"event_chat_user_added_voices_male" = "$1 ⠏⠑⠗⠑⠙⠁⠇ ⠺⠁⠍ $2 ⠛⠕⠇⠕⠎⠕⠺⠲";
+"event_chat_user_added_voices_female" = "$1 ⠏⠑⠗⠑⠙⠁⠇⠁ ⠺⠁⠍ $2 ⠛⠕⠇⠕⠎⠕⠺⠲";
+"event_chat_user_added_voices_neutral" = "$1 ⠏⠑⠗⠑⠙⠁⠇⠊ ⠺⠁⠍ $2 ⠛⠕⠇⠕⠎⠕⠺⠲";
+"event_coins_transfer_impersonal" = "⠨⠺⠁⠍ ⠺⠝⠑⠎⠇⠊ ⠛⠕⠇⠕⠎⠁";
+
+"event_chat_pin_message_male" = "⠵⠁⠅⠗⠑⠏⠊⠇ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"event_chat_pin_message_female" = "⠵⠁⠅⠗⠑⠏⠊⠇⠁ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"event_chat_pin_message_neutral" = "⠵⠁⠅⠗⠑⠏⠊⠇⠊ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"event_chat_pin_message_impersonal" = "⠨⠵⠁⠅⠗⠑⠏⠇⠑⠝⠕ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+
+"event_chat_unpin_message_male" = "⠕⠞⠅⠗⠑⠏⠊⠇ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"event_chat_unpin_message_female" = "⠕⠞⠅⠗⠑⠏⠊⠇⠁ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"event_chat_unpin_message_neutral" = "⠕⠞⠅⠗⠑⠏⠊⠇⠊ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"event_chat_unpin_message_impersonal" = "⠨⠕⠞⠅⠗⠑⠏⠇⠑⠝⠕ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+
+"event_chat_title_update_male" = "⠊⠵⠍⠑⠝⠊⠇ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠃⠑⠎⠑⠙⠮ ⠝⠁ ⠦$1⠴";
+"event_chat_title_update_female" = "⠊⠵⠍⠑⠝⠊⠇⠁ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠃⠑⠎⠑⠙⠮ ⠝⠁ ⠦$1⠴";
+"event_chat_title_update_neutral" = "⠊⠵⠍⠑⠝⠊⠇⠊ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠃⠑⠎⠑⠙⠮ ⠝⠁ ⠦$1⠴";
+"event_chat_title_update_impersonal" = "⠨⠝⠁⠵⠺⠁⠝⠊⠑ ⠃⠑⠎⠑⠙⠮ ⠕⠃⠝⠕⠺⠇⠑⠝⠕";
+
+"event_chat_photo_update_male" = "⠕⠃⠝⠕⠺⠊⠇ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠃⠑⠎⠑⠙⠮";
+"event_chat_photo_update_female" = "⠕⠃⠝⠕⠺⠊⠇⠁ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠃⠑⠎⠑⠙⠮";
+"event_chat_photo_update_neutral" = "⠕⠃⠝⠕⠺⠊⠇⠊ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠃⠑⠎⠑⠙⠮";
+"event_chat_photo_update_impersonal" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫ ⠃⠑⠎⠑⠙⠮ ⠕⠃⠝⠕⠺⠇⠑⠝⠁";
+
+"event_chat_photo_remove_male" = "⠥⠙⠁⠇⠊⠇ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠃⠑⠎⠑⠙⠮";
+"event_chat_photo_remove_female" = "⠥⠙⠁⠇⠊⠇⠁ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠃⠑⠎⠑⠙⠮";
+"event_chat_photo_remove_neutral" = "⠥⠙⠁⠇⠊⠇⠊ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠃⠑⠎⠑⠙⠮";
+"event_chat_photo_remove_impersonal" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫ ⠃⠑⠎⠑⠙⠮ ⠥⠙⠁⠇⠑⠝⠁";
+
+"event_chat_invite_user_male" = "⠏⠗⠊⠛⠇⠁⠎⠊⠇ $1";
+"event_chat_invite_user_female" = "⠏⠗⠊⠛⠇⠁⠎⠊⠇⠁ $1";
+"event_chat_invite_user_neutral" = "⠏⠗⠊⠛⠇⠁⠎⠊⠇⠊ $1";
+"event_chat_invite_user_verb_male" = "⠏⠗⠊⠛⠇⠁⠎⠊⠇";
+"event_chat_invite_user_verb_female" = "⠏⠗⠊⠛⠇⠁⠎⠊⠇⠁";
+"event_chat_invite_user_verb_neutral" = "⠏⠗⠊⠛⠇⠁⠎⠊⠇⠊";
+"event_chat_invite_user_self_male" = "⠺⠑⠗⠝⠥⠇⠎⠫ ⠺ ⠃⠑⠎⠑⠙⠥";
+"event_chat_invite_user_self_female" = "⠺⠑⠗⠝⠥⠇⠁⠎⠾ ⠺ ⠃⠑⠎⠑⠙⠥";
+"event_chat_invite_user_self_neutral" = "⠺⠑⠗⠝⠥⠇⠊⠎⠾ ⠺ ⠃⠑⠎⠑⠙⠥";
+"event_chat_invite_user_by_link_male" = "⠏⠗⠊⠎⠕⠑⠙⠊⠝⠊⠇⠎⠫ ⠅ ⠃⠑⠎⠑⠙⠑ ⠏⠕ ⠎⠎⠮⠇⠅⠑";
+"event_chat_invite_user_by_link_female" = "⠏⠗⠊⠎⠕⠑⠙⠊⠝⠊⠇⠁⠎⠾ ⠅ ⠃⠑⠎⠑⠙⠑ ⠏⠕ ⠎⠎⠮⠇⠅⠑";
+"event_chat_invite_user_by_link_neutral" = "⠏⠗⠊⠎⠕⠑⠙⠊⠝⠊⠇⠊⠎⠾ ⠅ ⠃⠑⠎⠑⠙⠑ ⠏⠕ ⠎⠎⠮⠇⠅⠑";
+"event_chat_invite_user_impersonal" = "⠨⠏⠗⠊⠛⠇⠁⠱⠡⠝ ⠥⠟⠁⠎⠞⠝⠊⠅";
+
+"event_chat_kick_user_male" = "⠊⠎⠅⠇⠳⠟⠊⠇ $1 ⠊⠵ ⠃⠑⠎⠑⠙⠮";
+"event_chat_kick_user_female" = "⠊⠎⠅⠇⠳⠟⠊⠇⠁ $1 ⠊⠵ ⠃⠑⠎⠑⠙⠮";
+"event_chat_kick_user_neutral" = "⠊⠎⠅⠇⠳⠟⠊⠇⠊ $1 ⠊⠵ ⠃⠑⠎⠑⠙⠮";
+"event_chat_kick_user_verb_male" = "⠊⠎⠅⠇⠳⠟⠊⠇";
+"event_chat_kick_user_verb_female" = "⠊⠎⠅⠇⠳⠟⠊⠇⠁";
+"event_chat_kick_user_verb_neutral" = "⠊⠎⠅⠇⠳⠟⠊⠇⠊";
+"event_chat_kick_user_self_male" = "⠏⠕⠅⠊⠝⠥⠇ ⠃⠑⠎⠑⠙⠥";
+"event_chat_kick_user_self_female" = "⠏⠕⠅⠊⠝⠥⠇⠁ ⠃⠑⠎⠑⠙⠥";
+"event_chat_kick_user_self_neutral" = "⠏⠕⠅⠊⠝⠥⠇⠊ ⠃⠑⠎⠑⠙⠥";
+"event_chat_kick_user_impersonal" = "⠨⠥⠟⠁⠎⠞⠝⠊⠅ ⠊⠎⠅⠇⠳⠟⠡⠝";
+"out_of_chat" = "⠊⠵ ⠃⠑⠎⠑⠙⠮";
+
+/* Stickers */
+
+"stickers" = "⠨⠎⠞⠊⠅⠑⠗⠮";
+"stickers_store" = "⠨⠍⠁⠛⠁⠵⠊⠝ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_manage" = "⠨⠥⠎⠞⠁⠝⠕⠺⠇⠑⠝⠝⠮⠑ ⠝⠁⠃⠕⠗⠮";
+"stickers_author" = "⠨⠁⠺⠞⠕⠗ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_search_placeholder" = "⠨⠏⠕⠊⠎⠅ ⠏⠕ ⠝⠁⠃⠕⠗⠁⠍ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_tab_popular" = "⠨⠏⠕⠏⠥⠇⠫⠗⠝⠮⠑";
+"stickers_tab_free" = "⠨⠃⠑⠎⠏⠇⠁⠞⠝⠮⠑";
+"stickers_free" = "⠨⠃⠑⠎⠏⠇⠁⠞⠝⠕";
+"stickers_tab_all" = "⠨⠺⠎⠑";
+"stickers_tab_author" = "⠨⠎⠞⠥⠙⠊⠫ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_dialogs" = "⠨⠙⠊⠁⠇⠕⠛⠊";
+"stickers_banner_placeholder" = "[⠗⠑⠅⠇⠁⠍⠝⠮⠯ ⠃⠁⠝⠝⠑⠗ ⠎⠕ ⠎⠞⠊⠅⠑⠗⠁⠍⠊⠂ ⠗⠁⠝⠙⠕⠍⠝⠮⠯]";
+"stickers_no_packs" = "⠨⠝⠁⠃⠕⠗⠕⠺ ⠎⠞⠊⠅⠑⠗⠕⠺ ⠏⠕⠅⠁ ⠝⠑⠞";
+"stickers_pack_sample" = "⠝⠁⠃⠕⠗";
+"stickers_new_pack" = "⠨⠎⠕⠵⠙⠁⠝⠊⠑ ⠝⠁⠃⠕⠗⠁ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_edit_pack" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠝⠊⠑ ⠝⠁⠃⠕⠗⠁ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_create_pack_btn" = "+ ⠨⠎⠕⠵⠙⠁⠞⠾ ⠝⠁⠃⠕⠗";
+"stickers_pack_name" = "⠨⠝⠁⠵⠺⠁⠝⠊⠑ ⠝⠁⠃⠕⠗⠁";
+"stickers_pack_slug" = "⠨⠅⠕⠗⠕⠞⠅⠕⠑ ⠊⠍⠫ ⠶⠎⠇⠥⠛⠶";
+"stickers_pack_desc" = "⠨⠕⠏⠊⠎⠁⠝⠊⠑";
+"stickers_pack_price" = "⠨⠎⠞⠕⠊⠍⠕⠎⠞⠾ ⠶⠺ ⠛⠕⠇⠕⠎⠁⠓⠂ ⠼⠚ ⠤ ⠃⠑⠎⠏⠇⠁⠞⠝⠕⠶";
+"stickers_pack_author" = "⠨⠁⠺⠞⠕⠗ ⠶⠊⠍⠫ ⠊⠇⠊ ⠏⠎⠑⠺⠙⠕⠝⠊⠍⠶";
+"stickers_pack_author_url" = "⠨⠎⠎⠮⠇⠅⠁ ⠝⠁ ⠁⠺⠞⠕⠗⠁ ⠶⠎⠁⠯⠞⠂ ⠅⠁⠝⠁⠇⠶";
+"stickers_pack_author_placeholder" = "⠨⠊⠍⠫ ⠁⠺⠞⠕⠗⠁";
+"stickers_pack_unlisted" = "⠨⠎⠅⠗⠮⠞⠾ ⠊⠵ ⠅⠁⠞⠁⠇⠕⠛⠁ ⠶⠙⠕⠎⠞⠥⠏ ⠞⠕⠇⠾⠅⠕ ⠏⠕ ⠎⠎⠮⠇⠅⠑⠶";
+"stickers_upload_title" = "⠨⠎⠞⠊⠅⠑⠗⠮ ⠺ ⠝⠁⠃⠕⠗⠑";
+"stickers_upload_hint" = "⠨⠏⠕⠙⠙⠑⠗⠚⠊⠺⠁⠳⠞⠎⠫ ⠨⠏⠨⠝⠨⠛⠂ ⠨⠚⠨⠏⠨⠛⠂ ⠨⠺⠑⠃⠨⠏ ⠊ ⠨⠇⠕⠞⠞⠊⠑ ⠨⠚⠨⠎⠨⠕⠨⠝⠲ ⠨⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠫ ⠁⠺⠞⠕⠍⠁⠞⠊⠟⠑⠎⠅⠊ ⠅⠕⠝⠺⠑⠗⠞⠊⠗⠥⠳⠞⠎⠫ ⠺ ⠨⠺⠑⠃⠨⠏ ⠞⠗⠡⠓ ⠗⠁⠵⠍⠑⠗⠕⠺ ⠶⠼⠁⠃⠓⠏⠭⠂ ⠼⠃⠑⠋⠏⠭⠂ ⠼⠑⠁⠃⠏⠭⠶⠲";
+"stickers_select_files" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠝⠕⠺⠮⠑ ⠎⠞⠊⠅⠑⠗⠮";
+"stickers_cover" = "⠨⠕⠃⠇⠕⠚⠅⠁";
+"stickers_set_cover" = "⠨⠎⠙⠑⠇⠁⠞⠾ ⠕⠃⠇⠕⠚⠅⠕⠯";
+"stickers_emoji_placeholder" = "⠨⠪⠍⠕⠙⠵⠊";
+"stickers_delete_sticker" = "⠨⠥⠙⠁⠇⠊⠞⠾";
+"stickers_save_pack" = "⠨⠎⠕⠓⠗⠁⠝⠊⠞⠾ ⠝⠁⠃⠕⠗";
+"stickers_pack_saved" = "⠨⠝⠁⠃⠕⠗ ⠎⠞⠊⠅⠑⠗⠕⠺ ⠎⠕⠓⠗⠁⠝⠡⠝";
+"stickers_pack_created" = "⠨⠝⠁⠃⠕⠗ ⠎⠞⠊⠅⠑⠗⠕⠺ ⠥⠎⠏⠑⠱⠝⠕ ⠎⠕⠵⠙⠁⠝";
+"stickers_pack_deleted" = "⠨⠝⠁⠃⠕⠗ ⠎⠞⠊⠅⠑⠗⠕⠺ ⠥⠙⠁⠇⠡⠝";
+"stickers_create_forbidden" = "⠨⠥ ⠺⠁⠎ ⠝⠑⠞ ⠏⠗⠁⠺ ⠙⠇⠫ ⠎⠕⠵⠙⠁⠝⠊⠫ ⠝⠁⠃⠕⠗⠕⠺ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_edit_forbidden" = "⠨⠥ ⠺⠁⠎ ⠝⠑⠞ ⠏⠗⠁⠺ ⠙⠇⠫ ⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠝⠊⠫ ⠪⠞⠕⠛⠕ ⠝⠁⠃⠕⠗⠁";
+"stickers_delete_pack" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠝⠁⠃⠕⠗";
+"stickers_delete_pack_confirm" = "⠨⠺⠮ ⠥⠺⠑⠗⠑⠝⠮⠂ ⠟⠞⠕ ⠓⠕⠞⠊⠞⠑ ⠥⠙⠁⠇⠊⠞⠾ ⠪⠞⠕⠞ ⠝⠁⠃⠕⠗ ⠎⠞⠊⠅⠑⠗⠕⠺⠢";
+"stickers_err_no_name" = "⠨⠥⠅⠁⠚⠊⠞⠑ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠝⠁⠃⠕⠗⠁";
+"stickers_err_bad_slug" = "⠨⠅⠕⠗⠕⠞⠅⠕⠑ ⠊⠍⠫ ⠍⠕⠚⠑⠞ ⠎⠕⠙⠑⠗⠚⠁⠞⠾ ⠞⠕⠇⠾⠅⠕ ⠇⠁⠞⠊⠝⠎⠅⠊⠑ ⠃⠥⠅⠺⠮⠂ ⠉⠊⠋⠗⠮⠂ ⠙⠑⠋⠊⠎ ⠊ ⠏⠕⠙⠟⠡⠗⠅⠊⠺⠁⠝⠊⠑";
+"stickers_err_slug_taken" = "⠨⠝⠁⠃⠕⠗ ⠎ ⠞⠁⠅⠊⠍ ⠅⠕⠗⠕⠞⠅⠊⠍ ⠊⠍⠑⠝⠑⠍ ⠥⠚⠑ ⠎⠥⠭⠑⠎⠞⠺⠥⠑⠞";
+"stickers_err_no_stickers" = "⠨⠺ ⠝⠁⠃⠕⠗⠑ ⠙⠕⠇⠚⠑⠝ ⠃⠮⠞⠾ ⠓⠕⠞⠫ ⠃⠮ ⠕⠙⠊⠝ ⠎⠞⠊⠅⠑⠗";
+"stickers_add_pack" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠃⠑⠎⠏⠇⠁⠞⠝⠕";
+"stickers_buy_pack" = "⠨⠅⠥⠏⠊⠞⠾ ⠵⠁ $1";
+"stickers_installed" = "⠨⠝⠁⠃⠕⠗ ⠙⠕⠃⠁⠺⠇⠑⠝";
+"stickers_purchased_label" = "⠨⠏⠗⠊⠕⠃⠗⠑⠞⠡⠝";
+"stickers_not_enough_coins" = "⠨⠝⠑⠙⠕⠎⠞⠁⠞⠕⠟⠝⠕ ⠛⠕⠇⠕⠎⠕⠺ ⠙⠇⠫ ⠏⠕⠅⠥⠏⠅⠊";
+"stickers_pack_purchased" = "⠨⠝⠁⠃⠕⠗ ⠎⠞⠊⠅⠑⠗⠕⠺ ⠥⠎⠏⠑⠱⠝⠕ ⠙⠕⠃⠁⠺⠇⠑⠝⠖";
+"stickers_uninstall_pack" = "⠨⠥⠃⠗⠁⠞⠾ ⠝⠁⠃⠕⠗";
+"stickers_uninstall_confirm" = "⠨⠺⠮ ⠥⠺⠑⠗⠑⠝⠮⠂ ⠟⠞⠕ ⠓⠕⠞⠊⠞⠑ ⠥⠙⠁⠇⠊⠞⠾ ⠪⠞⠕⠞ ⠝⠁⠃⠕⠗ ⠊⠵ ⠎⠺⠕⠊⠓ ⠎⠞⠊⠅⠑⠗⠕⠺⠢";
+"stickers_pack_uninstalled" = "⠨⠺⠮ ⠕⠞⠏⠊⠎⠁⠇⠊⠎⠾ ⠕⠞ ⠝⠁⠃⠕⠗⠁";
+"stickers_pack_balance" = "⠨⠃⠁⠇⠁⠝⠎ ⠝⠁⠃⠕⠗⠁";
+"stickers_balance" = "⠨⠝⠁ ⠎⠟⠑⠞⠥ ⠺⠁⠱⠑⠛⠕ ⠝⠁⠃⠕⠗⠁ <b>$1</b> ⠛⠕⠇⠕⠎⠕⠺⠲";
+"stickers_install_stats" = "⠨⠙⠊⠝⠁⠍⠊⠅⠁ ⠥⠎⠞⠁⠝⠕⠺⠕⠅";
+"stickers_total_installs" = "⠨⠺⠎⠑⠛⠕ ⠥⠎⠞⠁⠝⠕⠺⠕⠅";
+"stickers_installs_count" = "$1 ⠥⠎⠞⠁⠝⠕⠺⠕⠅";
+"stickers_installs_count_zero" = "⠼⠚ ⠥⠎⠞⠁⠝⠕⠺⠕⠅";
+"stickers_installs_count_one" = "$1 ⠥⠎⠞⠁⠝⠕⠺⠅⠁";
+"stickers_installs_count_few" = "$1 ⠥⠎⠞⠁⠝⠕⠺⠅⠊";
+"stickers_installs_count_other" = "$1 ⠥⠎⠞⠁⠝⠕⠺⠕⠅";
+"stickers_period_14d" = "⠼⠁⠙ ⠙⠝⠑⠯";
+"stickers_period_30d" = "⠼⠉⠚ ⠙⠝⠑⠯";
+"stickers_period_90d" = "⠼⠊⠚ ⠙⠝⠑⠯";
+"stickers_withdrawal_q" = "⠺⠮⠺⠑⠎⠞⠊⠢";
+"stickers_withdrawal" = "⠨⠺⠮⠺⠕⠙ ⠎⠗⠑⠙⠎⠞⠺";
+"stickers_withdrawal_prompt" = "⠨⠎⠅⠕⠇⠾⠅⠕ ⠛⠕⠇⠕⠎⠕⠺ ⠺⠮ ⠓⠕⠞⠊⠞⠑ ⠺⠮⠺⠑⠎⠞⠊ ⠝⠁ ⠎⠺⠕⠯ ⠎⠟⠡⠞⠢ ⠶⠍⠁⠅⠎⠊⠍⠥⠍ $1⠶";
+"stickers_withdraw_modal_title" = "⠨⠺⠮⠺⠕⠙ ⠛⠕⠇⠕⠎⠕⠺";
+"stickers_withdraw_modal_available" = "⠨⠙⠕⠎⠞⠥⠏⠝⠕ ⠝⠁ ⠃⠁⠇⠁⠝⠎⠑ ⠝⠁⠃⠕⠗⠁";
+"stickers_withdraw_modal_amount_label" = "⠨⠎⠅⠕⠇⠾⠅⠕ ⠛⠕⠇⠕⠎⠕⠺ ⠺⠮⠺⠑⠎⠞⠊⠒";
+"stickers_withdraw_all" = "⠨⠺⠮⠺⠑⠎⠞⠊ ⠺⠎⠡";
+"stickers_withdraw_tax" = "⠨⠅⠕⠍⠊⠎⠎⠊⠫ ⠺⠮⠺⠕⠙⠁";
+"stickers_withdraw_no_tax" = "⠃⠑⠵ ⠅⠕⠍⠊⠎⠎⠊⠊";
+"stickers_withdraw_receive" = "⠨⠺⠮ ⠏⠕⠇⠥⠟⠊⠞⠑ ⠝⠁ ⠎⠺⠕⠯ ⠎⠟⠡⠞⠒";
+"stickers_withdraw_execute" = "⠨⠺⠮⠺⠑⠎⠞⠊";
+"stickers_withdraw_btn" = "⠨⠺⠮⠺⠑⠎⠞⠊ ⠝⠁ ⠎⠟⠡⠞";
+"stickers_withdrawal_empty" = "⠨⠝⠁ ⠃⠁⠇⠁⠝⠎⠑ ⠪⠞⠕⠛⠕ ⠝⠁⠃⠕⠗⠁ ⠝⠑⠞ ⠎⠗⠑⠙⠎⠞⠺ ⠙⠇⠫ ⠺⠮⠺⠕⠙⠁";
+"stickers_withdrawal_bad_amount" = "⠨⠥⠅⠁⠵⠁⠝⠁ ⠝⠑⠅⠕⠗⠗⠑⠅⠞⠝⠁⠫ ⠎⠥⠍⠍⠁ ⠙⠇⠫ ⠺⠮⠺⠕⠙⠁";
+"stickers_withdrawal_success" = "⠨⠥⠎⠏⠑⠱⠝⠕ ⠺⠮⠺⠑⠙⠑⠝⠕ $1 ⠝⠁ ⠺⠁⠱ ⠎⠟⠡⠞⠖";
+"stickers_copy_link" = "⠨⠎⠅⠕⠏⠊⠗⠕⠺⠁⠞⠾ ⠎⠎⠮⠇⠅⠥";
+"stickers_link_copied" = "⠨⠎⠎⠮⠇⠅⠁ ⠎⠅⠕⠏⠊⠗⠕⠺⠁⠝⠁⠖";
+"stickers_gift_btn" = "⠨⠏⠕⠙⠁⠗⠊⠞⠾";
+"stickers_gift_title" = "⠨⠏⠕⠙⠁⠗⠊⠞⠾ ⠎⠞⠊⠅⠑⠗⠏⠁⠅";
+"stickers_gift_recipient_label" = "⠨⠏⠕⠇⠥⠟⠁⠞⠑⠇⠾";
+"stickers_gift_recipient_placeholder" = "⠨⠺⠺⠑⠙⠊⠞⠑ ⠊⠍⠫ ⠙⠗⠥⠛⠁ ⠊⠇⠊ ⠨⠊⠨⠙⠲⠲⠲";
+"stickers_gift_message_label" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠅ ⠏⠕⠙⠁⠗⠅⠥";
+"stickers_gift_message_placeholder" = "⠨⠏⠗⠊⠅⠗⠑⠏⠊⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑⠲⠲⠲";
+"stickers_gift_anonymous" = "⠨⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠁⠝⠕⠝⠊⠍⠝⠕";
+"gift_send_show_only_recipient" = "⠨⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾ ⠞⠑⠅⠎⠞ ⠊ ⠍⠕⠡ ⠊⠍⠫ ⠞⠕⠇⠾⠅⠕ ⠏⠕⠇⠥⠟⠁⠞⠑⠇⠳";
+"gift_cost_label" = "⠨⠎⠞⠕⠊⠍⠕⠎⠞⠾";
+"gift_for_user" = "⠨⠏⠕⠙⠁⠗⠕⠅ ⠙⠇⠫ $1";
+"gift_user_balance" = "⠨⠥ ⠨⠺⠁⠎ $1";
+"gift_add_recipient" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ +";
+"stickers_gift_select_recipient_err" = "⠨⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠺⠮⠃⠑⠗⠊⠞⠑ ⠏⠕⠇⠥⠟⠁⠞⠑⠇⠫ ⠏⠕⠙⠁⠗⠅⠁";
+"stickers_gift_already_owned" = "⠨⠥ ⠪⠞⠕⠛⠕ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠥⠚⠑ ⠑⠎⠞⠾ ⠙⠁⠝⠝⠮⠯ ⠎⠞⠊⠅⠑⠗⠏⠁⠅";
+"stickers_gift_self_error" = "⠨⠺⠮ ⠝⠑ ⠍⠕⠚⠑⠞⠑ ⠏⠕⠙⠁⠗⠊⠞⠾ ⠎⠞⠊⠅⠑⠗⠏⠁⠅ ⠎⠁⠍⠕⠍⠥ ⠎⠑⠃⠑";
+"stickers_gift_free_prohibited" = "⠨⠃⠑⠎⠏⠇⠁⠞⠝⠮⠑ ⠎⠞⠊⠅⠑⠗⠏⠁⠅⠊ ⠝⠑⠇⠾⠵⠫ ⠙⠁⠗⠊⠞⠾";
+"stickers_gift_success" = "⠨⠎⠞⠊⠅⠑⠗⠏⠁⠅ ⠥⠎⠏⠑⠱⠝⠕ ⠕⠞⠏⠗⠁⠺⠇⠑⠝ ⠺ ⠏⠕⠙⠁⠗⠕⠅⠖";
+"stickers_view_pack" = "⠨⠏⠕⠎⠍⠕⠞⠗⠑⠞⠾ ⠝⠁⠃⠕⠗ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_gift_bg_sticker" = "⠨⠺ ⠏⠕⠙⠁⠗⠕⠅";
+"stickers_gift_box_title" = "⠨⠏⠕⠙⠁⠗⠕⠟⠝⠮⠯ ⠝⠁⠃⠕⠗";
+"stickers_gift_box_hint" = "⠨⠞⠁⠅ ⠺⠮⠛⠇⠫⠙⠊⠞ ⠺⠁⠱ ⠎⠞⠊⠅⠑⠗⠏⠁⠅ ⠏⠗⠊ ⠕⠞⠏⠗⠁⠺⠅⠑ ⠺ ⠅⠁⠟⠑⠎⠞⠺⠑ ⠏⠕⠙⠁⠗⠅⠁⠲ ⠨⠝⠁ ⠏⠑⠗⠑⠙⠝⠑⠍ ⠏⠇⠁⠝⠑ ⠕⠞⠕⠃⠗⠁⠚⠁⠑⠞⠎⠫ ⠎⠞⠊⠅⠑⠗ ⠎ ⠕⠃⠇⠕⠚⠅⠊⠂ ⠁ ⠝⠁ ⠵⠁⠙⠝⠑⠍ ⠏⠇⠁⠝⠑ ⠤ ⠙⠕ ⠼⠉ ⠺⠮⠃⠗⠁⠝⠝⠮⠓ ⠺⠁⠍⠊ ⠎⠞⠊⠅⠑⠗⠕⠺⠲";
+"stickers_gift_composition" = "⠨⠅⠕⠍⠏⠕⠵⠊⠉⠊⠫ ⠏⠕⠙⠁⠗⠅⠁";
+"stickers_gift_front_slot" = "⠨⠎⠏⠑⠗⠑⠙⠊ ⠎⠞⠊⠅⠑⠗ ⠎ ⠕⠃⠇⠕⠚⠅⠊";
+"stickers_gift_back_slots" = "⠨⠎⠵⠁⠙⠊ ⠶⠙⠕ ⠼⠉ ⠱⠞⠶";
+"stickers_gift_save_note" = "⠨⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠏⠕⠙⠁⠗⠅⠁ ⠛⠑⠝⠑⠗⠊⠗⠥⠑⠞⠎⠫ ⠁⠺⠞⠕⠍⠁⠞⠊⠟⠑⠎⠅⠊ ⠏⠗⠊ ⠎⠕⠓⠗⠁⠝⠑⠝⠊⠊ ⠊⠵⠍⠑⠝⠑⠝⠊⠯⠲";
+"stickers_gift_max_3_err" = "⠨⠍⠕⠚⠝⠕ ⠺⠮⠃⠗⠁⠞⠾ ⠝⠑ ⠃⠕⠇⠑⠑ ⠼⠉ ⠎⠞⠊⠅⠑⠗⠕⠺ ⠙⠇⠫ ⠵⠁⠙⠝⠑⠛⠕ ⠏⠇⠁⠝⠁ ⠏⠕⠙⠁⠗⠅⠁⠲";
+"stickers_gift_preview_btn" = "⠨⠏⠗⠊⠍⠑⠝⠊⠞⠾ ⠊ ⠏⠕⠅⠁⠵⠁⠞⠾ ⠏⠗⠑⠺⠾⠳";
+"stickers_gift_generating" = "⠨⠛⠑⠝⠑⠗⠁⠉⠊⠫ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠫⠲⠲⠲";
+"admin_stickers_gift_preview" = "⠨⠏⠕⠙⠁⠗⠕⠟⠝⠮⠯ ⠝⠁⠃⠕⠗";
+"admin_stickers_regenerate_gift" = "⠨⠏⠑⠗⠑⠛⠑⠝⠑⠗⠊⠗⠕⠺⠁⠞⠾ ⠏⠕⠙⠁⠗⠕⠅";
+"stickers_gift_regenerated" = "⠨⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠏⠕⠙⠁⠗⠅⠁ ⠥⠎⠏⠑⠱⠝⠕ ⠕⠃⠝⠕⠺⠇⠑⠝⠕";
+"stickers_pack_info_title" = "⠨⠊⠝⠋⠕⠗⠍⠁⠉⠊⠫ ⠕ ⠝⠁⠃⠕⠗⠑";
+"stickers_count" = "$1 ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_count_zero" = "⠼⠚ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_count_one" = "$1 ⠎⠞⠊⠅⠑⠗";
+"stickers_count_few" = "$1 ⠎⠞⠊⠅⠑⠗⠁";
+"stickers_count_other" = "$1 ⠎⠞⠊⠅⠑⠗⠕⠺";
+"emoji_group_recent" = "⠨⠝⠑⠙⠁⠺⠝⠕ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠇⠊";
+"emoji_group_smileys_emotion" = "⠨⠎⠍⠁⠯⠇⠮";
+"emoji_group_people_body" = "⠨⠇⠳⠙⠊";
+"emoji_group_animals_nature" = "⠨⠏⠗⠊⠗⠕⠙⠁";
+"emoji_group_food_drink" = "⠨⠑⠙⠁ ⠊ ⠝⠁⠏⠊⠞⠅⠊";
+"emoji_group_travel_places" = "⠨⠍⠊⠗";
+"emoji_group_activities" = "⠨⠗⠁⠵⠺⠇⠑⠟⠑⠝⠊⠫";
+"emoji_group_objects" = "⠨⠏⠗⠑⠙⠍⠑⠞⠮";
+"emoji_group_symbols" = "⠨⠎⠊⠍⠺⠕⠇⠮";
+"emoji_group_flags" = "⠨⠋⠇⠁⠛⠊";
+"buy_stickers" = "⠨⠍⠕⠊ ⠎⠞⠊⠅⠑⠗⠮";
+
+/* Messages (Other) */
+
+"messages_unable_to_load_audio" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠁⠥⠙⠊⠕ ⠎ ⠊⠙ $1⠲";
+
+/* Polls */
+"poll" = "⠨⠕⠏⠗⠕⠎";
+"create_poll" = "⠨⠝⠕⠺⠮⠯ ⠕⠏⠗⠕⠎";
+"poll_title" = "⠨⠞⠑⠍⠁ ⠕⠏⠗⠕⠎⠁";
+"poll_add_option" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠺⠁⠗⠊⠁⠝⠞ ⠕⠞⠺⠑⠞⠁⠲⠲⠲";
+"poll_anonymous" = "⠨⠁⠝⠕⠝⠊⠍⠝⠮⠯ ⠕⠏⠗⠕⠎";
+"poll_multiple" = "⠨⠍⠝⠕⠚⠑⠎⠞⠺⠑⠝⠝⠮⠯ ⠺⠮⠃⠕⠗";
+"poll_locked" = "⠨⠵⠁⠏⠗⠑⠞⠊⠞⠾ ⠕⠞⠍⠑⠝⠫⠞⠾ ⠎⠺⠕⠯ ⠛⠕⠇⠕⠎";
+"poll_edit_expires" = "⠨⠛⠕⠇⠕⠎⠕⠺⠁⠝⠊⠑ ⠊⠎⠞⠑⠅⠁⠑⠞ ⠟⠑⠗⠑⠵⠒ ";
+"poll_edit_expires_days" = "⠙⠝⠑⠯";
+"poll_editor_tips" = "⠨⠝⠁⠚⠁⠞⠊⠑ ⠨⠃⠁⠉⠅⠎⠏⠁⠉⠑ ⠺ ⠏⠥⠎⠞⠕⠍ ⠺⠁⠗⠊⠁⠝⠞⠑ ⠏⠗⠊⠺⠕⠙⠊⠞ ⠅ ⠑⠛⠕ ⠥⠙⠁⠇⠑⠝⠊⠳⠲ ⠨⠞⠁⠃/⠨⠑⠝⠞⠑⠗ ⠺ ⠏⠕⠎⠇⠑⠙⠝⠑⠍ ⠙⠕⠃⠁⠺⠇⠫⠑⠞ ⠝⠕⠺⠮⠯⠲";
+"poll_embed" = "⠨⠏⠕⠇⠥⠟⠊⠞⠾ ⠅⠕⠙";
+"poll_voter_count_zero" = "⠨⠃⠥⠙⠾⠞⠑ <b>⠏⠑⠗⠺⠮⠍</b>⠂ ⠅⠞⠕ ⠏⠗⠕⠛⠕⠇⠕⠎⠥⠑⠞⠖";
+"poll_voter_count_one" = "⠨⠺ ⠕⠏⠗⠕⠎⠑ ⠏⠗⠕⠛⠕⠇⠕⠎⠕⠺⠁⠇ <b>$1</b> ⠟⠑⠇⠕⠺⠑⠅⠲";
+"poll_voter_count_few" = "⠨⠺ ⠕⠏⠗⠕⠎⠑ ⠏⠗⠕⠛⠕⠇⠕⠎⠕⠺⠁⠇⠕ <b>$1</b> ⠟⠑⠇⠕⠺⠑⠅⠁⠲";
+"poll_voter_count_many" = "⠨⠺ ⠕⠏⠗⠕⠎⠑ ⠏⠗⠕⠛⠕⠇⠕⠎⠕⠺⠁⠇⠕ <b>$1</b> ⠟⠑⠇⠕⠺⠑⠅⠲";
+"poll_voter_count_other" = "⠨⠺ ⠕⠏⠗⠕⠎⠑ ⠏⠗⠕⠛⠕⠇⠕⠎⠕⠺⠁⠇⠕ <b>$1</b> ⠟⠑⠇⠕⠺⠑⠅⠲";
+"poll_voters_list" = "⠨⠎⠏⠊⠎⠕⠅ ⠏⠗⠕⠛⠕⠇⠕⠎⠕⠺⠁⠺⠱⠊⠓";
+"poll_anon" = "⠨⠁⠝⠕⠝⠊⠍⠝⠕⠑ ⠛⠕⠇⠕⠎⠕⠺⠁⠝⠊⠑";
+"poll_public" = "⠨⠏⠥⠃⠇⠊⠟⠝⠕⠑ ⠛⠕⠇⠕⠎⠕⠺⠁⠝⠊⠑";
+"poll_multi" = "⠍⠝⠕⠛⠕ ⠺⠁⠗⠊⠁⠝⠞⠕⠺";
+"poll_lock" = "⠝⠑⠇⠾⠵⠫ ⠏⠑⠗⠑⠛⠕⠇⠕⠎⠕⠺⠁⠞⠾";
+"poll_until" = "⠙⠕ $1";
+"poll_err_to_much_options" = "⠨⠎⠇⠊⠱⠅⠕⠍ ⠍⠝⠕⠛⠕ ⠺⠁⠗⠊⠁⠝⠞⠕⠺ ⠺ ⠕⠏⠗⠕⠎⠑⠲";
+"poll_err_anonymous" = "⠨⠝⠑⠺⠕⠵⠍⠕⠚⠝⠕ ⠏⠗⠕⠎⠍⠕⠞⠗⠑⠞⠾ ⠎⠏⠊⠎⠕⠅ ⠏⠗⠕⠛⠕⠇⠕⠎⠕⠺⠁⠺⠱⠊⠓ ⠺ ⠁⠝⠕⠝⠊⠍⠝⠕⠍ ⠛⠕⠇⠕⠎⠕⠺⠁⠝⠊⠊⠲";
+"cast_vote" = "⠨⠏⠗⠕⠛⠕⠇⠕⠎⠕⠺⠁⠞⠾⠖";
+"retract_vote" = "⠨⠕⠞⠍⠑⠝⠊⠞⠾ ⠛⠕⠇⠕⠎";
+
+/* Discussions */
+
+"discussions" = "⠨⠕⠃⠎⠥⠚⠙⠑⠝⠊⠫";
+"messages_one" = "$1 ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"messages_few" = "$1 ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"messages_many" = "$1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"messages_other" = "$1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"topic_messages_count_zero" = "⠨⠺ ⠞⠑⠍⠑ ⠝⠑⠞ ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"topic_messages_count_one" = "⠨⠺ ⠞⠑⠍⠑ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"topic_messages_count_few" = "⠨⠺ ⠞⠑⠍⠑ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"topic_messages_count_many" = "⠨⠺ ⠞⠑⠍⠑ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"topic_messages_count_other" = "⠨⠺ ⠞⠑⠍⠑ $1 ⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"replied" = "⠕⠞⠺⠑⠞⠊⠇";
+"create_topic" = "⠨⠎⠕⠵⠙⠁⠞⠾ ⠞⠑⠍⠥";
+"new_topic" = "⠨⠝⠕⠺⠁⠫ ⠞⠑⠍⠁";
+"title" = "⠨⠵⠁⠛⠕⠇⠕⠺⠕⠅";
+"text" = "⠨⠞⠑⠅⠎⠞";
+"view_topic" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗ ⠞⠑⠍⠮";
+"edit_topic_action" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠞⠑⠍⠥";
+"edit_topic" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠝⠊⠑ ⠞⠑⠍⠮";
+"topic_settings" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊ ⠞⠑⠍⠮";
+"pin_topic" = "⠨⠵⠁⠅⠗⠑⠏⠊⠞⠾ ⠞⠑⠍⠥";
+"close_topic" = "⠨⠵⠁⠅⠗⠮⠞⠾ ⠞⠑⠍⠥";
+"delete_topic" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠞⠑⠍⠥";
+"topics_one" = "$1 ⠞⠑⠍⠁";
+"topics_few" = "$1 ⠞⠑⠍⠮";
+"topics_many" = "$1 ⠞⠑⠍⠁";
+"topics_other" = "$1 ⠞⠑⠍";
+"created" = "⠨⠎⠕⠵⠙⠁⠝⠕";
+"club_edit_section_media" = "⠨⠍⠑⠙⠊⠁";
+"everyone_can_create_topics" = "⠨⠺⠎⠑ ⠍⠕⠛⠥⠞ ⠎⠕⠵⠙⠁⠺⠁⠞⠾ ⠞⠑⠍⠮";
+"everyone_can_upload_audios" = "⠨⠺⠎⠑ ⠍⠕⠛⠥⠞ ⠵⠁⠛⠗⠥⠚⠁⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"everyone_can_upload_videos" = "⠨⠺⠎⠑ ⠍⠕⠛⠥⠞ ⠵⠁⠛⠗⠥⠚⠁⠞⠾ ⠺⠊⠙⠑⠕";
+"enable_group_messages" = "⠨⠺⠎⠑ ⠍⠕⠛⠥⠞ ⠏⠊⠎⠁⠞⠾ ⠺ ⠎⠕⠕⠃⠭⠑⠝⠊⠫ ⠛⠗⠥⠏⠏⠮";
+"display_list_of_topics_above_wall" = "⠨⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾ ⠎⠏⠊⠎⠕⠅ ⠞⠑⠍ ⠝⠁⠙ ⠎⠞⠑⠝⠕⠯";
+"topic_changes_saved_comment" = "⠨⠕⠃⠝⠕⠺⠇⠡⠝⠝⠮⠯ ⠵⠁⠛⠕⠇⠕⠺⠕⠅ ⠊ ⠝⠁⠎⠞⠗⠕⠯⠅⠊ ⠏⠕⠫⠺⠫⠞⠎⠫ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠑ ⠎ ⠞⠑⠍⠕⠯⠲";
+"failed_to_create_topic" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠎⠕⠵⠙⠁⠞⠾ ⠞⠑⠍⠥";
+"failed_to_change_topic" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠊⠵⠍⠑⠝⠊⠞⠾ ⠞⠑⠍⠥";
+"no_title_specified" = "⠨⠵⠁⠛⠕⠇⠕⠺⠕⠅ ⠝⠑ ⠥⠅⠁⠵⠁⠝⠲";
+"restrict_topic" = "⠨⠅⠕⠍⠍⠑⠝⠞⠊⠗⠕⠺⠁⠞⠾ ⠍⠕⠛⠥⠞ ⠞⠕⠇⠾⠅⠕ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠮";
+
+/* Errors */
+
+"error_1" = "⠨⠝⠑⠅⠕⠗⠗⠑⠅⠞⠝⠮⠯ ⠵⠁⠏⠗⠕⠎";
+"error_2" = "⠨⠝⠑⠺⠑⠗⠝⠮⠯ ⠇⠕⠛⠊⠝ ⠊⠇⠊ ⠏⠁⠗⠕⠇⠾";
+"error_3" = "⠨⠝⠑ ⠁⠺⠞⠕⠗⠊⠵⠕⠺⠁⠝";
+"error_4" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠝⠑ ⠎⠥⠭⠑⠎⠞⠺⠥⠑⠞";
+"information_-1" = "⠨⠕⠏⠑⠗⠁⠉⠊⠫ ⠺⠮⠏⠕⠇⠝⠑⠝⠁ ⠥⠎⠏⠑⠱⠝⠕";
+"information_-2" = "⠨⠺⠓⠕⠙ ⠺⠮⠏⠕⠇⠝⠑⠝ ⠥⠎⠏⠑⠱⠝⠕";
+"no_data" = "⠨⠝⠑⠞ ⠙⠁⠝⠝⠮⠓";
+"no_data_description" = "⠨⠞⠥⠞ ⠝⠊⠟⠑⠛⠕ ⠝⠑⠞⠲⠲⠲ ⠨⠏⠕⠅⠁⠲⠲⠲";
+"error" = "⠨⠕⠱⠊⠃⠅⠁";
+"error_generic" = "⠨⠏⠗⠕⠊⠵⠕⠱⠇⠁ ⠕⠱⠊⠃⠅⠁ ⠕⠃⠭⠑⠛⠕ ⠓⠁⠗⠁⠅⠞⠑⠗⠁⠒ ";
+"error_shorturl" = "⠨⠙⠁⠝⠝⠮⠯ ⠅⠕⠗⠕⠞⠅⠊⠯ ⠁⠙⠗⠑⠎ ⠥⠚⠑ ⠵⠁⠝⠫⠞⠲";
+"error_segmentation" = "⠨⠕⠱⠊⠃⠅⠁ ⠎⠑⠛⠍⠑⠝⠞⠁⠉⠊⠊";
+"error_upload_failed" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠋⠕⠞⠕";
+"error_old_password" = "⠨⠎⠞⠁⠗⠮⠯ ⠏⠁⠗⠕⠇⠾ ⠝⠑ ⠎⠕⠺⠏⠁⠙⠁⠑⠞";
+"error_new_password" = "⠨⠝⠕⠺⠮⠑ ⠏⠁⠗⠕⠇⠊ ⠝⠑ ⠎⠕⠺⠏⠁⠙⠁⠑⠞";
+"error_weak_password" = "⠨⠝⠑⠝⠁⠙⠡⠚⠝⠮⠯ ⠏⠁⠗⠕⠇⠾⠲ ⠨⠏⠁⠗⠕⠇⠾ ⠙⠕⠇⠚⠑⠝ ⠎⠕⠙⠑⠗⠚⠁⠞⠾ ⠝⠑ ⠍⠑⠝⠑⠑ ⠼⠓ ⠎⠊⠍⠺⠕⠇⠕⠺⠂ ⠉⠊⠋⠗⠮⠂ ⠏⠗⠕⠏⠊⠎⠝⠮⠑ ⠊ ⠎⠞⠗⠕⠟⠝⠮⠑ ⠃⠥⠅⠺⠮";
+"error_shorturl_incorrect" = "⠨⠅⠕⠗⠕⠞⠅⠊⠯ ⠁⠙⠗⠑⠎ ⠊⠍⠑⠑⠞ ⠝⠑⠅⠕⠗⠗⠑⠅⠞⠝⠮⠯ ⠋⠕⠗⠍⠁⠞⠲";
+"error_repost_fail" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠕⠙⠑⠇⠊⠞⠾⠎⠫ ⠵⠁⠏⠊⠎⠾⠳";
+
+"error_insufficient_info" = "⠨⠺⠮ ⠝⠑ ⠥⠅⠁⠵⠁⠇⠊ ⠝⠑⠕⠃⠓⠕⠙⠊⠍⠥⠳ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠳⠲";
+"error_data_too_big" = "⠨⠁⠞⠞⠗⠊⠃⠥⠞ '$1' ⠝⠑ ⠍⠕⠚⠑⠞ ⠃⠮⠞⠾ ⠙⠇⠊⠝⠝⠑⠑ $2 $3";
+"forbidden" = "⠨⠕⠱⠊⠃⠅⠁ ⠙⠕⠎⠞⠥⠏⠁";
+"unknown_error" = "⠨⠝⠑⠊⠵⠺⠑⠎⠞⠝⠁⠫ ⠕⠱⠊⠃⠅⠁";
+"forbidden_comment" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊ ⠏⠗⠊⠺⠁⠞⠝⠕⠎⠞⠊ ⠪⠞⠕⠛⠕ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠝⠑ ⠗⠁⠵⠗⠑⠱⠁⠳⠞ ⠺⠁⠍ ⠎⠍⠕⠞⠗⠑⠞⠾ ⠝⠁ ⠑⠛⠕ ⠎⠞⠗⠁⠝⠊⠉⠥ ⠊⠇⠊ ⠑⠛⠕ ⠟⠁⠎⠞⠊⠲";
+"forbidden_comment_group" = "⠨⠪⠞⠕ ⠎⠞⠗⠁⠝⠊⠉⠁ ⠊⠇⠊ ⠍⠁⠞⠑⠗⠊⠁⠇ ⠵⠁⠅⠗⠮⠞⠕⠯ ⠊⠇⠊ ⠟⠁⠎⠞⠝⠕⠯ ⠛⠗⠥⠏⠏⠮⠂ ⠙⠕⠎⠞⠥⠏⠝⠮⠯ ⠞⠕⠇⠾⠅⠕ ⠙⠇⠫ ⠊⠓ ⠥⠟⠁⠎⠞⠝⠊⠅⠕⠺⠲";
+"changes_saved" = "⠨⠊⠵⠍⠑⠝⠑⠝⠊⠫ ⠎⠕⠓⠗⠁⠝⠑⠝⠮";
+"changes_saved_comment" = "⠨⠝⠕⠺⠮⠑ ⠙⠁⠝⠝⠮⠑ ⠏⠕⠫⠺⠫⠞⠎⠫ ⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠑";
+"photo_saved" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫ ⠎⠕⠓⠗⠁⠝⠑⠝⠁";
+"photo_saved_comment" = "⠨⠝⠕⠺⠕⠑ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠏⠗⠕⠋⠊⠇⠫ ⠏⠕⠫⠺⠊⠞⠎⠫ ⠥ ⠺⠁⠎ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠑";
+"shared_succ" = "⠨⠵⠁⠏⠊⠎⠾ ⠏⠕⠫⠺⠊⠞⠎⠫ ⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠑⠝⠑⠲ ⠨⠝⠁⠚⠍⠊⠞⠑ ⠝⠁ ⠥⠺⠑⠙⠕⠍⠇⠑⠝⠊⠑⠂ ⠟⠞⠕⠃⠮ ⠏⠑⠗⠑⠯⠞⠊ ⠅ ⠎⠺⠕⠑⠯ ⠎⠞⠑⠝⠑⠲";
+"invalid_email_address" = "⠨⠝⠑⠺⠑⠗⠝⠮⠯ ⠨⠑⠍⠁⠊⠇ ⠁⠙⠗⠑⠎";
+"invalid_email_address_comment" = "⠨⠑⠍⠁⠊⠇⠂ ⠅⠕⠞⠕⠗⠮⠯ ⠺⠮ ⠺⠺⠑⠇⠊⠂ ⠝⠑ ⠫⠺⠇⠫⠑⠞⠎⠫ ⠅⠕⠗⠗⠑⠅⠞⠝⠮⠍⠲";
+"invalid_real_name" = "⠨⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠊⠎⠏⠕⠇⠾⠵⠥⠯⠞⠑ ⠗⠑⠁⠇⠾⠝⠮⠑ ⠊⠍⠑⠝⠁⠲ ⠨⠞⠁⠅ ⠺⠁⠱⠊⠍ ⠙⠗⠥⠵⠾⠫⠍ ⠃⠥⠙⠑⠞ ⠇⠑⠛⠟⠑ ⠝⠁⠯⠞⠊ ⠺⠁⠎⠲";
+"invalid_telegram_name" = "⠨⠝⠑⠺⠑⠗⠝⠕⠑ ⠊⠍⠫ ⠨⠞⠑⠇⠑⠛⠗⠁⠍ ⠁⠅⠅⠁⠥⠝⠞⠁";
+"invalid_telegram_name_comment" = "⠨⠺⠮ ⠺⠺⠑⠇⠊ ⠝⠑⠺⠑⠗⠝⠕⠑ ⠊⠍⠫ ⠁⠅⠅⠁⠥⠝⠞⠁ ⠨⠞⠑⠇⠑⠛⠗⠁⠍⠲";
+"invalid_birth_date" = "⠨⠝⠑⠺⠑⠗⠝⠁⠫ ⠙⠁⠞⠁ ⠗⠕⠚⠙⠑⠝⠊⠫";
+"invalid_birth_date_comment" = "⠨⠙⠁⠞⠁ ⠗⠕⠚⠙⠑⠝⠊⠫⠂ ⠅⠕⠞⠕⠗⠥⠳ ⠺⠮ ⠺⠺⠑⠇⠊⠂ ⠝⠑ ⠫⠺⠇⠫⠑⠞⠎⠫ ⠅⠕⠗⠗⠑⠅⠞⠝⠕⠯⠲";
+"token_manipulation_error" = "⠨⠕⠱⠊⠃⠅⠁ ⠍⠁⠝⠊⠏⠥⠇⠊⠗⠕⠺⠁⠝⠊⠫ ⠞⠕⠅⠑⠝⠕⠍";
+"token_manipulation_error_comment" = "⠨⠞⠕⠅⠑⠝ ⠝⠑⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠑⠝ ⠊⠇⠊ ⠊⠎⠞⠡⠅";
+"profile_changed" = "⠨⠏⠗⠕⠋⠊⠇⠾ ⠊⠵⠍⠑⠝⠡⠝";
+"profile_changed_comment" = "⠨⠺⠁⠱ ⠁⠅⠞⠊⠺⠝⠮⠯ ⠏⠗⠕⠋⠊⠇⠾ ⠃⠮⠇ ⠊⠵⠍⠑⠝⠡⠝⠲";
+"profile_not_found" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠲";
+"profile_not_found_text" = "⠨⠎⠞⠗⠁⠝⠊⠉⠁ ⠥⠙⠁⠇⠑⠝⠁ ⠇⠊⠃⠕ ⠑⠭⠡ ⠝⠑ ⠎⠕⠵⠙⠁⠝⠁⠲";
+"suspicious_registration_attempt" = "⠨⠏⠕⠙⠕⠵⠗⠊⠞⠑⠇⠾⠝⠁⠫ ⠏⠕⠏⠮⠞⠅⠁ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊";
+"suspicious_registration_attempt_comment" = "⠨⠺⠮ ⠏⠮⠞⠁⠇⠊⠎⠾ ⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠕⠺⠁⠞⠾⠎⠫ ⠊⠵ ⠏⠕⠙⠕⠵⠗⠊⠞⠑⠇⠾⠝⠕⠛⠕ ⠍⠑⠎⠞⠁⠲";
+"rate_limit_error" = "⠨⠪⠯⠂ ⠎⠃⠁⠺⠾ ⠕⠃⠕⠗⠕⠞⠮⠖";
+"rate_limit_error_comment" = "⠨⠙⠁⠝⠊⠊⠇ ⠨⠍⠮⠎⠇⠊⠺⠑⠉ ⠺⠁⠍ ⠕⠟⠑⠝⠾ ⠝⠑⠙⠕⠺⠕⠇⠑⠝⠲ ⠨⠺ $1 ⠝⠑⠇⠾⠵⠫ ⠙⠑⠇⠁⠞⠾ ⠵⠁⠏⠗⠕⠎⠮ ⠞⠁⠅ ⠟⠁⠎⠞⠕⠲ ⠨⠅⠕⠙ ⠊⠎⠅⠇⠳⠟⠑⠝⠊⠫⠒ $2⠲";
+"not_enough_permissions" = "⠨⠝⠑⠙⠕⠎⠞⠁⠞⠕⠟⠝⠕ ⠏⠗⠁⠺";
+"not_enough_permissions_comment" = "⠨⠥ ⠺⠁⠎ ⠝⠑⠙⠕⠎⠞⠁⠞⠕⠟⠝⠕ ⠏⠗⠁⠺ ⠟⠞⠕⠃⠮ ⠺⠮⠏⠕⠇⠝⠫⠞⠾ ⠪⠞⠕ ⠙⠑⠯⠎⠞⠺⠊⠑⠲";
+"login_required_error" = "⠨⠝⠑⠙⠕⠎⠞⠁⠞⠕⠟⠝⠕ ⠏⠗⠁⠺";
+"login_required_error_comment" = "⠨⠟⠞⠕⠃⠮ ⠏⠗⠕⠎⠍⠁⠞⠗⠊⠺⠁⠞⠾ ⠪⠞⠥ ⠎⠞⠗⠁⠝⠊⠉⠥⠂ ⠝⠥⠚⠝⠕ ⠵⠁⠯⠞⠊ ⠝⠁ ⠎⠁⠯⠞⠲";
+"captcha_error" = "⠨⠝⠑⠏⠗⠁⠺⠊⠇⠾⠝⠕ ⠺⠺⠑⠙⠑⠝⠮ ⠎⠊⠍⠺⠕⠇⠮";
+"captcha_error_comment" = "⠨⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠥⠃⠑⠙⠊⠞⠑⠎⠾⠂ ⠟⠞⠕ ⠺⠮ ⠏⠗⠁⠺⠊⠇⠾⠝⠕ ⠵⠁⠏⠕⠇⠝⠊⠇⠊ ⠏⠕⠇⠑ ⠎ ⠅⠁⠏⠟⠑⠯⠲";
+"failed_to_publish_post" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠞⠾ ⠏⠕⠎⠞";
+"failed_to_delete_post" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠥⠙⠁⠇⠊⠞⠾ ⠏⠕⠎⠞";
+"media_file_corrupted" = "⠨⠋⠁⠯⠇ ⠍⠑⠙⠊⠁⠅⠕⠝⠞⠑⠝⠞⠁ ⠏⠕⠺⠗⠑⠚⠙⠡⠝⠲";
+"media_file_corrupted_or_too_large" = "⠨⠋⠁⠯⠇ ⠍⠑⠙⠊⠁⠅⠕⠝⠞⠑⠝⠞⠁ ⠏⠕⠺⠗⠑⠚⠙⠡⠝ ⠊⠇⠊ ⠎⠇⠊⠱⠅⠕⠍ ⠺⠑⠇⠊⠅⠲";
+"post_is_empty_or_too_big" = "⠨⠏⠕⠎⠞ ⠏⠥⠎⠞⠕⠯ ⠊⠇⠊ ⠎⠇⠊⠱⠅⠕⠍ ⠃⠕⠇⠾⠱⠕⠯⠲";
+"post_is_too_big" = "⠨⠏⠕⠎⠞ ⠎⠇⠊⠱⠅⠕⠍ ⠃⠕⠇⠾⠱⠕⠯⠲";
+
+"error_deleting_suggested" = "⠨⠺⠮ ⠝⠑ ⠍⠕⠚⠑⠞⠑ ⠥⠙⠁⠇⠊⠞⠾ ⠺⠁⠱ ⠏⠗⠊⠝⠫⠞⠮⠯ ⠏⠕⠎⠞";
+"error_invalid_wall_value" = "⠨⠝⠑⠅⠕⠗⠗⠑⠅⠞⠝⠕⠑ ⠵⠝⠁⠟⠑⠝⠊⠑ ⠎⠞⠑⠝⠮";
+
+"error_sending_report" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠕⠙⠁⠞⠾ ⠚⠁⠇⠕⠃⠥⠲⠲⠲";
+"error_when_saving_gift" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠎⠕⠓⠗⠁⠝⠊⠞⠾ ⠏⠕⠙⠁⠗⠕⠅";
+"error_when_saving_gift_bad_image" = "⠨⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠏⠕⠙⠁⠗⠅⠁ ⠅⠗⠊⠺⠕⠑⠲";
+"error_when_saving_gift_no_image" = "⠨⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠵⠁⠛⠗⠥⠵⠊⠞⠑ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠏⠕⠙⠁⠗⠅⠁⠲";
+"video_uploads_disabled" = "⠨⠵⠁⠛⠗⠥⠵⠅⠊ ⠺⠊⠙⠑⠕ ⠕⠞⠅⠇⠳⠟⠑⠝⠮ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍⠲";
+
+"error_when_publishing_comment" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠞⠾ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯";
+"error_when_publishing_comment_description" = "⠨⠋⠁⠯⠇ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠫ ⠏⠕⠺⠗⠑⠚⠙⠡⠝⠂ ⠎⠇⠊⠱⠅⠕⠍ ⠺⠑⠇⠊⠅ ⠊⠇⠊ ⠕⠙⠝⠁ ⠎⠞⠕⠗⠕⠝⠁ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠫ ⠺ ⠗⠁⠵⠮ ⠃⠕⠇⠾⠱⠑ ⠙⠗⠥⠛⠕⠯⠲";
+"error_comment_empty" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠏⠥⠎⠞⠕⠯ ⠊⠇⠊ ⠎⠇⠊⠱⠅⠕⠍ ⠃⠕⠇⠾⠱⠕⠯⠲";
+"error_comment_too_big" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠎⠇⠊⠱⠅⠕⠍ ⠃⠕⠇⠾⠱⠕⠯⠲";
+"error_comment_file_too_big" = "⠨⠋⠁⠯⠇ ⠍⠑⠙⠊⠁⠅⠕⠝⠞⠑⠝⠞⠁ ⠏⠕⠺⠗⠑⠚⠙⠡⠝ ⠊⠇⠊ ⠎⠇⠊⠱⠅⠕⠍ ⠺⠑⠇⠊⠅⠲";
+
+"comment_is_added" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠙⠕⠃⠁⠺⠇⠑⠝";
+"comment_is_added_desc" = "⠨⠺⠁⠱ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠏⠕⠫⠺⠊⠞⠎⠫ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠑⠲";
+
+"error_access_denied_short" = "⠨⠕⠱⠊⠃⠅⠁ ⠙⠕⠎⠞⠥⠏⠁";
+"error_access_denied" = "⠨⠥ ⠺⠁⠎ ⠝⠑⠙⠕⠎⠞⠁⠞⠕⠟⠝⠕ ⠏⠗⠁⠺⠂ ⠟⠞⠕⠃⠮ ⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠪⠞⠕⠞ ⠗⠑⠎⠥⠗⠎";
+"success" = "⠨⠥⠎⠏⠑⠱⠝⠕";
+"comment_will_not_appear" = "⠨⠪⠞⠕⠞ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠃⠕⠇⠾⠱⠑ ⠝⠑ ⠃⠥⠙⠑⠞ ⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾⠎⠫⠲";
+
+"error_when_gifting" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠕⠙⠁⠗⠊⠞⠾";
+"error_user_not_exists" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠊⠇⠊ ⠝⠁⠃⠕⠗ ⠝⠑ ⠎⠥⠭⠑⠎⠞⠺⠥⠳⠞⠲";
+"error_no_rights_gifts" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠕⠙⠞⠺⠑⠗⠙⠊⠞⠾ ⠏⠗⠁⠺⠁ ⠝⠁ ⠏⠕⠙⠁⠗⠕⠅⠲";
+"error_gift_unavailable" = "⠨⠏⠕⠙⠁⠗⠕⠅ ⠊⠇⠊ ⠝⠁⠃⠕⠗ ⠎⠝⠫⠞ ⠎ ⠺⠊⠞⠗⠊⠝⠮⠲";
+"error_no_more_gifts" = "⠨⠥ ⠺⠁⠎ ⠃⠕⠇⠾⠱⠑ ⠝⠑ ⠕⠎⠞⠁⠇⠕⠎⠾ ⠞⠁⠅⠊⠓ ⠏⠕⠙⠁⠗⠅⠕⠺⠲";
+"error_no_money" = "⠨⠕⠗⠥ ⠝⠊⠭ ⠝⠑ ⠏⠥⠅⠲";
+"error_gifts_send_privacy" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠕⠛⠗⠁⠝⠊⠟⠊⠇ ⠅⠗⠥⠛ ⠇⠊⠉⠂ ⠅⠕⠞⠕⠗⠮⠑ ⠍⠕⠛⠥⠞ ⠏⠗⠊⠎⠮⠇⠁⠞⠾ ⠑⠍⠥ ⠏⠕⠙⠁⠗⠅⠊⠲";
+
+"gift_sent" = "⠨⠏⠕⠙⠁⠗⠕⠅ ⠕⠞⠏⠗⠁⠺⠇⠑⠝";
+"gift_sent_desc" = "⠨⠺⠮ ⠕⠞⠏⠗⠁⠺⠊⠇⠊ ⠏⠕⠙⠁⠗⠕⠅ <b>$1</b> ⠵⠁ $2 ⠛⠕⠇⠕⠎⠕⠺";
+
+"error_on_server_side" = "⠨⠏⠗⠕⠊⠵⠕⠱⠇⠁ ⠕⠱⠊⠃⠅⠁ ⠝⠁ ⠎⠞⠕⠗⠕⠝⠑ ⠎⠑⠗⠺⠑⠗⠁⠲ ⠨⠕⠃⠗⠁⠞⠊⠞⠑⠎⠾ ⠅ ⠎⠊⠎⠞⠑⠍⠝⠕⠍⠥ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠥⠲";
+"error_no_group_name" = "⠨⠺⠮ ⠝⠑ ⠺⠺⠑⠇⠊ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠛⠗⠥⠏⠏⠮⠲";
+"error_no_event_name" = "⠨⠺⠮ ⠝⠑ ⠺⠺⠑⠇⠊ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠺⠎⠞⠗⠑⠟⠊ ⠊/⠊⠇⠊ ⠝⠑ ⠥⠅⠁⠵⠁⠇⠊ ⠙⠁⠞⠥ ⠝⠁⠟⠁⠇⠁ ⠺⠎⠞⠗⠑⠟⠊⠲";
+
+"success_action" = "⠨⠕⠏⠑⠗⠁⠉⠊⠫ ⠥⠎⠏⠑⠱⠝⠁";
+"connection_error" = "⠨⠕⠱⠊⠃⠅⠁ ⠏⠕⠙⠅⠇⠳⠟⠑⠝⠊⠫";
+"connection_error_desc" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠕⠙⠅⠇⠳⠟⠊⠞⠎⠫ ⠅ ⠎⠇⠥⠚⠃⠑ ⠞⠑⠇⠑⠍⠑⠞⠗⠊⠊⠲";
+
+"error_when_uploading_photo" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠎⠕⠓⠗⠁⠝⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳⠲";
+
+"new_changes_desc" = "⠨⠝⠕⠺⠮⠑ ⠙⠁⠝⠝⠮⠑ ⠏⠕⠫⠺⠫⠞⠎⠫ ⠺ ⠺⠁⠱⠑⠯ ⠛⠗⠥⠏⠏⠑⠲";
+"comment_is_changed" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠅ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠥ ⠊⠵⠍⠑⠝⠡⠝";
+"comment_is_deleted" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠅ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠥ ⠥⠙⠁⠇⠑⠝";
+"comment_is_too_long" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠎⠇⠊⠱⠅⠕⠍ ⠙⠇⠊⠝⠝⠮⠯ ⠶$1 ⠎⠊⠍⠺⠕⠇⠕⠺ ⠺⠍⠑⠎⠞⠕ ⠼⠉⠋ ⠎⠊⠍⠺⠕⠇⠕⠺⠶";
+"x_no_more_admin" = "$1 ⠃⠕⠇⠾⠱⠑ ⠝⠑ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠲";
+"x_is_admin" = "$1 ⠝⠁⠵⠝⠁⠟⠑⠝⠶⠁⠶ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍⠲";
+
+"x_is_now_hidden" = "⠨⠞⠑⠏⠑⠗⠾ $1 ⠃⠥⠙⠑⠞ ⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾⠎⠫ ⠅⠁⠅ ⠕⠃⠮⠟⠝⠮⠯ ⠏⠕⠙⠏⠊⠎⠟⠊⠅ ⠺⠎⠑⠍⠂ ⠅⠗⠕⠍⠑ ⠙⠗⠥⠛⠊⠓ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠺";
+"x_is_now_showed" = "⠨⠞⠑⠏⠑⠗⠾ ⠺⠎⠑ ⠃⠥⠙⠥⠞ ⠵⠝⠁⠞⠾⠂ ⠟⠞⠕ $1 ⠤ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠲";
+
+"note_is_deleted" = "⠨⠵⠁⠍⠑⠞⠅⠁ ⠥⠙⠁⠇⠑⠝⠁";
+"note_x_is_now_deleted" = "⠨⠵⠁⠍⠑⠞⠅⠁ \"$1\" ⠃⠮⠇⠁ ⠥⠎⠏⠑⠱⠝⠕ ⠥⠙⠁⠇⠑⠝⠁⠲";
+"new_data_accepted" = "⠨⠝⠕⠺⠮⠑ ⠙⠁⠝⠝⠮⠑ ⠏⠗⠊⠝⠫⠞⠮⠲";
+
+"album_is_deleted" = "⠨⠁⠇⠾⠃⠕⠍ ⠥⠙⠁⠇⠡⠝";
+"album_x_is_deleted" = "⠨⠁⠇⠾⠃⠕⠍ $1 ⠃⠮⠇ ⠥⠎⠏⠑⠱⠝⠕ ⠥⠙⠁⠇⠡⠝⠲";
+
+"error_adding_to_deleted" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠎⠕⠓⠗⠁⠝⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠺ <b>⠨⠙⠨⠑⠨⠇⠨⠑⠨⠞⠨⠑⠨⠙</b>⠲";
+"error_adding_to_x" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠎⠕⠓⠗⠁⠝⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳ ⠺ <b>$1</b>⠲";
+"no_photo" = "⠨⠝⠑⠞⠥ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+
+"select_file" = "⠨⠺⠮⠃⠑⠗⠊⠞⠑ ⠋⠁⠯⠇";
+"new_description_will_appear" = "⠨⠕⠃⠝⠕⠺⠇⠡⠝⠝⠕⠑ ⠕⠏⠊⠎⠁⠝⠊⠑ ⠏⠕⠫⠺⠊⠞⠎⠫ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠑ ⠎ ⠋⠕⠞⠅⠕⠯⠲";
+"photo_is_deleted" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫ ⠥⠙⠁⠇⠑⠝⠁";
+"photo_is_deleted_desc" = "⠨⠪⠞⠁ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫ ⠃⠮⠇⠁ ⠥⠎⠏⠑⠱⠝⠕ ⠥⠙⠁⠇⠑⠝⠁⠲";
+
+"no_video" = "⠨⠝⠑⠞ ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"no_video_desc" = "⠨⠺⠮⠃⠑⠗⠊⠞⠑ ⠋⠁⠯⠇ ⠊⠇⠊ ⠥⠅⠁⠚⠊⠞⠑ ⠎⠎⠮⠇⠅⠥⠲";
+"error_occured" = "⠨⠏⠗⠕⠊⠵⠕⠱⠇⠁ ⠕⠱⠊⠃⠅⠁";
+"error_video_damaged_file" = "⠨⠋⠁⠯⠇ ⠏⠕⠺⠗⠑⠚⠙⠡⠝ ⠊⠇⠊ ⠝⠑ ⠎⠕⠙⠑⠗⠚⠊⠞ ⠺⠊⠙⠑⠕⠲";
+"error_video_incorrect_link" = "⠨⠺⠕⠵⠍⠕⠚⠝⠕⠂ ⠎⠎⠮⠇⠅⠁ ⠝⠑⠅⠕⠗⠗⠑⠅⠞⠝⠁";
+"error_video_no_title" = "⠨⠺⠊⠙⠑⠕ ⠝⠑ ⠍⠕⠚⠑⠞ ⠃⠮⠞⠾ ⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠝⠕ ⠃⠑⠵ ⠝⠁⠵⠺⠁⠝⠊⠫⠲";
+
+"new_data_video" = "⠨⠕⠃⠝⠕⠺⠇⠡⠝⠝⠕⠑ ⠕⠏⠊⠎⠁⠝⠊⠑ ⠏⠕⠫⠺⠊⠞⠎⠫ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠑ ⠎ ⠺⠊⠙⠑⠕⠲";
+"error_deleting_video" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠥⠙⠁⠇⠊⠞⠾ ⠺⠊⠙⠑⠕";
+"login_please" = "⠨⠺⠮ ⠝⠑ ⠺⠕⠱⠇⠊ ⠺ ⠁⠅⠅⠁⠥⠝⠞⠲";
+"invalid_code" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠕⠙⠞⠺⠑⠗⠙⠊⠞⠾ ⠝⠕⠍⠑⠗ ⠞⠑⠇⠑⠋⠕⠝⠁⠒ ⠝⠑⠺⠑⠗⠝⠮⠯ ⠅⠕⠙⠲";
+
+"error_max_pinned_clubs" = "⠨⠝⠁⠓⠕⠙⠊⠞⠎⠫ ⠺ ⠇⠑⠺⠕⠍ ⠍⠑⠝⠳ ⠍⠕⠛⠥⠞ ⠍⠁⠅⠎⠊⠍⠥⠍ ⠼⠁⠚ ⠛⠗⠥⠏⠏";
+"error_viewing_subs" = "⠨⠺⠮ ⠝⠑ ⠍⠕⠚⠑⠞⠑ ⠏⠗⠕⠎⠍⠁⠞⠗⠊⠺⠁⠞⠾ ⠏⠕⠇⠝⠮⠯ ⠎⠏⠊⠎⠕⠅ ⠏⠕⠙⠏⠊⠎⠕⠅ $1⠲";
+"error_status_too_long" = "⠨⠎⠞⠁⠞⠥⠎ ⠎⠇⠊⠱⠅⠕⠍ ⠙⠇⠊⠝⠝⠮⠯ ⠶$1 ⠎⠊⠍⠺⠕⠇⠕⠺ ⠺⠍⠑⠎⠞⠕ ⠼⠃⠑⠑ ⠎⠊⠍⠺⠕⠇⠕⠺⠶";
+"death" = "⠨⠎⠍⠪⠗⠞⠾⠲⠲⠲";
+"nehay" = "⠨⠝⠑⠓⠁⠯ ⠚⠊⠺⠑⠖";
+"user_successfully_banned" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠥⠎⠏⠑⠱⠝⠕ ⠵⠁⠃⠁⠝⠑⠝⠲";
+
+"content_is_deleted" = "⠨⠅⠕⠝⠞⠑⠝⠞ ⠥⠙⠁⠇⠡⠝⠂ ⠁ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠳ ⠏⠗⠊⠇⠑⠞⠑⠇⠕ ⠏⠗⠑⠙⠥⠏⠗⠑⠚⠙⠑⠝⠊⠑⠲";
+"report_is_ignored" = "⠨⠚⠁⠇⠕⠃⠁ ⠏⠗⠕⠊⠛⠝⠕⠗⠊⠗⠕⠺⠁⠝⠁⠲";
+"group_owner_is_banned" = "⠨⠎⠕⠵⠙⠁⠞⠑⠇⠾ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁ ⠥⠎⠏⠑⠱⠝⠕ ⠵⠁⠃⠁⠝⠑⠝⠲";
+"group_is_banned" = "⠨⠎⠕⠕⠃⠭⠑⠎⠞⠺⠕ ⠥⠎⠏⠑⠱⠝⠕ ⠵⠁⠃⠁⠝⠑⠝⠕";
+"description_too_long" = "⠨⠕⠏⠊⠎⠁⠝⠊⠑ ⠎⠇⠊⠱⠅⠕⠍ ⠙⠇⠊⠝⠝⠕⠑⠲";
+
+"invalid_club" = "⠨⠞⠁⠅⠕⠯ ⠛⠗⠥⠏⠏⠮ ⠝⠑ ⠎⠥⠭⠑⠎⠞⠺⠥⠑⠞⠲";
+"invalid_user" = "⠨⠞⠁⠅⠕⠛⠕ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠝⠑ ⠎⠥⠭⠑⠎⠞⠺⠥⠑⠞⠲";
+"ignored_sources_limit" = "⠨⠏⠗⠑⠺⠮⠱⠑⠝ ⠇⠊⠍⠊⠞ ⠊⠛⠝⠕⠗⠊⠗⠥⠑⠍⠮⠓ ⠊⠎⠞⠕⠟⠝⠊⠅⠕⠺⠲";
+
+"invalid_audio" = "⠨⠞⠁⠅⠕⠯ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊ ⠝⠑ ⠎⠥⠭⠑⠎⠞⠺⠥⠑⠞⠲";
+"do_not_have_audio" = "⠨⠥ ⠺⠁⠎ ⠝⠑⠞ ⠪⠞⠕⠯ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊⠲";
+"do_have_audio" = "⠨⠥ ⠺⠁⠎ ⠥⠚⠑ ⠑⠎⠞⠾ ⠪⠞⠁ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾⠲";
+
+"set_playlist_name" = "⠨⠥⠅⠁⠚⠊⠞⠑ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠏⠇⠑⠯⠇⠊⠎⠞⠁⠲";
+"playlist_already_bookmarked" = "⠨⠏⠇⠑⠯⠇⠊⠎⠞ ⠥⠚⠑ ⠑⠎⠞⠾ ⠺ ⠺⠁⠱⠑⠯ ⠅⠕⠇⠇⠑⠅⠉⠊⠊⠲";
+"playlist_not_bookmarked" = "⠨⠏⠇⠑⠯⠇⠊⠎⠞⠁ ⠝⠑⠞ ⠺ ⠺⠁⠱⠑⠯ ⠅⠕⠇⠇⠑⠅⠉⠊⠊⠲";
+"invalid_cover_photo" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠎⠕⠓⠗⠁⠝⠊⠞⠾ ⠕⠃⠇⠕⠚⠅⠥ ⠏⠇⠑⠯⠇⠊⠎⠞⠁⠲";
+"not_a_photo" = "⠨⠵⠁⠛⠗⠥⠚⠑⠝⠝⠮⠯ ⠋⠁⠯⠇ ⠝⠑ ⠏⠕⠓⠕⠚ ⠝⠁ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳⠲";
+"file_too_big" = "⠨⠋⠁⠯⠇ ⠎⠇⠊⠱⠅⠕⠍ ⠃⠕⠇⠾⠱⠕⠯⠲";
+"file_loaded_partially" = "⠨⠋⠁⠯⠇ ⠵⠁⠛⠗⠥⠵⠊⠇⠎⠫ ⠟⠁⠎⠞⠊⠟⠝⠕⠲";
+"file_not_uploaded" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠋⠁⠯⠇⠲";
+"error_code" = "⠨⠅⠕⠙ ⠕⠱⠊⠃⠅⠊⠒ $1⠲";
+"ffmpeg_timeout" = "⠨⠏⠗⠑⠺⠮⠱⠑⠝⠕ ⠺⠗⠑⠍⠫ ⠕⠚⠊⠙⠁⠝⠊⠫ ⠕⠃⠗⠁⠃⠕⠞⠅⠊ ⠋⠋⠍⠏⠑⠛⠲ ⠨⠏⠕⠏⠗⠕⠃⠥⠯⠞⠑ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠋⠁⠯⠇ ⠎⠝⠕⠺⠁⠲";
+"ffmpeg_not_installed" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠕⠃⠗⠁⠃⠕⠞⠁⠞⠾ ⠋⠁⠯⠇⠲ ⠨⠏⠕⠓⠕⠚⠑⠂ ⠝⠁ ⠎⠑⠗⠺⠑⠗⠑ ⠝⠑ ⠥⠎⠞⠁⠝⠕⠺⠇⠑⠝ ⠋⠋⠍⠏⠑⠛⠲";
+"too_many_or_to_lack" = "⠨⠎⠇⠊⠱⠅⠕⠍ ⠍⠁⠇⠕ ⠇⠊⠃⠕ ⠎⠇⠊⠱⠅⠕⠍ ⠍⠝⠕⠛⠕ ⠊⠎⠞⠕⠟⠝⠊⠅⠕⠺⠲";
+
+"error_adding_source_regex" = "⠨⠕⠱⠊⠃⠅⠁ ⠙⠕⠃⠁⠺⠇⠑⠝⠊⠫ ⠊⠎⠞⠕⠟⠝⠊⠅⠁⠒ ⠝⠑⠅⠕⠗⠗⠑⠅⠞⠝⠁⠫ ⠎⠎⠮⠇⠅⠁⠲";
+"error_adding_source_long" = "⠨⠕⠱⠊⠃⠅⠁ ⠙⠕⠃⠁⠺⠇⠑⠝⠊⠫ ⠊⠎⠞⠕⠟⠝⠊⠅⠁⠒ ⠎⠇⠊⠱⠅⠕⠍ ⠙⠇⠊⠝⠝⠁⠫ ⠎⠎⠮⠇⠅⠁⠲";
+"error_adding_source_sus" = "⠨⠕⠱⠊⠃⠅⠁ ⠙⠕⠃⠁⠺⠇⠑⠝⠊⠫ ⠊⠎⠞⠕⠟⠝⠊⠅⠁⠒ ⠛⠊⠏⠑⠗⠎⠎⠮⠇⠅⠁ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠁⠲";
+"error_playlist_creating_too_small" = "⠨⠙⠕⠃⠁⠺⠾ ⠓⠕⠞⠫ ⠃⠮ ⠕⠙⠝⠥ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾⠲";
+"error_geolocation" = "⠨⠕⠱⠊⠃⠅⠁ ⠏⠗⠊ ⠏⠗⠊⠅⠗⠑⠏⠇⠑⠝⠊⠊ ⠛⠑⠕⠍⠑⠞⠅⠊";
+"error_no_geotag" = "⠨⠥ ⠏⠕⠎⠞⠁ ⠝⠑ ⠥⠅⠁⠵⠁⠝⠁ ⠛⠑⠕⠤⠍⠑⠞⠅⠁";
+
+"limit_exceed_exception" = "⠨⠺⠮ ⠎⠕⠺⠑⠗⠱⠁⠑⠞⠑ ⠪⠞⠕ ⠙⠑⠯⠎⠞⠺⠊⠑ ⠎⠇⠊⠱⠅⠕⠍ ⠟⠁⠎⠞⠕⠲ ⠨⠏⠕⠺⠞⠕⠗⠊⠞⠑ ⠏⠕⠵⠚⠑⠲";
+
+/* Server error */
+
+"server_error" = "⠨⠕⠱⠊⠃⠅⠁ ⠎⠑⠗⠺⠑⠗⠁";
+"server_error_desc" = "⠨⠝⠁ ⠎⠑⠗⠺⠑⠗⠑ ⠏⠗⠕⠊⠵⠕⠱⠇⠁ ⠝⠑⠏⠗⠑⠙⠺⠊⠙⠑⠝⠝⠁⠫ ⠕⠱⠊⠃⠅⠁⠂ ⠊ ⠎⠞⠗⠁⠝⠊⠉⠁ ⠺⠗⠑⠍⠑⠝⠝⠕ ⠝⠑⠙⠕⠎⠞⠥⠏⠝⠁⠲ ⠨⠏⠕⠏⠗⠕⠃⠥⠯⠞⠑ ⠕⠃⠝⠕⠺⠊⠞⠾ ⠑⠡ ⠟⠥⠞⠾ ⠏⠕⠵⠚⠑⠲";
+"error_what_do" = "⠨⠟⠞⠕ ⠍⠕⠚⠝⠕ ⠎⠙⠑⠇⠁⠞⠾⠢";
+"error_what_do_back" = "⠨⠺⠑⠗⠝⠥⠞⠾⠎⠫ ⠝⠁⠵⠁⠙";
+"error_what_do_reset_themepack" = "⠨⠎⠃⠗⠕⠎⠊⠞⠾ ⠞⠑⠍⠥ ⠕⠋⠕⠗⠍⠇⠑⠝⠊⠫";
+"error_what_do_desc" = "⠨⠑⠎⠇⠊ ⠏⠗⠕⠃⠇⠑⠍⠁ ⠝⠑ ⠊⠎⠟⠑⠵⠁⠑⠞⠂ ⠎⠕⠕⠃⠭⠊⠞⠑ ⠕ ⠝⠑⠯ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠉⠊⠊⠲ ⠨⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠥⠅⠁⠚⠊⠞⠑ ⠎⠎⠮⠇⠅⠥ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠥⠂ ⠅⠕⠙ ⠕⠱⠊⠃⠅⠊ ⠝⠊⠚⠑ ⠊ ⠞⠕⠂ ⠟⠞⠕ ⠺⠮ ⠏⠮⠞⠁⠇⠊⠎⠾ ⠎⠙⠑⠇⠁⠞⠾⠲";
+
+/* Admin actions */
+
+"login_as" = "⠨⠺⠕⠯⠞⠊ ⠅⠁⠅ $1";
+"administrator_actions" = "⠨⠙⠑⠯⠎⠞⠺⠊⠫ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁";
+"manage_user_action" = "⠨⠥⠏⠗⠁⠺⠇⠑⠝⠊⠑ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠍";
+"manage_group_action" = "⠨⠥⠏⠗⠁⠺⠇⠑⠝⠊⠑ ⠛⠗⠥⠏⠏⠕⠯";
+"ban_user_action" = "⠨⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠞⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"blocks" = "⠨⠃⠇⠕⠅⠊⠗⠕⠺⠅⠊";
+"last_actions" = "⠨⠏⠕⠎⠇⠑⠙⠝⠊⠑ ⠙⠑⠯⠎⠞⠺⠊⠫";
+"unban_user_action" = "⠨⠗⠁⠵⠃⠇⠕⠅⠊⠗⠕⠺⠁⠞⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"warn_user_action" = "⠨⠏⠗⠑⠙⠥⠏⠗⠑⠙⠊⠞⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"ban_in_support_user_action" = "⠨⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠞⠾ ⠺ ⠏⠕⠙⠙⠑⠗⠚⠅⠑";
+"unban_in_support_user_action" = "⠨⠗⠁⠵⠃⠇⠕⠅⠊⠗⠕⠺⠁⠞⠾ ⠺ ⠏⠕⠙⠙⠑⠗⠚⠅⠑";
+"changes_history" = "⠨⠊⠎⠞⠕⠗⠊⠫ ⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠝⠊⠫";
+
+/* Admin panel */
+
+"admin" = "⠨⠁⠙⠍⠊⠝⠤⠏⠁⠝⠑⠇⠾";
+"sandbox_for_developers" = "⠨⠎⠁⠝⠙⠃⠕⠭ ⠙⠇⠫ ⠗⠁⠵⠗⠁⠃⠕⠞⠟⠊⠅⠕⠺";
+"admin_ownerid" = "⠨⠊⠨⠙ ⠺⠇⠁⠙⠑⠇⠾⠉⠁";
+"admin_author" = "⠨⠁⠺⠞⠕⠗";
+"admin_name" = "⠨⠊⠍⠫";
+"admin_title" = "⠨⠝⠁⠵⠺⠁⠝⠊⠑";
+"admin_description" = "⠨⠕⠏⠊⠎⠁⠝⠊⠑";
+"admin_first_known_ip" = "⠨⠏⠑⠗⠺⠮⠯ ⠨⠊⠨⠏";
+"admin_shortcode" = "⠨⠅⠕⠗⠕⠞⠅⠊⠯ ⠁⠙⠗⠑⠎";
+"admin_verification" = "⠨⠺⠑⠗⠊⠋⠊⠅⠁⠉⠊⠫";
+"admin_hide_global_feed" = "⠨⠝⠑ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾ ⠺ ⠛⠇⠕⠃⠁⠇⠾⠝⠕⠯ ⠇⠑⠝⠞⠑";
+"admin_can_create_stickers" = "⠨⠎⠕⠵⠙⠁⠝⠊⠑ ⠝⠁⠃⠕⠗⠕⠺ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"admin_banreason" = "⠨⠏⠗⠊⠟⠊⠝⠁ ⠃⠇⠕⠅⠊⠗⠕⠺⠅⠊";
+"admin_banned" = "⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝";
+"admin_actions" = "⠨⠙⠑⠯⠎⠞⠺⠊⠫";
+"admin_image" = "⠨⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑";
+"admin_image_replace" = "⠨⠵⠁⠍⠑⠝⠊⠞⠾ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑⠢";
+"admin_uses" = "⠨⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠝⠊⠯";
+"admin_uses_reset" = "⠨⠎⠃⠗⠕⠎⠊⠞⠾ ⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠝⠊⠯⠢";
+"admin_limits" = "⠨⠕⠛⠗⠁⠝⠊⠟⠑⠝⠊⠫";
+"admin_limits_reset" = "⠨⠎⠃⠗⠕⠎⠊⠞⠾ ⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕ ⠕⠛⠗⠁⠝⠊⠟⠑⠝⠊⠯";
+"admin_open" = "⠨⠕⠞⠅⠗⠮⠞⠾";
+"admin_loginas" = "⠨⠺⠕⠯⠞⠊ ⠅⠁⠅⠲⠲⠲";
+"admin_commonsettings" = "⠨⠕⠃⠭⠊⠑ ⠝⠁⠎⠞⠗⠕⠯⠅⠊";
+"admin_langsettings" = "⠨⠫⠵⠮⠅⠕⠤⠵⠁⠺⠊⠎⠊⠍⠮⠑ ⠝⠁⠎⠞⠗⠕⠯⠅⠊";
+"admin_tab_main" = "⠨⠛⠇⠁⠺⠝⠕⠑";
+"admin_tab_ban" = "⠨⠃⠇⠕⠅⠊⠗⠕⠺⠅⠁";
+"admin_tab_followers" = "⠨⠥⠟⠁⠎⠞⠝⠊⠅⠊";
+"admin_tab_sessions" = "⠨⠎⠑⠎⠎⠊⠊";
+"admin_overview" = "⠨⠕⠃⠵⠕⠗";
+"admin_overview_summary" = "⠨⠎⠺⠕⠙⠅⠁";
+"admin_content" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾⠎⠅⠊⠯ ⠅⠕⠝⠞⠑⠝⠞";
+"admin_user_search" = "⠨⠏⠕⠊⠎⠅ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯";
+"admin_user_online" = "⠨⠕⠝⠇⠁⠯⠝ ⠎⠞⠁⠞⠥⠎";
+"admin_user_online_default" = "⠨⠏⠕⠤⠥⠍⠕⠇⠟⠁⠝⠊⠳";
+"admin_user_online_incognito" = "⠨⠊⠝⠅⠕⠛⠝⠊⠞⠕";
+"admin_user_online_deceased" = "⠨⠏⠕⠅⠕⠯⠝⠊⠅";
+"admin_club_search" = "⠨⠏⠕⠊⠎⠅ ⠛⠗⠥⠏⠏";
+"admin_club_excludeglobalfeed" = "⠨⠝⠑ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾ ⠵⠁⠏⠊⠎⠊ ⠺ ⠛⠇⠕⠃⠁⠇⠾⠝⠕⠯ ⠇⠑⠝⠞⠑";
+"admin_club_enforceexcludeglobalfeed" = "⠨⠵⠁⠏⠗⠑⠞⠊⠞⠾ ⠗⠥⠅⠕⠺⠕⠙⠎⠞⠺⠥ ⠛⠗⠥⠏⠏⠮ ⠊⠵⠍⠑⠝⠫⠞⠾ ⠕⠞⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠺ ⠛⠇⠕⠃⠁⠇⠾⠝⠕⠯ ⠇⠑⠝⠞⠑";
+"admin_services" = "⠨⠏⠇⠁⠞⠝⠮⠑ ⠥⠎⠇⠥⠛⠊";
+"admin_newgift" = "⠨⠝⠕⠺⠮⠯ ⠏⠕⠙⠁⠗⠕⠅";
+"admin_price" = "⠨⠉⠑⠝⠁";
+"admin_giftset" = "⠨⠝⠁⠃⠕⠗ ⠏⠕⠙⠁⠗⠅⠕⠺";
+"admin_giftsets" = "⠨⠝⠁⠃⠕⠗⠮ ⠏⠕⠙⠁⠗⠅⠕⠺";
+"admin_giftsets_none" = "⠨⠝⠑⠞ ⠝⠁⠃⠕⠗⠕⠺ ⠏⠕⠙⠁⠗⠅⠕⠺⠲ ⠨⠎⠕⠵⠙⠁⠯⠞⠑ ⠝⠁⠃⠕⠗⠂ ⠟⠞⠕⠃⠮ ⠎⠕⠵⠙⠁⠞⠾ ⠏⠕⠙⠁⠗⠕⠅⠲";
+"admin_giftsets_create" = "⠨⠎⠕⠵⠙⠁⠞⠾ ⠝⠁⠃⠕⠗ ⠏⠕⠙⠁⠗⠅⠕⠺";
+"admin_giftsets_title" = "⠨⠺⠝⠥⠞⠗⠑⠝⠝⠑⠑ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠝⠁⠃⠕⠗⠁⠂ ⠅⠕⠞⠕⠗⠕⠑ ⠃⠥⠙⠑⠞ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠞⠾⠎⠫⠂ ⠑⠎⠇⠊ ⠝⠑ ⠥⠙⠁⠡⠞⠎⠫ ⠝⠁⠯⠞⠊ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠝⠁ ⠫⠵⠮⠅⠑ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫⠲";
+"admin_giftsets_description" = "⠨⠺⠝⠥⠞⠗⠑⠝⠝⠑⠑ ⠕⠏⠊⠎⠁⠝⠊⠑ ⠝⠁⠃⠕⠗⠁⠂ ⠅⠕⠞⠕⠗⠕⠑ ⠃⠥⠙⠑⠞ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠞⠾⠎⠫⠂ ⠑⠎⠇⠊ ⠝⠑ ⠥⠙⠁⠡⠞⠎⠫ ⠝⠁⠯⠞⠊ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠝⠁ ⠫⠵⠮⠅⠑ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫⠲";
+"admin_price_free" = "⠃⠑⠎⠏⠇⠁⠞⠝⠮⠯";
+"admin_voucher_rating" = "⠨⠗⠑⠯⠞⠊⠝⠛";
+"admin_voucher_serial" = "⠨⠎⠑⠗⠊⠯⠝⠮⠯ ⠝⠕⠍⠑⠗";
+"admin_voucher_serial_desc" = "⠨⠝⠕⠍⠑⠗ ⠎⠕⠎⠞⠕⠊⠞ ⠊⠵ ⠼⠃⠙ ⠎⠊⠍⠺⠕⠇⠕⠺⠲ ⠨⠑⠎⠇⠊ ⠋⠕⠗⠍⠁⠞ ⠝⠑⠏⠗⠁⠺⠊⠇⠾⠝⠮⠯ ⠊⠇⠊ ⠏⠕⠇⠑ ⠝⠑ ⠵⠁⠏⠕⠇⠝⠑⠝⠕⠂ ⠃⠥⠙⠑⠞ ⠝⠁⠵⠝⠁⠟⠑⠝ ⠁⠺⠞⠕⠍⠁⠞⠊⠟⠑⠎⠅⠊⠲";
+"admin_voucher_coins" = "⠨⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕ ⠛⠕⠇⠕⠎⠕⠺";
+"admin_voucher_rating_number" = "⠨⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕ ⠗⠑⠯⠞⠊⠝⠛⠁";
+"admin_voucher_usages_desc" = "⠨⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕ ⠁⠅⠅⠁⠥⠝⠞⠕⠺⠂ ⠅⠕⠞⠕⠗⠮⠑ ⠍⠕⠛⠥⠞ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠞⠾ ⠺⠁⠥⠟⠑⠗⠲ ⠨⠑⠎⠇⠊ ⠝⠁⠏⠊⠎⠁⠞⠾ ⠤⠼⠁⠂ ⠃⠥⠙⠑⠞ ⠃⠑⠎⠅⠕⠝⠑⠟⠝⠕⠎⠞⠾⠲";
+"admin_voucher_status" = "⠨⠎⠕⠎⠞⠕⠫⠝⠊⠑";
+"admin_voucher_status_opened" = "⠁⠅⠞⠊⠺⠑⠝";
+"admin_voucher_status_closed" = "⠵⠁⠅⠕⠝⠟⠊⠇⠎⠫";
+"admin_settings" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊";
+"admin_settings_tuning" = "⠨⠕⠃⠭⠑⠑";
+"admin_settings_appearance" = "⠨⠺⠝⠑⠱⠝⠊⠯ ⠺⠊⠙";
+"admin_settings_security" = "⠨⠃⠑⠵⠕⠏⠁⠎⠝⠕⠎⠞⠾";
+"admin_settings_integrations" = "⠨⠊⠝⠞⠑⠛⠗⠁⠉⠊⠊";
+"admin_settings_system" = "⠨⠎⠊⠎⠞⠑⠍⠁";
+"admin_about" = "⠨⠕⠃ ⠨⠕⠏⠑⠝⠨⠧⠨⠅";
+"admin_about_version" = "⠨⠺⠑⠗⠎⠊⠫";
+"admin_about_instance" = "⠨⠊⠝⠎⠞⠁⠝⠉⠊⠫";
+"admin_commerce_disabled" = "⠨⠅⠕⠍⠍⠑⠗⠉⠊⠫ ⠕⠞⠅⠇⠳⠟⠑⠝⠁ ⠎⠊⠎⠞⠑⠍⠝⠮⠍ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍";
+"admin_commerce_disabled_desc" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊ ⠺⠁⠥⠟⠑⠗⠕⠺ ⠊ ⠏⠕⠙⠁⠗⠅⠕⠺ ⠃⠥⠙⠥⠞ ⠎⠕⠓⠗⠁⠝⠑⠝⠮⠂ ⠝⠕ ⠝⠑ ⠃⠥⠙⠥⠞ ⠕⠅⠁⠵⠮⠺⠁⠞⠾ ⠝⠊⠅⠁⠅⠕⠛⠕ ⠺⠇⠊⠫⠝⠊⠫⠲";
+
+"admin_privacy_warning" = "⠨⠃⠥⠙⠾⠞⠑ ⠕⠎⠞⠕⠗⠕⠚⠝⠮ ⠎ ⠪⠞⠕⠯ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠑⠯";
+"admin_longpool_broken" = "⠨⠇⠕⠝⠛⠏⠕⠕⠇ ⠎⠇⠕⠍⠁⠝⠖";
+"admin_longpool_broken_desc" = "⠨⠏⠗⠕⠺⠑⠗⠾⠞⠑⠂ ⠎⠥⠭⠑⠎⠞⠺⠥⠑⠞ ⠇⠊ ⠋⠁⠯⠇ ⠏⠕ ⠏⠥⠞⠊ <code>$1</code> ⠊ ⠺⠮⠙⠁⠝⠮ ⠇⠊ ⠥ ⠝⠑⠛⠕ ⠏⠗⠁⠺⠊⠇⠾⠝⠮⠑ ⠏⠗⠁⠺⠁ ⠝⠁ ⠵⠁⠏⠊⠎⠾⠲";
+
+"admin_banned_links" = "⠨⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠝⠮⠑ ⠎⠎⠮⠇⠅⠊";
+"admin_banned_link" = "⠨⠎⠎⠮⠇⠅⠁";
+"admin_banned_domain" = "⠨⠙⠕⠍⠑⠝";
+"admin_banned_link_description" = "⠨⠎ ⠏⠗⠕⠞⠕⠅⠕⠇⠕⠍ ⠶https://example.com/)";
+"admin_banned_link_regexp" = "⠨⠗⠑⠛⠥⠇⠫⠗⠝⠕⠑ ⠺⠮⠗⠁⠚⠑⠝⠊⠑";
+"admin_banned_link_regexp_description" = "⠨⠏⠕⠙⠎⠞⠁⠺⠇⠫⠑⠞⠎⠫ ⠏⠕⠎⠇⠑ ⠙⠕⠍⠑⠝⠁⠂ ⠥⠅⠁⠵⠁⠝⠝⠕⠛⠕ ⠺⠮⠱⠑⠲ ⠨⠝⠑ ⠵⠁⠏⠕⠇⠝⠫⠯⠞⠑⠂ ⠑⠎⠇⠊ ⠓⠕⠞⠊⠞⠑ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠞⠾ ⠺⠑⠎⠾ ⠙⠕⠍⠑⠝";
+"admin_banned_link_reason" = "⠨⠏⠗⠊⠟⠊⠝⠁";
+"admin_banned_link_initiator" = "⠨⠊⠝⠊⠉⠊⠁⠞⠕⠗";
+"admin_banned_link_not_specified" = "⠨⠎⠎⠮⠇⠅⠁ ⠝⠑ ⠥⠅⠁⠵⠁⠝⠁";
+"admin_banned_link_not_found" = "⠨⠎⠎⠮⠇⠅⠁ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠁";
+
+"admin_gift_moved_successfully" = "⠨⠏⠕⠙⠁⠗⠕⠅ ⠥⠎⠏⠑⠱⠝⠕ ⠏⠑⠗⠑⠍⠑⠭⠡⠝";
+"admin_gift_moved_to_recycle" = "⠨⠞⠑⠏⠑⠗⠾ ⠏⠕⠙⠁⠗⠕⠅ ⠝⠁⠓⠕⠙⠊⠞⠎⠫ ⠺ <b>⠅⠕⠗⠵⠊⠝⠑</b>⠲";
+"admin_original_file" = "⠨⠕⠗⠊⠛⠊⠝⠁⠇⠾⠝⠮⠯ ⠋⠁⠯⠇";
+"admin_audio_length" = "⠨⠙⠇⠊⠝⠁";
+"admin_cover_id" = "⠨⠕⠃⠇⠕⠚⠅⠁ ⠶⠨⠊⠨⠙ ⠋⠕⠞⠕⠶";
+"admin_music" = "⠨⠍⠥⠵⠮⠅⠁";
+
+"logs" = "⠨⠇⠕⠛⠊";
+"logs_anything" = "⠨⠇⠳⠃⠕⠑";
+"logs_adding" = "⠨⠎⠕⠵⠙⠁⠝⠊⠑";
+"logs_editing" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠝⠊⠑";
+"logs_removing" = "⠨⠥⠙⠁⠇⠑⠝⠊⠑";
+"logs_restoring" = "⠨⠺⠕⠎⠎⠞⠁⠝⠕⠺⠇⠑⠝⠊⠑";
+"logs_added" = "⠙⠕⠃⠁⠺⠊⠇";
+"logs_edited" = "⠕⠞⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠇";
+"logs_removed" = "⠥⠙⠁⠇⠊⠇";
+"logs_restored" = "⠺⠕⠎⠎⠞⠁⠝⠕⠺⠊⠇";
+"logs_id_post" = "⠨⠊⠨⠙ ⠵⠁⠏⠊⠎⠊";
+"logs_id_object" = "⠨⠊⠨⠙ ⠕⠃⠷⠑⠅⠞⠁";
+"logs_uuid_user" = "⠨⠥⠨⠥⠨⠊⠨⠙ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"logs_change_type" = "⠨⠞⠊⠏ ⠊⠵⠍⠑⠝⠑⠝⠊⠫";
+"logs_change_object" = "⠨⠞⠊⠏ ⠕⠃⠷⠑⠅⠞⠁";
+
+"logs_user" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾";
+"logs_object" = "⠨⠕⠃⠷⠑⠅⠞";
+"logs_type" = "⠨⠞⠊⠏";
+"logs_changes" = "⠨⠊⠵⠍⠑⠝⠑⠝⠊⠫";
+"logs_time" = "⠨⠺⠗⠑⠍⠫";
+
+"bans_history" = "⠨⠊⠎⠞⠕⠗⠊⠫ ⠃⠇⠕⠅⠊⠗⠕⠺⠕⠅";
+"bans_history_blocked" = "⠨⠵⠁⠃⠁⠝⠑⠝⠝⠮⠯";
+"bans_history_initiator" = "⠨⠊⠝⠊⠉⠊⠁⠞⠕⠗";
+"bans_history_start" = "⠨⠝⠁⠟⠁⠇⠕";
+"bans_history_end" = "⠨⠅⠕⠝⠑⠉";
+"bans_history_time" = "⠨⠺⠗⠑⠍⠫";
+"bans_history_reason" = "⠨⠏⠗⠊⠟⠊⠝⠁";
+"bans_history_start" = "⠨⠝⠁⠟⠁⠇⠕";
+"bans_history_removed" = "⠨⠎⠝⠫⠞⠁";
+"bans_history_active" = "⠨⠁⠅⠞⠊⠺⠝⠁⠫ ⠃⠇⠕⠅⠊⠗⠕⠺⠅⠁";
+
+"admin_overview_registrated_users_one" = "⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠕⠺⠁⠝⠝⠮⠯ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾⠒";
+"admin_overview_registrated_users_other" = "⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠕⠺⠁⠝⠝⠮⠓ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯⠂ ⠊⠵ ⠝⠊⠓⠒";
+"online" = "⠨⠕⠝⠇⠁⠯⠝";
+"active_one" = "⠁⠅⠞⠊⠺⠝⠮⠯";
+"active_other" = "⠁⠅⠞⠊⠺⠝⠮⠓";
+"verified_one" = "⠺⠑⠗⠊⠋⠊⠉⠊⠗⠕⠺⠁⠝⠝⠮⠯";
+"verified_other" = "⠺⠑⠗⠊⠋⠊⠉⠊⠗⠕⠺⠁⠝⠝⠮⠓";
+"deleted_one" = "⠥⠙⠁⠇⠡⠝⠝⠮⠯";
+"deleted_other" = "⠥⠙⠁⠇⠡⠝⠝⠮⠓";
+"admin_overview_employees_one" = "⠎⠕⠞⠗⠥⠙⠝⠊⠅ ⠊⠝⠎⠞⠁⠝⠎⠁⠒";
+"admin_overview_employees_few" = "⠎⠕⠞⠗⠥⠙⠝⠊⠅⠁ ⠊⠝⠎⠞⠁⠝⠎⠁⠂ ⠊⠵ ⠝⠊⠓⠒";
+"admin_overview_employees_other" = "⠎⠕⠞⠗⠥⠙⠝⠊⠅⠕⠺ ⠊⠝⠎⠞⠁⠝⠎⠁⠂ ⠊⠵ ⠝⠊⠓⠒";
+"emp_admin_one" = "⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗";
+"emp_admin_few" = "⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁";
+"emp_admin_other" = "⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠺";
+"emp_agent_one" = "⠁⠛⠑⠝⠞ ⠨⠏⠕⠙⠙⠑⠗⠚⠅⠊";
+"emp_agent_few" = "⠁⠛⠑⠝⠞⠁ ⠨⠏⠕⠙⠙⠑⠗⠚⠅⠊";
+"emp_agent_other" = "⠁⠛⠑⠝⠞⠕⠺ ⠨⠏⠕⠙⠙⠑⠗⠚⠅⠊";
+"emp_moder_one" = "⠍⠕⠙⠑⠗⠁⠞⠕⠗";
+"emp_moder_few" = "⠍⠕⠙⠑⠗⠁⠞⠕⠗⠁";
+"emp_moder_other" = "⠍⠕⠙⠑⠗⠁⠞⠕⠗⠕⠺";
+"emp_nsp_one" = "⠎⠏⠁⠍⠤⠁⠝⠁⠇⠊⠞⠊⠅";
+"emp_nsp_few" = "⠎⠏⠁⠍⠤⠁⠝⠁⠇⠊⠞⠊⠅⠁";
+"emp_nsp_other" = "⠎⠏⠁⠍⠤⠁⠝⠁⠇⠊⠞⠊⠅⠕⠺";
+"admin_overview_banned_users_one" = "⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠝⠮⠯ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾⠒";
+"admin_overview_banned_users_other" = "⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠝⠮⠓ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯⠂ ⠊⠵ ⠝⠊⠓⠒";
+"can_be_unbanned_now_one" = "⠍⠕⠚⠑⠞ ⠃⠮⠞⠾ ⠗⠁⠵⠍⠕⠗⠕⠚⠑⠝ ⠎⠑⠯⠟⠁⠎";
+"can_be_unbanned_now_other" = "⠍⠕⠛⠥⠞ ⠃⠮⠞⠾ ⠗⠁⠵⠍⠕⠗⠕⠚⠑⠝⠮ ⠎⠑⠯⠟⠁⠎";
+"support_and_moderation" = "⠨⠏⠕⠙⠙⠑⠗⠚⠅⠁ ⠊ ⠍⠕⠙⠑⠗⠁⠉⠊⠫";
+"support_ticket_one" = "⠞⠊⠅⠑⠞ ⠺ ⠨⠏⠕⠙⠙⠑⠗⠚⠅⠑";
+"support_ticket_few" = "⠞⠊⠅⠑⠞⠁ ⠺ ⠨⠏⠕⠙⠙⠑⠗⠚⠅⠑";
+"support_ticket_other" = "⠞⠊⠅⠑⠞⠕⠺ ⠺ ⠨⠏⠕⠙⠙⠑⠗⠚⠅⠑";
+"support_tickets_processing" = "⠝⠁ ⠗⠁⠎⠎⠍⠕⠞⠗⠑⠝⠊⠊";
+"support_tickets_with_answer" = "⠎ ⠕⠞⠺⠑⠞⠕⠍";
+"support_tickets_closed_one" = "⠵⠁⠅⠗⠮⠞⠮⠯";
+"support_tickets_closed_other" = "⠵⠁⠅⠗⠮⠞⠮⠓";
+"new_content_reports_one" = "⠝⠕⠺⠁⠫ ⠚⠁⠇⠕⠃⠁ ⠝⠁ ⠅⠕⠝⠞⠑⠝⠞";
+"new_content_reports_few" = "⠝⠕⠺⠮⠑ ⠚⠁⠇⠕⠃⠮ ⠝⠁ ⠅⠕⠝⠞⠑⠝⠞";
+"new_content_reports_other" = "⠝⠕⠺⠮⠓ ⠚⠁⠇⠕⠃ ⠝⠁ ⠅⠕⠝⠞⠑⠝⠞";
+"nospam_templates_one" = "⠙⠑⠯⠎⠞⠺⠥⠳⠭⠊⠯ ⠱⠁⠃⠇⠕⠝ ⠝⠕⠨⠎⠏⠁⠍";
+"nospam_templates_few" = "⠙⠑⠯⠎⠞⠺⠥⠳⠭⠊⠓ ⠱⠁⠃⠇⠕⠝⠁ ⠝⠕⠨⠎⠏⠁⠍";
+"nospam_templates_other" = "⠙⠑⠯⠎⠞⠺⠥⠳⠭⠊⠓ ⠱⠁⠃⠇⠕⠝⠕⠺ ⠝⠕⠨⠎⠏⠁⠍";
+"content_entities_processed" = "⠨⠕⠃⠗⠁⠃⠕⠞⠁⠝⠕ <b>$1</b> ⠱⠞⠲ ⠅⠕⠝⠞⠑⠝⠞⠁⠖";
+"content" = "⠨⠅⠕⠝⠞⠑⠝⠞";
+"admin_overview_groups_one" = "⠛⠗⠥⠏⠏⠁⠒";
+"admin_overview_groups_few" = "⠛⠗⠥⠏⠏⠮⠂ ⠊⠵ ⠝⠊⠓⠒";
+"admin_overview_groups_other" = "⠛⠗⠥⠏⠏⠂ ⠊⠵ ⠝⠊⠓⠒";
+"verified_groups_one" = "⠺⠑⠗⠊⠋⠊⠉⠊⠗⠕⠺⠁⠝⠝⠁⠫";
+"verified_groups_other" = "⠺⠑⠗⠊⠋⠊⠉⠊⠗⠕⠺⠁⠝⠝⠮⠓";
+"banned_groups_one" = "⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠝⠁⠫";
+"banned_groups_other" = "⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠝⠮⠓";
+"admin_overview_posts_one" = "⠏⠕⠎⠞";
+"admin_overview_posts_few" = "⠏⠕⠎⠞⠁";
+"admin_overview_posts_other" = "⠏⠕⠎⠞⠕⠺";
+"admin_overview_messages_one" = "⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"admin_overview_messages_few" = "⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"admin_overview_messages_other" = "⠎⠕⠕⠃⠭⠑⠝⠊⠯";
+"admin_overview_photos_one" = "⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫";
+"admin_overview_photos_few" = "⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"admin_overview_photos_other" = "⠋⠕⠞⠕⠛⠗⠁⠋⠊⠯";
+"admin_overview_videos_one" = "⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠾";
+"admin_overview_videos_few" = "⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"admin_overview_videos_other" = "⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠑⠯";
+"admin_overview_audios_one" = "⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾";
+"admin_overview_audios_few" = "⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"admin_overview_audios_other" = "⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠑⠯";
+"admin_overview_notes_one" = "⠵⠁⠍⠑⠞⠅⠁";
+"admin_overview_notes_few" = "⠵⠁⠍⠑⠞⠅⠊";
+"admin_overview_notes_other" = "⠵⠁⠍⠑⠞⠕⠅";
+"admin_overview_apps_one" = "⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑";
+"admin_overview_apps_few" = "⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫";
+"admin_overview_apps_other" = "⠏⠗⠊⠇⠕⠚⠑⠝⠊⠯";
+"admin_overview_documents_one" = "⠙⠕⠅⠥⠍⠑⠝⠞";
+"admin_overview_documents_few" = "⠙⠕⠅⠥⠍⠑⠝⠞⠁";
+"admin_overview_documents_other" = "⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+"admin_overview_chandler_group_not_found" = "⠨⠎⠊⠎⠞⠑⠍⠝⠁⠫ ⠛⠗⠥⠏⠏⠁ ⠏⠗⠁⠺ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠁";
+"admin_overview_chandler_groups_missing" = "⠨⠛⠗⠥⠏⠏⠮ ⠏⠗⠁⠺ ⠝⠑⠕⠃⠓⠕⠙⠊⠍⠮ ⠙⠇⠫ ⠏⠕⠇⠝⠕⠉⠑⠝⠝⠕⠛⠕ ⠙⠕⠎⠞⠥⠏⠁ ⠅ ⠥⠏⠗⠁⠺⠇⠑⠝⠊⠳ ⠊⠝⠎⠞⠁⠝⠎⠕⠍ ⠶⠨⠓⠑⠇⠏⠙⠑⠎⠅⠂ ⠍⠕⠙⠑⠗⠁⠉⠊⠫⠂ ⠝⠕⠨⠎⠏⠁⠍⠶";
+"admin_overview_chandler_groups_create_missing" = "⠨⠎⠕⠵⠙⠁⠞⠾ ⠕⠞⠎⠥⠞⠎⠞⠺⠥⠳⠭⠊⠑ ⠛⠗⠥⠏⠏⠮ ⠏⠗⠁⠺";
+
+/* Paginator (deprecated) */
+
+"paginator_back" = "⠨⠝⠁⠵⠁⠙";
+"paginator_page" = "⠨⠎⠞⠗⠁⠝⠊⠉⠁ $1";
+"paginator_next" = "⠨⠙⠁⠇⠾⠱⠑";
+
+/* About */
+
+"about_openvk" = "⠨⠕⠃ ⠨⠕⠏⠑⠝⠨⠧⠨⠅";
+"about_this_instance" = "⠨⠕⠃ ⠪⠞⠕⠯ ⠊⠝⠎⠞⠁⠝⠉⠊⠊";
+"rules" = "⠨⠏⠗⠁⠺⠊⠇⠁";
+"most_popular_groups" = "⠨⠎⠁⠍⠮⠑ ⠏⠕⠏⠥⠇⠫⠗⠝⠮⠑ ⠛⠗⠥⠏⠏⠮";
+"on_this_instance_are" = "⠨⠝⠁ ⠪⠞⠕⠯ ⠊⠝⠎⠞⠁⠝⠉⠊⠊⠒";
+"about_links" = "⠨⠎⠎⠮⠇⠅⠊";
+"instance_links" = "⠨⠎⠎⠮⠇⠅⠊ ⠊⠝⠎⠞⠁⠝⠉⠊⠊⠒";
+"about_users_one" = "<b>$1</b> ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾";
+"about_users_few" = "<b>$1</b> ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"about_users_many" = "<b>$1</b> ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯";
+"about_users_other" = "<b>$1</b> ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯";
+"about_online_users_one" = "<b>$1</b> ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠺ ⠎⠑⠞⠊";
+"about_online_users_few" = "<b>$1</b> ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠺ ⠎⠑⠞⠊";
+"about_online_users_many" = "<b>$1</b> ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯ ⠺ ⠎⠑⠞⠊";
+"about_online_users_other" = "<b>$1</b> ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯ ⠺ ⠎⠑⠞⠊";
+"about_active_users_one" = "<b>$1</b> ⠁⠅⠞⠊⠺⠝⠮⠯ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾";
+"about_active_users_few" = "<b>$1</b> ⠁⠅⠞⠊⠺⠝⠮⠓ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"about_active_users_many" = "<b>$1</b> ⠁⠅⠞⠊⠺⠝⠮⠓ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯";
+"about_active_users_other" = "<b>$1</b> ⠁⠅⠞⠊⠺⠝⠮⠓ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯";
+"about_groups_one" = "<b>$1</b> ⠛⠗⠥⠏⠏⠁";
+"about_groups_few" = "<b>$1</b> ⠛⠗⠥⠏⠏⠮";
+"about_groups_many" = "<b>$1</b> ⠛⠗⠥⠏⠏";
+"about_groups_other" = "<b>$1</b> ⠛⠗⠥⠏⠏";
+"about_wall_posts_one" = "<b>$1</b> ⠵⠁⠏⠊⠎⠾ ⠝⠁ ⠎⠞⠑⠝⠁⠓";
+"about_wall_posts_few" = "<b>$1</b> ⠵⠁⠏⠊⠎⠊ ⠝⠁ ⠎⠞⠑⠝⠁⠓";
+"about_wall_posts_many" = "<b>$1</b> ⠵⠁⠏⠊⠎⠑⠯ ⠝⠁ ⠎⠞⠑⠝⠁⠓";
+"about_wall_posts_other" = "<b>$1</b> ⠵⠁⠏⠊⠎⠑⠯ ⠝⠁ ⠎⠞⠑⠝⠁⠓";
+"about_watch_rules" = "⠨⠎⠍⠕⠞⠗⠊⠞⠑ <a href='$1'>⠵⠙⠑⠎⠾</a>⠲";
+
+/* Dialogs */
+
+"ok" = "⠨⠕⠨⠅";
+"yes" = "⠨⠙⠁";
+"no" = "⠨⠝⠑⠞";
+"cancel" = "⠨⠕⠞⠍⠑⠝⠁";
+"back" = "⠨⠝⠁⠵⠁⠙";
+"edit_action" = "⠨⠊⠵⠍⠑⠝⠊⠞⠾";
+"edit_action_lr" = "⠨⠕⠞⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾";
+"edit_action_past" = "⠶⠗⠑⠙⠲⠶";
+"pinned_action_past" = "⠨⠵⠁⠅⠗⠑⠏⠇⠑⠝⠕";
+"send_action_progress" = "⠶⠕⠞⠏⠗⠁⠺⠅⠁⠲⠲⠲⠶";
+"transfer" = "⠨⠏⠑⠗⠑⠙⠁⠞⠾";
+"close" = "⠨⠵⠁⠅⠗⠮⠞⠾";
+"success" = "⠨⠥⠎⠏⠑⠓";
+"warning" = "⠨⠺⠝⠊⠍⠁⠝⠊⠑";
+"question_confirm" = "⠨⠪⠞⠕ ⠙⠑⠯⠎⠞⠺⠊⠑ ⠝⠑⠇⠾⠵⠫ ⠕⠞⠍⠑⠝⠊⠞⠾⠲ ⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠥⠺⠑⠗⠑⠝⠮ ⠺ ⠞⠕⠍ ⠟⠞⠕ ⠓⠕⠞⠊⠞⠑ ⠎⠙⠑⠇⠁⠞⠾⠢";
+"confirm_m" = "⠨⠏⠕⠙⠞⠺⠑⠗⠙⠊⠞⠾";
+"action_successfully" = "⠨⠕⠏⠑⠗⠁⠉⠊⠫ ⠥⠎⠏⠑⠱⠝⠁";
+"confirmation" = "⠨⠏⠕⠙⠞⠺⠑⠗⠚⠙⠑⠝⠊⠑";
+"change" = "⠨⠊⠵⠍⠑⠝⠊⠞⠾";
+"loading" = "⠨⠵⠁⠛⠗⠥⠵⠅⠁";
+"exit_noun" = "⠨⠺⠮⠓⠕⠙";
+"exit_confirmation" = "⠨⠥⠺⠑⠗⠑⠝⠮⠂ ⠟⠞⠕ ⠓⠕⠞⠊⠞⠑ ⠺⠮⠯⠞⠊⠢";
+"apply" = "⠨⠏⠗⠊⠍⠑⠝⠊⠞⠾";
+"back" = "⠨⠝⠁⠵⠁⠙";
+
+/* User alerts */
+
+"user_alert_scam" = "⠨⠝⠁ ⠪⠞⠕⠞ ⠁⠅⠅⠁⠥⠝⠞ ⠍⠝⠕⠛⠕ ⠚⠁⠇⠕⠺⠁⠇⠊⠎⠾ ⠺ ⠎⠺⠫⠵⠊ ⠎ ⠍⠕⠱⠑⠝⠝⠊⠟⠑⠎⠞⠺⠕⠍⠲ ⠨⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠃⠥⠙⠾⠞⠑ ⠕⠎⠞⠕⠗⠕⠚⠝⠮⠂ ⠕⠎⠕⠃⠑⠝⠝⠕ ⠑⠎⠇⠊ ⠥ ⠺⠁⠎ ⠏⠕⠏⠗⠕⠎⠫⠞ ⠙⠑⠝⠑⠛⠲";
+"user_may_not_reply" = "⠨⠪⠞⠕⠞ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾⠂ ⠺⠕⠵⠍⠕⠚⠝⠕⠂ ⠺⠁⠍ ⠝⠑ ⠎⠍⠕⠚⠑⠞ ⠕⠞⠺⠑⠞⠊⠞⠾ ⠊⠵⠤⠵⠁ ⠺⠁⠱⠊⠓ ⠝⠁⠎⠞⠗⠕⠑⠅ ⠏⠗⠊⠺⠁⠞⠝⠕⠎⠞⠊⠲ <a href='/settings?act=privacy'>⠨⠕⠞⠅⠗⠮⠞⠾ ⠝⠁⠎⠞⠗⠕⠯⠅⠊ ⠏⠗⠊⠺⠁⠞⠝⠕⠎⠞⠊</a>";
+
+/* Cookies pop-up */
+
+"cookies_popup_content" = "⠨⠙⠨⠕⠨⠃⠨⠗⠨⠕⠨⠑ ⠨⠥⠨⠞⠨⠗⠨⠕ ⠨⠎⠨⠕⠨⠇⠨⠝⠨⠮⠨⠱⠨⠅⠨⠑⠨⠑⠨⠑⠨⠪⠨⠪⠨⠑⠨⠪⠨⠑⠨⠪⠨⠪⠨⠅⠨⠪⠨⠑⠨⠥⠨⠪⠨⠅⠨⠪⠨⠑⠨⠪⠨⠥⠨⠅⠨⠪⠨⠏⠨⠝⠨⠗⠨⠥⠨⠚⠨⠪⠨⠅⠨⠚⠨⠪⠨⠗⠨⠥⠨⠪⠨⠅⠨⠪⠨⠗⠨⠕⠨⠞⠨⠪⠨⠥⠨⠅⠨⠪⠨⠞⠨⠕⠨⠥⠨⠞⠨⠊⠨⠱⠨⠥⠨⠗⠨⠭⠨⠕⠨⠍⠨⠱⠨⠕⠨⠭⠨⠅⠨⠞⠨⠛⠨⠕⠨⠱⠨⠭"⠆⠨⠱⠨⠍⠶"*⠨⠕⠨⠇⠨⠭⠨⠛⠨⠝⠶⠨⠭⠨⠛⠶⠨⠇⠨⠝⠶⠶";
+"cookies_popup_agree" = "⠋⠮⠗⠤⠋⠮⠗~~";
+
+/* Blacklist */
+
+"blacklist" = "⠨⠟⠡⠗⠝⠮⠯ ⠎⠏⠊⠎⠕⠅";
+"user_blacklisted_you" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠺⠝⠡⠎ ⠨⠺⠁⠎ ⠺ ⠟⠡⠗⠝⠮⠯ ⠎⠏⠊⠎⠕⠅⠲";
+"user_blacklisted" = "$1 ⠵⠁⠝⠑⠎⠡⠝ ⠺ ⠟⠡⠗⠝⠮⠯ ⠎⠏⠊⠎⠕⠅⠲";
+"user_removed_from_the_blacklist" = "$1 ⠥⠙⠁⠇⠡⠝ ⠊⠵ ⠟⠡⠗⠝⠕⠛⠕ ⠎⠏⠊⠎⠅⠁⠲";
+
+"adding_to_bl_sure" = "⠨⠺⠮ ⠥⠺⠑⠗⠑⠝⠮⠂ ⠟⠞⠕ ⠓⠕⠞⠊⠞⠑ ⠺⠝⠑⠎⠞⠊ $1 ⠺ ⠟⠡⠗⠝⠮⠯ ⠎⠏⠊⠎⠕⠅⠢";
+
+"bl_count_zero_desc" = "⠨⠺ ⠺⠁⠱⠑⠍ ⠟⠡⠗⠝⠕⠍ ⠎⠏⠊⠎⠅⠑ ⠑⠭⠡ ⠝⠑⠞ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯⠲";
+"bl_count_zero" = "⠨⠺ ⠺⠁⠱⠑⠍ ⠟⠡⠗⠝⠕⠍ ⠎⠏⠊⠎⠅⠑ ⠝⠑⠞ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯";
+"bl_count_one" = "⠨⠺ ⠺⠁⠱⠑⠍ ⠟⠡⠗⠝⠕⠍ ⠎⠏⠊⠎⠅⠑ $1 ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾";
+"bl_count_few" = "⠨⠺ ⠺⠁⠱⠑⠍ ⠟⠡⠗⠝⠕⠍ ⠎⠏⠊⠎⠅⠑ $1 ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"bl_count_many" = "⠨⠺ ⠺⠁⠱⠑⠍ ⠟⠡⠗⠝⠕⠍ ⠎⠏⠊⠎⠅⠑ $1 ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯";
+"bl_count_other" = "⠨⠺ ⠺⠁⠱⠑⠍ ⠟⠡⠗⠝⠕⠍ ⠎⠏⠊⠎⠅⠑ $1 ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯";
+
+"you_blacklisted" = "⠨⠺⠮ ⠺⠝⠑⠎⠇⠊ $1 ⠺ ⠟⠡⠗⠝⠮⠯ ⠎⠏⠊⠎⠕⠅";
+"bl_add" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠺ ⠟⠡⠗⠝⠮⠯ ⠎⠏⠊⠎⠕⠅";
+"bl_remove" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠊⠵ ⠟⠡⠗⠝⠕⠛⠕ ⠎⠏⠊⠎⠅⠁";
+
+"addition_to_bl" = "⠨⠙⠕⠃⠁⠺⠇⠑⠝⠊⠑ ⠺ ⠟⠡⠗⠝⠮⠯ ⠎⠏⠊⠎⠕⠅";
+
+/* Away */
+
+"transition_is_blocked" = "⠨⠏⠑⠗⠑⠓⠕⠙ ⠏⠕ ⠎⠎⠮⠇⠅⠑ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝";
+"caution" = "⠨⠏⠗⠑⠙⠥⠏⠗⠑⠚⠙⠑⠝⠊⠑";
+"url_is_banned" = "⠨⠏⠑⠗⠑⠓⠕⠙ ⠝⠑⠺⠕⠵⠍⠕⠚⠑⠝";
+"url_is_banned_comment" = "⠨⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠉⠊⠫ <b>$1</b> ⠝⠑ ⠗⠑⠅⠕⠍⠑⠝⠙⠥⠑⠞ ⠏⠑⠗⠑⠓⠕⠙⠊⠞⠾ ⠏⠕ ⠪⠞⠕⠯ ⠎⠎⠮⠇⠅⠑⠲";
+"url_is_banned_comment_r" = "⠨⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠉⠊⠫ <b>$1</b> ⠝⠑ ⠗⠑⠅⠕⠍⠑⠝⠙⠥⠑⠞ ⠏⠑⠗⠑⠓⠕⠙⠊⠞⠾ ⠏⠕ ⠪⠞⠕⠯ ⠎⠎⠮⠇⠅⠑⠲<br><br>⠨⠏⠗⠊⠟⠊⠝⠁⠒ <b>$2</b>";
+"url_is_banned_default_reason" = "⠨⠎⠎⠮⠇⠅⠁⠂ ⠏⠕ ⠅⠕⠞⠕⠗⠕⠯ ⠺⠮ ⠏⠕⠏⠮⠞⠁⠇⠊⠎⠾ ⠏⠑⠗⠑⠯⠞⠊⠂ ⠍⠕⠚⠑⠞ ⠺⠑⠎⠞⠊ ⠝⠁ ⠎⠁⠯⠞⠂ ⠅⠕⠞⠕⠗⠮⠯ ⠃⠮⠇ ⠎⠕⠵⠙⠁⠝ ⠎ ⠉⠑⠇⠾⠳ ⠕⠃⠍⠁⠝⠁ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯ ⠊ ⠏⠕⠇⠥⠟⠑⠝⠊⠫ ⠵⠁ ⠎⠟⠡⠞ ⠪⠞⠕⠛⠕ ⠏⠗⠊⠃⠮⠇⠊⠲";
+"url_is_banned_title" = "⠨⠎⠎⠮⠇⠅⠁ ⠝⠁ ⠏⠕⠙⠕⠵⠗⠊⠞⠑⠇⠾⠝⠮⠯ ⠎⠁⠯⠞";
+"url_is_banned_proceed" = "⠨⠏⠑⠗⠑⠯⠞⠊ ⠏⠕ ⠎⠎⠮⠇⠅⠑";
+
+"recently" = "⠨⠝⠑⠙⠁⠺⠝⠕";
+
+/* Helpdesk */
+"helpdesk" = "⠨⠏⠕⠙⠙⠑⠗⠚⠅⠁";
+"helpdesk_agent" = "⠨⠁⠛⠑⠝⠞ ⠨⠏⠕⠙⠙⠑⠗⠚⠅⠊";
+"helpdesk_agent_card" = "⠨⠅⠁⠗⠞⠕⠟⠅⠁ ⠁⠛⠑⠝⠞⠁";
+"helpdesk_positive_answers" = "⠏⠕⠇⠕⠚⠊⠞⠑⠇⠾⠝⠮⠓ ⠕⠞⠺⠑⠞⠕⠺";
+"helpdesk_negative_answers" = "⠕⠞⠗⠊⠉⠁⠞⠑⠇⠾⠝⠮⠓ ⠕⠞⠺⠑⠞⠕⠺";
+"helpdesk_all_answers" = "⠺⠎⠑⠛⠕ ⠕⠞⠺⠑⠞⠕⠺";
+"helpdesk_showing_name" = "⠨⠕⠞⠕⠃⠗⠁⠚⠁⠑⠍⠕⠑ ⠊⠍⠫";
+"helpdesk_show_number" = "⠨⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾ ⠝⠕⠍⠑⠗";
+"helpdesk_avatar_url" = "⠨⠎⠎⠮⠇⠅⠁ ⠝⠁ ⠁⠺⠁⠞⠁⠗⠅⠥";
+"helpdesk_agent_name_empty" = "⠨⠕⠞⠕⠃⠗⠁⠚⠁⠑⠍⠕⠑ ⠊⠍⠫ ⠝⠑ ⠍⠕⠚⠑⠞ ⠃⠮⠞⠾ ⠏⠥⠎⠞⠮⠍";
+/* Chandler */
+
+"c_user_removed_from_group" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠃⠮⠇ ⠥⠙⠁⠇⠡⠝ ⠊⠵ ⠛⠗⠥⠏⠏⠮";
+"c_permission_removed_from_group" = "⠨⠏⠗⠁⠺⠕ ⠃⠮⠇⠕ ⠥⠙⠁⠇⠑⠝⠕ ⠊⠵ ⠛⠗⠥⠏⠏⠮";
+"c_group_removed" = "⠨⠛⠗⠥⠏⠏⠁ ⠃⠮⠇⠁ ⠥⠙⠁⠇⠑⠝⠁⠲";
+"c_groups" = "⠨⠛⠗⠥⠏⠏⠮ ⠨⠉⠓⠁⠝⠙⠇⠑⠗";
+"c_users" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠊ ⠨⠉⠓⠁⠝⠙⠇⠑⠗";
+"c_group_permissions" = "⠨⠏⠗⠁⠺⠁";
+"c_group_members" = "⠨⠥⠟⠁⠎⠞⠝⠊⠅⠊";
+"c_model" = "⠨⠍⠕⠙⠑⠇⠾";
+"c_permission" = "⠨⠏⠗⠁⠺⠕";
+"c_permissions" = "⠨⠏⠗⠁⠺⠁";
+"c_color" = "⠨⠉⠺⠑⠞";
+"add" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾";
+"c_edit_groups" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠛⠗⠥⠏⠏⠮";
+"c_user_is_not_in_group" = "⠨⠎⠺⠫⠵⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠊ ⠛⠗⠥⠏⠏⠮ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠁⠲";
+"c_permission_not_found" = "⠨⠎⠺⠫⠵⠾ ⠏⠗⠁⠺⠁ ⠊ ⠛⠗⠥⠏⠏⠮ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠁⠲";
+"c_group_not_found" = "⠨⠛⠗⠥⠏⠏⠁ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠁⠲";
+"c_user_is_already_in_group" = "⠨⠪⠞⠕⠞ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠥⠚⠑ ⠺⠅⠇⠳⠟⠡⠝ ⠺ ⠪⠞⠥ ⠛⠗⠥⠏⠏⠥⠲";
+"c_add_to_group" = "⠨⠙⠕⠃⠁⠺⠊⠞⠾ ⠺ ⠛⠗⠥⠏⠏⠥";
+"c_remove_from_group" = "⠨⠊⠎⠅⠇⠳⠟⠊⠞⠾ ⠊⠵ ⠛⠗⠥⠏⠏⠮";
+
+/* Maintenance */
+
+"global_maintenance" = "⠨⠞⠑⠓⠝⠊⠟⠑⠎⠅⠊⠑ ⠗⠁⠃⠕⠞⠮";
+"section_maintenance" = "⠨⠗⠁⠵⠙⠑⠇ ⠝⠑⠙⠕⠎⠞⠥⠏⠑⠝";
+"undergoing_global_maintenance" = "⠨⠅ ⠎⠕⠚⠁⠇⠑⠝⠊⠳⠂ ⠎⠑⠯⠟⠁⠎ ⠊⠝⠎⠞⠁⠝⠎ ⠵⠁⠅⠗⠮⠞ ⠝⠁ ⠞⠑⠓⠝⠊⠟⠑⠎⠅⠊⠑ ⠗⠁⠃⠕⠞⠮⠲ ⠨⠍⠮ ⠥⠚⠑ ⠗⠁⠃⠕⠞⠁⠑⠍ ⠝⠁⠙ ⠥⠎⠞⠗⠁⠝⠑⠝⠊⠑⠍ ⠝⠑⠊⠎⠏⠗⠁⠺⠝⠕⠎⠞⠑⠯⠲ ⠨⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠏⠕⠏⠗⠕⠃⠥⠯⠞⠑ ⠵⠁⠯⠞⠊ ⠏⠕⠵⠚⠑⠲";
+"undergoing_section_maintenance" = "⠨⠅ ⠎⠕⠚⠁⠇⠑⠝⠊⠳⠂ ⠗⠁⠵⠙⠑⠇ <b>$1</b> ⠺⠗⠑⠍⠑⠝⠝⠕ ⠝⠑⠙⠕⠎⠞⠥⠏⠑⠝⠲ ⠨⠍⠮ ⠥⠚⠑ ⠗⠁⠃⠕⠞⠁⠑⠍ ⠝⠁⠙ ⠥⠎⠞⠗⠁⠝⠑⠝⠊⠑⠍ ⠝⠑⠊⠎⠏⠗⠁⠺⠝⠕⠎⠞⠑⠯⠲ ⠨⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠏⠕⠏⠗⠕⠃⠥⠯⠞⠑ ⠵⠁⠯⠞⠊ ⠏⠕⠵⠚⠑⠲";
+"topics" = "⠨⠞⠑⠍⠮";
+"__transNames" = "";
+"admin_registrationdate" = "⠨⠙⠁⠞⠁ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊";
+"gifts_left_zero" = "⠨⠕⠎⠞⠁⠇⠕⠎⠾ ⠝⠕⠇⠾ ⠏⠕⠙⠁⠗⠅⠕⠺";
+"admin_gender" = "⠨⠏⠕⠇";
+
+/* Tutorial */
+
+"tour_title" = "⠨⠪⠅⠎⠅⠥⠗⠎⠊⠫ ⠏⠕ ⠎⠁⠯⠞⠥";
+"reg_title" = "⠨⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫";
+"ifnotlike_title" = " &quot;⠨⠁ ⠑⠎⠇⠊ ⠍⠝⠑ ⠵⠙⠑⠎⠾ ⠝⠑ ⠏⠕⠝⠗⠁⠺⠊⠞⠎⠫⠢⠲⠲&quot; ";
+"tour_promo" = "⠨⠕ ⠞⠕⠍⠂ ⠟⠞⠕ ⠨⠺⠁⠎ ⠚⠙⠑⠞ ⠏⠕⠎⠇⠑ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊";
+
+"reg_text" = "<a href='/reg'>⠨⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫</a> ⠁⠅⠅⠁⠥⠝⠞⠁ ⠁⠃⠎⠕⠇⠳⠞⠝⠕ ⠃⠑⠎⠏⠇⠁⠞⠝⠁ ⠊ ⠵⠁⠯⠍⠡⠞ ⠝⠑ ⠃⠕⠇⠑⠑ ⠙⠺⠥⠓ ⠍⠊⠝⠥⠞";
+"ifnotlike_text" = "⠨⠺⠮ ⠺⠎⠑⠛⠙⠁ ⠍⠕⠚⠑⠞⠑ ⠥⠙⠁⠇⠊⠞⠾ ⠎⠺⠕⠯ ⠁⠅⠅⠁⠥⠝⠞";
+
+
+"tour_next" = "⠨⠙⠁⠇⠑⠑ →";
+"tour_reg" = "⠨⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫ →";
+
+
+"tour_section_1" = "⠨⠝⠁⠟⠁⠇⠕";
+"tour_section_2" = "⠨⠏⠗⠕⠋⠊⠇⠾";
+"tour_section_3" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"tour_section_4" = "⠨⠏⠕⠊⠎⠅";
+"tour_section_5" = "⠨⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"tour_section_6" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"tour_section_7" = "⠨⠝⠕⠺⠕⠎⠞⠝⠁⠫ ⠇⠑⠝⠞⠁";
+"tour_section_8" = "⠨⠛⠇⠕⠃⠁⠇⠾⠝⠁⠫ ⠇⠑⠝⠞⠁";
+"tour_section_9" = "⠨⠛⠗⠥⠏⠏⠮";
+"tour_section_10" = "⠨⠎⠕⠃⠮⠞⠊⠫";
+"tour_section_11" = "⠨⠞⠑⠍⠮ ⠊ ⠙⠊⠵⠁⠯⠝";
+"tour_section_12" = "⠨⠅⠁⠎⠞⠕⠍⠊⠵⠁⠉⠊⠫";
+"tour_section_13" = "⠨⠺⠁⠥⠟⠑⠗⠮";
+"tour_section_14" = "⠨⠍⠕⠃⠊⠇⠾⠝⠁⠫ ⠺⠑⠗⠎⠊⠫";
+
+
+"tour_section_1_title_1" = "⠨⠎ ⠟⠑⠛⠕ ⠝⠁⠟⠁⠞⠾⠢";
+"tour_section_1_text_1" = "⠨⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠫ ⠁⠅⠅⠁⠥⠝⠞⠁ ⠫⠺⠇⠫⠑⠞⠎⠫ ⠎⠁⠍⠮⠍ ⠏⠑⠗⠺⠮⠍ ⠊ ⠕⠎⠝⠕⠺⠝⠮⠍ ⠪⠞⠁⠏⠕⠍ ⠺ ⠝⠁⠟⠁⠇⠑ ⠺⠁⠱⠑⠛⠕ ⠏⠥⠞⠊ ⠝⠁ ⠙⠁⠝⠝⠕⠍ ⠎⠁⠯⠞⠑⠲";
+"tour_section_1_text_2" = "⠨⠙⠇⠫ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊ ⠺⠁⠍ ⠏⠕⠞⠗⠑⠃⠥⠑⠞⠎⠫ ⠺⠺⠑⠎⠞⠊ ⠊⠍⠫⠂ ⠨⠑⠤⠍⠁⠊⠇ ⠊ ⠏⠁⠗⠕⠇⠾⠲";
+"tour_section_1_text_3" = "<b>⠨⠏⠕⠍⠝⠊⠞⠑⠒</b> ⠨⠺⠁⠱ ⠨⠑⠤⠍⠁⠊⠇ ⠃⠥⠙⠑⠞ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠞⠾⠎⠫ ⠺ ⠅⠁⠟⠑⠎⠞⠺⠑ ⠇⠕⠛⠊⠝⠁ ⠙⠇⠫ ⠺⠓⠕⠙⠁ ⠝⠁ ⠎⠁⠯⠞⠲ ⠨⠞⠁⠅⠚⠑ ⠺⠮ ⠊⠍⠑⠑⠞⠑ ⠏⠕⠇⠝⠕⠑ ⠏⠗⠁⠺⠕ ⠝⠑ ⠥⠅⠁⠵⠮⠺⠁⠞⠾ ⠋⠁⠍⠊⠇⠊⠳ ⠏⠗⠊ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊⠲ ⠨⠺ ⠎⠇⠥⠟⠁⠑ ⠥⠞⠑⠗⠊ ⠏⠁⠗⠕⠇⠫ ⠙⠇⠫ ⠺⠓⠕⠙⠁ ⠝⠁ ⠎⠁⠯⠞⠂ ⠺⠕⠎⠏⠕⠇⠾⠵⠥⠯⠞⠑⠎⠾ ⠗⠁⠵⠙⠑⠇⠕⠍ <a href='/restore'>⠺⠕⠎⠎⠞⠁⠝⠕⠺⠇⠑⠝⠊⠫</a>";
+"tour_section_1_bottom_text_1" = "⠨⠗⠑⠛⠊⠎⠞⠗⠊⠗⠥⠫⠎⠾ ⠝⠁ ⠎⠁⠯⠞⠑⠂ ⠺⠮ ⠎⠕⠛⠇⠁⠱⠁⠑⠞⠑⠎⠾ ⠎ <a href='/terms'>⠏⠗⠁⠺⠊⠇⠁⠍⠊ ⠎⠁⠯⠞⠁</a> ⠊ <a href='/privacy'>⠏⠕⠇⠊⠞⠊⠅⠕⠯ ⠅⠕⠝⠋⠊⠙⠑⠝⠉⠊⠁⠇⠾⠝⠕⠎⠞⠊</a>";
+
+
+"tour_section_2_title_1" = "⠨⠺⠁⠱ ⠏⠗⠕⠋⠊⠇⠾";
+"tour_section_2_text_1_1" = "⠨⠏⠕⠎⠇⠑ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊ ⠝⠁ ⠎⠁⠯⠞⠑⠂ ⠺⠮ ⠁⠺⠞⠕⠍⠁⠞⠊⠟⠑⠎⠅⠊ ⠏⠕⠏⠁⠙⠡⠞⠑ ⠺ <b>⠎⠺⠕⠯</b> ⠏⠗⠕⠋⠊⠇⠾";
+"tour_section_2_text_1_2" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠑⠛⠕ ⠛⠙⠑ ⠥⠛⠕⠙⠝⠕ ⠊ ⠺ ⠇⠳⠃⠕⠑ ⠺⠗⠑⠍⠫⠂ ⠅⠕⠛⠙⠁ ⠺⠮ ⠎⠁⠍⠊ ⠪⠞⠕⠛⠕ ⠏⠕⠚⠑⠇⠁⠑⠞⠑⠲";
+"tour_section_2_text_1_3" = "<b>⠨⠎⠕⠺⠑⠞⠒</b> ⠨⠟⠞⠕⠃⠮ ⠺⠁⠱ ⠏⠗⠕⠋⠊⠇⠾ ⠺⠮⠛⠇⠫⠙⠑⠇ ⠅⠗⠁⠎⠊⠺⠕ ⠊ ⠏⠗⠑⠵⠑⠝⠞⠁⠃⠑⠇⠾⠝⠕⠂ ⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠑⠛⠕ ⠵⠁⠏⠕⠇⠝⠊⠞⠾ ⠅⠁⠅⠕⠯⠤⠇⠊⠃⠕ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠑⠯ ⠊⠇⠊ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠳⠂ ⠅⠕⠞⠕⠗⠁⠫ ⠏⠕⠙⠟⠑⠗⠅⠝⠡⠞⠂ ⠝⠁⠏⠗⠊⠍⠑⠗⠂ ⠺⠁⠱ ⠛⠇⠥⠃⠕⠅⠊⠯ ⠺⠝⠥⠞⠗⠑⠝⠝⠊⠯ ⠍⠊⠗⠲";
+"tour_section_2_bottom_text_1" = "⠨⠺⠮ ⠑⠙⠊⠝⠎⠞⠺⠑⠝⠝⠮⠯⠂ ⠅⠞⠕ ⠗⠑⠱⠁⠑⠞⠂ ⠎⠅⠕⠇⠾⠅⠕ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠊ ⠺⠁⠱⠊ ⠙⠗⠥⠵⠾⠫ ⠙⠕⠇⠚⠝⠮ ⠥⠵⠝⠁⠞⠾ ⠕ ⠺⠁⠎⠲";
+"tour_section_2_title_2" = "⠨⠵⠁⠙⠁⠯⠞⠑ ⠎⠺⠕⠊ ⠝⠁⠎⠞⠗⠕⠯⠅⠊ ⠎⠺⠕⠑⠯ ⠏⠗⠊⠺⠁⠞⠝⠕⠎⠞⠊";
+"tour_section_2_text_2_1" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠕⠏⠗⠑⠙⠑⠇⠊⠞⠾⠂ ⠅⠞⠕ ⠊⠍⠑⠝⠝⠕ ⠍⠕⠚⠑⠞ ⠊⠍⠑⠞⠾ ⠙⠕⠎⠞⠥⠏ ⠅ ⠕⠏⠗⠑⠙⠑⠇⠑⠝⠝⠮⠍ ⠞⠊⠏⠁⠍ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠊⠂ ⠗⠁⠵⠙⠑⠇⠁⠍ ⠊ ⠺⠕⠵⠍⠕⠚⠝⠕⠎⠞⠫⠍ ⠎⠺⠫⠵⠁⠞⠾⠎⠫ ⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠑⠲";
+"tour_section_2_text_2_2" = "⠨⠺⠮ ⠊⠍⠑⠑⠞⠑ ⠏⠕⠇⠝⠕⠑ ⠏⠗⠁⠺⠕ ⠵⠁⠅⠗⠮⠞⠾ ⠙⠕⠎⠞⠥⠏ ⠅ ⠎⠺⠕⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠑ ⠕⠞ ⠏⠕⠊⠎⠅⠕⠺⠮⠓ ⠎⠊⠎⠞⠑⠍ ⠊ ⠝⠑⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠕⠺⠁⠝⠝⠮⠓ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯⠲";
+"tour_section_2_text_2_3" = "<b>⠨⠏⠕⠍⠝⠊⠞⠑⠒</b> ⠺ ⠃⠥⠙⠥⠭⠑⠍ ⠝⠁⠎⠞⠗⠕⠯⠅⠊ ⠏⠗⠊⠺⠁⠞⠝⠕⠎⠞⠊ ⠃⠥⠙⠥⠞ ⠗⠁⠎⠱⠊⠗⠫⠞⠾⠎⠫⠲";
+"tour_section_2_title_3" = "⠨⠏⠑⠗⠎⠕⠝⠁⠇⠾⠝⠮⠯ ⠁⠙⠗⠑⠎ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"tour_section_2_text_3_1" = "⠨⠏⠕⠎⠇⠑ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊ ⠎⠞⠗⠁⠝⠊⠉⠮⠂ ⠺⠁⠍ ⠺⠮⠙⠁⠡⠞⠎⠫ ⠏⠑⠗⠎⠕⠝⠁⠇⠾⠝⠮⠯ ⠨⠊⠨⠙ ⠺⠊⠙⠁ <b>@⠊⠙⠼⠁⠃⠉⠙⠑</b>";
+"tour_section_2_text_3_2" = "<b>⠨⠎⠞⠁⠝⠙⠁⠗⠞⠝⠮⠯ ⠨⠊⠨⠙</b>⠂ ⠅⠕⠞⠕⠗⠮⠯ ⠃⠮⠇ ⠏⠕⠇⠥⠟⠑⠝ ⠏⠕⠎⠇⠑ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊⠂ <b>⠊⠵⠍⠑⠝⠊⠞⠾ ⠝⠑⠇⠾⠵⠫</b>";
+"tour_section_2_text_3_3" = "⠨⠝⠕ ⠺ ⠝⠁⠎⠞⠗⠕⠯⠅⠁⠓ ⠎⠺⠕⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠮ ⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠏⠗⠊⠺⠫⠵⠁⠞⠾ ⠎⠺⠕⠯ ⠏⠑⠗⠎⠕⠝⠁⠇⠾⠝⠮⠯ ⠁⠙⠗⠑⠎ ⠊ ⠪⠞⠕⠞ ⠁⠙⠗⠑⠎ <b>⠍⠕⠚⠝⠕ ⠃⠥⠙⠑⠞ ⠊⠵⠍⠑⠝⠊⠞⠾</b> ⠺ ⠇⠳⠃⠕⠑ ⠺⠗⠑⠍⠫";
+"tour_section_2_text_3_4" = "<b>⠨⠎⠕⠺⠑⠞⠒</b> ⠨⠍⠕⠚⠝⠕ ⠵⠁⠝⠊⠍⠁⠞⠾ ⠇⠳⠃⠕⠯ ⠎⠺⠕⠃⠕⠙⠝⠮⠯ ⠁⠙⠗⠑⠎⠂ ⠙⠇⠊⠝⠁ ⠅⠕⠞⠕⠗⠕⠛⠕ ⠝⠑ ⠍⠑⠝⠾⠱⠑ ⠼⠑ ⠎⠊⠍⠺⠕⠇⠕⠺⠲ ⠨⠁⠺⠕⠎⠾ ⠅⠁⠅⠕⠯⠤⠝⠊⠃⠥⠙⠾ ⠅⠗⠥⠞⠕⠯ ⠵⠁⠯⠍⠡⠞⠑ ⠒⠶";
+"tour_section_2_bottom_text_2" = "<i>⠨⠏⠕⠙⠙⠑⠗⠚⠊⠺⠁⠑⠞⠎⠫ ⠥⠎⠞⠁⠝⠕⠺⠅⠁ ⠇⠳⠃⠕⠛⠕ ⠅⠕⠗⠕⠞⠅⠕⠛⠕ ⠁⠙⠗⠑⠎⠁ ⠊⠵ ⠇⠁⠞⠊⠝⠎⠅⠊⠓ ⠍⠁⠇⠑⠝⠾⠅⠊⠓ ⠃⠥⠅⠺⠆ ⠁⠙⠗⠑⠎ ⠍⠕⠚⠑⠞ ⠎⠕⠙⠑⠗⠚⠁⠞⠾ ⠉⠊⠋⠗⠮ ⠶⠝⠑ ⠺ ⠝⠁⠟⠁⠇⠑⠶⠂ ⠞⠕⠟⠅⠊ ⠊ ⠝⠊⠚⠝⠊⠑ ⠏⠕⠙⠟⠡⠗⠅⠊⠺⠁⠝⠊⠫ ⠶⠝⠑ ⠺ ⠝⠁⠟⠁⠇⠑ ⠊⠇⠊ ⠅⠕⠝⠉⠑⠶</i>";
+"tour_section_2_title_4" = "⠨⠎⠞⠑⠝⠁";
+
+
+"tour_section_3_title_1" = "⠨⠙⠑⠇⠊⠞⠑⠎⠾ ⠎⠺⠕⠊⠍⠊ ⠋⠕⠞⠕⠍⠕⠍⠑⠝⠞⠁⠍⠊";
+"tour_section_3_text_1" = "⠨⠗⠁⠵⠙⠑⠇ &quot;⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊&quot; ⠙⠕⠎⠞⠥⠏⠑⠝ ⠺ ⠺⠁⠱⠑⠍ ⠏⠗⠕⠋⠊⠇⠑ ⠎⠗⠁⠵⠥ ⠚⠑ ⠎ ⠍⠕⠍⠑⠝⠞⠁ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊⠲";
+"tour_section_3_text_2" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠏⠗⠕⠎⠍⠁⠞⠗⠊⠺⠁⠞⠾ ⠋⠕⠞⠕⠁⠇⠾⠃⠕⠍⠮ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯ ⠊ ⠎⠕⠵⠙⠁⠺⠁⠞⠾ ⠎⠺⠕⠊ ⠎⠕⠃⠎⠞⠺⠑⠝⠝⠮⠑⠲";
+"tour_section_3_text_3" = "⠨⠙⠕⠎⠞⠥⠏ ⠅⠕ ⠺⠎⠑⠍ ⠺⠁⠱⠊⠍ ⠋⠕⠞⠕⠁⠇⠾⠃⠕⠍⠁⠍ ⠙⠇⠫ ⠙⠗⠥⠛⠊⠓ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯ ⠗⠑⠛⠥⠇⠊⠗⠥⠑⠞⠎⠫ ⠺ ⠝⠁⠎⠞⠗⠕⠯⠅⠁⠓ ⠏⠗⠊⠺⠁⠞⠝⠕⠎⠞⠊ ⠎⠞⠗⠁⠝⠊⠉⠮⠲";
+"tour_section_3_bottom_text_1" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠎⠕⠵⠙⠁⠺⠁⠞⠾ ⠝⠑⠕⠛⠗⠁⠝⠊⠟⠑⠝⠝⠕⠑ ⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕ ⠋⠕⠞⠕⠁⠇⠾⠃⠕⠍⠕⠺ ⠎ ⠺⠁⠱⠊⠓ ⠏⠥⠞⠑⠱⠑⠎⠞⠺⠊⠯ ⠊⠇⠊ ⠅⠁⠅⠊⠓⠤⠇⠊⠃⠕ ⠎⠕⠃⠮⠞⠊⠯⠂ ⠊⠇⠊ ⠏⠗⠕⠎⠞⠕ ⠓⠗⠁⠝⠊⠞⠾ ⠍⠑⠍⠮";
+
+
+"tour_section_4_title_1" = "⠨⠏⠕⠊⠎⠅";
+"tour_section_4_text_1" = "⠨⠗⠁⠵⠙⠑⠇ &quot;⠨⠏⠕⠊⠎⠅&quot; ⠏⠕⠵⠺⠕⠇⠫⠑⠞ ⠊⠎⠅⠁⠞⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯ ⠊ ⠛⠗⠥⠏⠏⠮⠲";
+"tour_section_4_text_2" = "⠨⠙⠁⠝⠝⠮⠯ ⠗⠁⠵⠙⠑⠇ ⠎⠁⠯⠞⠁ ⠎⠕ ⠺⠗⠑⠍⠑⠝⠑⠍ ⠃⠥⠙⠑⠞ ⠥⠇⠥⠟⠱⠁⠞⠾⠎⠫⠲";
+"tour_section_4_text_3" = "⠨⠙⠇⠫ ⠝⠁⠟⠁⠇⠁ ⠏⠕⠊⠎⠅⠁ ⠝⠥⠚⠝⠕ ⠵⠝⠁⠞⠾ ⠊⠍⠫ ⠶⠊⠇⠊ ⠋⠁⠍⠊⠇⠊⠳⠶ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫⠆ ⠁ ⠑⠎⠇⠊ ⠊⠭⠑⠞⠑ ⠛⠗⠥⠏⠏⠥⠂ ⠞⠕ ⠝⠥⠚⠝⠕ ⠵⠝⠁⠞⠾ ⠑⠡ ⠝⠁⠵⠺⠁⠝⠊⠑⠲";
+"tour_section_4_title_2" = "⠨⠃⠮⠎⠞⠗⠮⠯ ⠏⠕⠊⠎⠅";
+"tour_section_4_text_4" = "⠨⠑⠎⠇⠊ ⠺⠮ ⠓⠕⠞⠊⠞⠑ ⠅⠁⠅⠤⠇⠊⠃⠕ ⠎⠪⠅⠕⠝⠕⠍⠊⠞⠾ ⠺⠗⠑⠍⠫⠂ ⠞⠕ ⠎⠞⠗⠕⠅⠁ ⠏⠕⠊⠎⠅⠁ ⠙⠕⠎⠞⠥⠏⠝⠁ ⠊ ⠺ ⠱⠁⠏⠅⠑ ⠎⠁⠯⠞⠁";
+
+
+"tour_section_5_title_1" = "⠨⠵⠁⠛⠗⠥⠚⠁⠯⠞⠑ ⠊ ⠙⠑⠇⠊⠞⠑⠎⠾ ⠺⠊⠙⠑⠕ ⠎⠕ ⠎⠺⠕⠊⠍⠊ ⠙⠗⠥⠵⠾⠫⠍⠊⠖";
+"tour_section_5_text_1" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠵⠁⠛⠗⠥⠚⠁⠞⠾ ⠝⠑⠕⠛⠗⠁⠝⠊⠟⠑⠝⠝⠕⠑ ⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕ ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠑⠯ ⠊ ⠅⠇⠊⠏⠕⠺";
+"tour_section_5_text_2" = "⠨⠗⠁⠵⠙⠑⠇ &quot;⠨⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊&quot; ⠗⠑⠛⠥⠇⠊⠗⠥⠑⠞⠎⠫ ⠝⠁⠎⠞⠗⠕⠯⠅⠁⠍⠊ ⠏⠗⠊⠺⠁⠞⠝⠕⠎⠞⠊";
+"tour_section_5_bottom_text_1" = "⠨⠺⠊⠙⠑⠕ ⠍⠕⠚⠝⠕ ⠵⠁⠛⠗⠥⠚⠁⠞⠾ ⠍⠊⠝⠥⠫ ⠗⠁⠵⠙⠑⠇ &quot;⠨⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊&quot; ⠟⠑⠗⠑⠵ ⠕⠃⠮⠟⠝⠕⠑ ⠏⠗⠊⠅⠗⠑⠏⠇⠑⠝⠊⠑ ⠅ ⠝⠕⠺⠕⠯ ⠵⠁⠏⠊⠎⠊ ⠝⠁ ⠎⠞⠑⠝⠑⠒";
+"tour_section_5_title_2" = "⠨⠊⠍⠏⠕⠗⠞⠊⠗⠕⠺⠁⠝⠊⠑ ⠺⠊⠙⠑⠕ ⠎ ⠨⠽⠕⠥⠨⠞⠥⠃⠑";
+"tour_section_5_text_3" = "⠨⠅⠗⠕⠍⠑ ⠵⠁⠛⠗⠥⠵⠅⠊ ⠺⠊⠙⠑⠕ ⠝⠁⠏⠗⠫⠍⠥⠳⠂ ⠎⠁⠯⠞ ⠏⠕⠙⠙⠑⠗⠚⠊⠺⠁⠑⠞ ⠊ ⠺⠎⠞⠗⠁⠊⠺⠁⠝⠊⠑ ⠺⠊⠙⠑⠕ ⠊⠵ ⠨⠽⠕⠥⠨⠞⠥⠃⠑";
+
+
+"tour_section_6_title_1" = "⠨⠎⠇⠥⠱⠁⠯⠞⠑ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"tour_section_6_text_1" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠎⠇⠥⠱⠁⠞⠾ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊ ⠺ ⠗⠁⠵⠙⠑⠇⠑ \"⠨⠍⠕⠊ ⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊\"";
+"tour_section_6_text_2" = "⠨⠪⠞⠕⠞ ⠗⠁⠵⠙⠑⠇ ⠞⠁⠅⠚⠑ ⠗⠑⠛⠥⠇⠊⠗⠥⠑⠞⠎⠫ ⠝⠁⠎⠞⠗⠕⠯⠅⠁⠍⠊ ⠏⠗⠊⠺⠁⠞⠝⠕⠎⠞⠊";
+"tour_section_6_text_3" = "⠨⠎⠁⠍⠮⠑ ⠏⠗⠕⠎⠇⠥⠱⠊⠺⠁⠑⠍⠮⠑ ⠏⠑⠎⠝⠊ ⠝⠁⠓⠕⠙⠫⠞⠎⠫ ⠺⠕ ⠺⠅⠇⠁⠙⠅⠑ \"⠨⠏⠕⠏⠥⠇⠫⠗⠝⠕⠑\"⠂ ⠁ ⠝⠑⠙⠁⠺⠝⠕ ⠵⠁⠛⠗⠥⠚⠑⠝⠝⠮⠑ ⠤ ⠺⠕ ⠺⠅⠇⠁⠙⠅⠑ \"⠨⠝⠕⠺⠕⠑\"";
+"tour_section_6_text_4" = "⠨⠟⠞⠕⠃⠮ ⠙⠕⠃⠁⠺⠊⠞⠾ ⠏⠑⠎⠝⠳ ⠺ ⠎⠺⠕⠳ ⠅⠕⠇⠇⠑⠅⠉⠊⠳⠂ ⠝⠁⠺⠑⠙⠊⠞⠑ ⠝⠁ ⠝⠑⠡ ⠊ ⠝⠁⠚⠍⠊⠞⠑ ⠝⠁ ⠏⠇⠳⠎⠲ ⠨⠝⠁⠯⠞⠊ ⠝⠥⠚⠝⠥⠳ ⠏⠑⠎⠝⠳ ⠍⠕⠚⠝⠕ ⠺ ⠏⠕⠊⠎⠅⠑";
+"tour_section_6_text_5" = "⠨⠑⠎⠇⠊ ⠺⠮ ⠝⠑ ⠍⠕⠚⠑⠞⠑ ⠝⠁⠯⠞⠊ ⠝⠥⠚⠝⠥⠳ ⠏⠑⠎⠝⠳⠂ ⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠑⠡ ⠎⠁⠍⠕⠎⠞⠕⠫⠞⠑⠇⠾⠝⠕";
+"tour_section_6_bottom_text_1" = "<b>⠨⠺⠁⠚⠝⠕⠒</b> ⠏⠑⠎⠝⠫ ⠝⠑ ⠙⠕⠇⠚⠝⠁ ⠝⠁⠗⠥⠱⠁⠞⠾ ⠁⠺⠞⠕⠗⠎⠅⠊⠑ ⠏⠗⠁⠺⠁";
+"tour_section_6_title_2" = "⠨⠎⠕⠵⠙⠁⠺⠁⠯⠞⠑ ⠏⠇⠑⠯⠇⠊⠎⠞⠮";
+"tour_section_6_text_6" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠎⠕⠵⠙⠁⠺⠁⠞⠾ ⠎⠃⠕⠗⠝⠊⠅⠊ ⠞⠗⠑⠅⠕⠺ ⠺⠕ ⠺⠅⠇⠁⠙⠅⠑ \"⠨⠍⠕⠊ ⠏⠇⠑⠯⠇⠊⠎⠞⠮\"";
+"tour_section_6_text_7" = "⠨⠍⠕⠚⠝⠕ ⠞⠁⠅⠚⠑ ⠙⠕⠃⠁⠺⠇⠫⠞⠾ ⠟⠥⠚⠊⠑ ⠏⠇⠑⠯⠇⠊⠎⠞⠮ ⠺ ⠎⠺⠕⠳ ⠅⠕⠇⠇⠑⠅⠉⠊⠳";
+
+
+"tour_section_7_title_1" = "⠨⠎⠇⠑⠙⠊⠞⠑ ⠵⠁ ⠞⠑⠍⠂ ⠟⠞⠕ ⠏⠊⠱⠥⠞ ⠺⠁⠱⠊ ⠙⠗⠥⠵⠾⠫";
+"tour_section_7_text_1" = "⠨⠗⠁⠵⠙⠑⠇ &quot;⠨⠍⠕⠊ ⠨⠝⠕⠺⠕⠎⠞⠊&quot; ⠗⠁⠵⠙⠑⠇⠫⠑⠞⠎⠫ ⠝⠁ ⠙⠺⠁ ⠞⠊⠏⠁⠒ ⠇⠕⠅⠁⠇⠾⠝⠁⠫ ⠇⠑⠝⠞⠁ ⠊ ⠛⠇⠕⠃⠁⠇⠾⠝⠁⠫ ⠇⠑⠝⠞⠁";
+"tour_section_7_text_2" = "⠨⠺ ⠇⠕⠅⠁⠇⠾⠝⠕⠯ ⠇⠑⠝⠞⠑ ⠃⠥⠙⠥⠞ ⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾⠎⠫ ⠝⠕⠺⠕⠎⠞⠊ ⠞⠕⠇⠾⠅⠕ ⠺⠁⠱⠊⠓ ⠙⠗⠥⠵⠑⠯ ⠊ ⠛⠗⠥⠏⠏";
+"tour_section_7_bottom_text_1" = "⠨⠝⠊⠅⠁⠅⠕⠯ ⠎⠊⠎⠞⠑⠍⠮ ⠗⠑⠅⠕⠍⠑⠝⠙⠁⠉⠊⠯⠲ <b>⠨⠎⠺⠕⠳ ⠇⠑⠝⠞⠥ ⠝⠕⠺⠕⠎⠞⠑⠯ ⠋⠕⠗⠍⠊⠗⠥⠑⠞⠑ ⠞⠕⠇⠾⠅⠕ ⠺⠮⠲</b>";
+
+
+"tour_section_8_title_1" = "⠨⠎⠇⠑⠙⠊⠞⠑ ⠵⠁ ⠞⠑⠍⠂ ⠅⠁⠅⠊⠑ ⠞⠑⠍⠮ ⠕⠃⠎⠥⠚⠙⠁⠳⠞ ⠝⠁ ⠎⠁⠯⠞⠑";
+"tour_section_8_text_1" = "⠨⠺ ⠛⠇⠕⠃⠁⠇⠾⠝⠕⠯ ⠇⠑⠝⠞⠑ ⠝⠕⠺⠕⠎⠞⠑⠯ ⠃⠥⠙⠥⠞ ⠏⠕⠅⠁⠵⠮⠺⠁⠞⠾⠎⠫ ⠵⠁⠏⠊⠎⠊ ⠺⠎⠑⠓ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯ ⠎⠁⠯⠞⠁ ⠊ ⠛⠗⠥⠏⠏";
+"tour_section_8_text_2" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗ ⠙⠁⠝⠝⠕⠛⠕ ⠗⠁⠵⠙⠑⠇⠁ ⠍⠕⠚⠑⠞ ⠝⠑ ⠗⠑⠅⠕⠍⠑⠝⠙⠕⠺⠁⠞⠾⠎⠫ ⠙⠇⠫ ⠟⠥⠺⠎⠞⠺⠊⠞⠑⠇⠾⠝⠮⠓ ⠊ ⠗⠁⠝⠊⠍⠮⠓ ⠇⠳⠙⠑⠯";
+"tour_section_8_bottom_text_1" = "⠨⠙⠊⠵⠁⠯⠝ ⠛⠇⠕⠃⠁⠇⠾⠝⠕⠯ ⠇⠑⠝⠞⠮ ⠏⠕ ⠙⠊⠵⠁⠯⠝⠥ ⠝⠊⠅⠁⠅ ⠝⠑ ⠕⠞⠇⠊⠟⠁⠑⠞⠎⠫ ⠕⠞ ⠇⠕⠅⠁⠇⠾⠝⠕⠯";
+"tour_section_8_bottom_text_2" = "⠨⠺ ⠇⠑⠝⠞⠑ ⠑⠎⠞⠾ ⠍⠝⠕⠚⠑⠎⠞⠺⠕ ⠞⠊⠏⠕⠺ ⠅⠕⠝⠞⠑⠝⠞⠁⠒ ⠝⠁⠟⠊⠝⠁⠫ ⠕⠞ ⠕⠃⠮⠟⠝⠮⠓ ⠋⠕⠞⠕ ⠊ ⠺⠊⠙⠑⠕⠂ ⠊ ⠵⠁⠅⠁⠝⠟⠊⠺⠁⠫ ⠁⠝⠕⠝⠊⠍⠝⠮⠍⠊ ⠏⠕⠎⠞⠁⠍⠊ ⠊ ⠕⠏⠗⠕⠎⠁⠍⠊";
+
+
+"tour_section_9_title_1" = "⠨⠎⠕⠵⠙⠁⠺⠁⠯⠞⠑ ⠛⠗⠥⠏⠏⠮⠖";
+"tour_section_9_text_1" = "⠨⠝⠁ ⠎⠁⠯⠞⠑ ⠥⠚⠑ ⠊⠍⠑⠳⠞⠎⠫ ⠞⠮⠎⠫⠟⠊ ⠛⠗⠥⠏⠏⠂ ⠏⠕⠎⠺⠫⠭⠡⠝⠝⠮⠑ ⠗⠁⠵⠇⠊⠟⠝⠮⠍ ⠞⠑⠍⠁⠍ ⠊ ⠅⠁⠅⠊⠍⠤⠇⠊⠃⠕ ⠋⠁⠝⠁⠞⠎⠅⠊⠍ ⠕⠃⠷⠑⠙⠊⠝⠑⠝⠊⠫⠍";
+"tour_section_9_text_2" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠏⠗⠊⠎⠕⠑⠙⠊⠝⠫⠞⠾⠎⠫ ⠅ ⠇⠳⠃⠕⠯ ⠛⠗⠥⠏⠏⠑⠲ ⠨⠁ ⠑⠎⠇⠊ ⠝⠑ ⠝⠁⠱⠇⠊ ⠏⠕⠙⠓⠕⠙⠫⠭⠥⠳⠂ ⠞⠕ ⠍⠕⠚⠝⠕ ⠎⠕⠵⠙⠁⠺⠁⠞⠾ ⠊ ⠎⠺⠕⠳";
+"tour_section_9_text_3" = "⠨⠅⠁⠚⠙⠁⠫ ⠛⠗⠥⠏⠏⠁ ⠊⠍⠑⠑⠞ ⠎⠺⠕⠯ ⠗⠁⠵⠙⠑⠇ ⠺⠊⠅⠊⠤⠎⠞⠗⠁⠝⠊⠉⠂ ⠋⠕⠞⠕⠁⠇⠾⠃⠕⠍⠕⠺⠂ ⠃⠇⠕⠅ ⠎⠎⠮⠇⠕⠅ ⠊ ⠕⠃⠎⠥⠚⠙⠑⠝⠊⠯";
+"tour_section_9_title_2" = "⠨⠥⠏⠗⠁⠺⠇⠫⠯⠞⠑ ⠎⠺⠕⠑⠯ ⠛⠗⠥⠏⠏⠕⠯ ⠺⠍⠑⠎⠞⠑ ⠎ ⠙⠗⠥⠛⠕⠍";
+"tour_section_9_text_2_1" = "⠨⠥⠏⠗⠁⠺⠇⠑⠝⠊⠑ ⠛⠗⠥⠏⠏⠕⠯ ⠕⠎⠥⠭⠑⠎⠞⠺⠇⠫⠑⠞⠎⠫ ⠺ ⠗⠁⠵⠙⠑⠇⠑ &quot;⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠛⠗⠥⠏⠏⠥&quot; ⠏⠕⠙ ⠁⠺⠁⠞⠁⠗⠕⠍ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁";
+"tour_section_9_text_2_2" = "⠨⠎⠕⠵⠙⠁⠯⠞⠑ ⠅⠕⠍⠁⠝⠙⠥ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠺ ⠊⠵ ⠕⠃⠮⠟⠝⠮⠓ ⠥⠟⠁⠎⠞⠝⠊⠅⠕⠺ ⠊⠇⠊ ⠞⠑⠓⠂ ⠅⠕⠍⠥ ⠺⠮ ⠙⠕⠺⠑⠗⠫⠑⠞⠑";
+"tour_section_9_text_2_3" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠎⠅⠗⠮⠞⠾ ⠝⠥⠚⠝⠕⠛⠕ ⠨⠺⠁⠍ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁⠂ ⠟⠞⠕⠃⠮ ⠕⠝ ⠝⠊⠛⠙⠑ ⠝⠑ ⠏⠕⠅⠁⠵⠮⠺⠁⠇⠎⠫ ⠺ ⠏⠗⠑⠙⠑⠇⠁⠓ ⠺⠁⠱⠑⠯ ⠛⠗⠥⠏⠏⠮";
+"tour_section_9_bottom_text_1" = "⠨⠗⠁⠵⠙⠑⠇ &quot;⠨⠍⠕⠊ ⠨⠛⠗⠥⠏⠏⠮&quot; ⠝⠁⠓⠕⠙⠊⠞⠎⠫ ⠺ ⠇⠑⠺⠕⠍ ⠍⠑⠝⠳ ⠎⠁⠯⠞⠁";
+"tour_section_9_bottom_text_2" = "⠨⠏⠗⠊⠍⠑⠗ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁";
+"tour_section_9_bottom_text_3" = "⠨⠛⠗⠥⠏⠏⠮ ⠟⠁⠎⠞⠕ ⠏⠗⠑⠙⠎⠞⠁⠺⠇⠫⠳⠞ ⠎⠕⠃⠕⠯ ⠗⠑⠁⠇⠾⠝⠮⠑ ⠕⠗⠛⠁⠝⠊⠵⠁⠉⠊⠊⠂ ⠟⠇⠑⠝⠮ ⠅⠕⠞⠕⠗⠮⠓ ⠓⠕⠞⠫⠞ ⠕⠎⠞⠁⠺⠁⠞⠾⠎⠫ ⠝⠁ ⠎⠺⠫⠵⠊ ⠎⠕ ⠎⠺⠕⠑⠯ ⠁⠥⠙⠊⠞⠕⠗⠊⠑⠯";
+
+
+"tour_section_10_title_1" = "⠨⠥⠏⠎";
+"tour_section_10_text_1" = "⠨⠫ ⠃⠮⠇ ⠃⠮ ⠕⠟⠑⠝⠾ ⠗⠁⠙ ⠎⠙⠑⠇⠁⠞⠾ ⠞⠥⠞⠕⠗⠊⠁⠇ ⠏⠕ ⠪⠞⠕⠍⠥ ⠗⠁⠵⠙⠑⠇⠥⠂ ⠝⠕ ⠗⠁⠵⠙⠑⠇ ⠝⠁⠓⠕⠙⠊⠞⠎⠫ ⠝⠁ ⠪⠞⠁⠏⠑ ⠗⠁⠵⠗⠁⠃⠕⠞⠅⠊⠲ ⠨⠁ ⠎⠑⠯⠟⠁⠎ ⠍⠮ ⠏⠕⠅⠁ ⠪⠞⠕⠞ ⠗⠁⠵⠙⠑⠇ ⠞⠥⠞⠕⠗⠊⠁⠇⠁ ⠏⠗⠕⠏⠥⠎⠞⠊⠍ ⠊ ⠏⠕⠯⠙⠡⠍ ⠙⠁⠇⠾⠱⠑⠲⠲⠲";
+
+
+"tour_section_11_title_1" = "⠨⠞⠑⠍⠮ ⠕⠋⠕⠗⠍⠇⠑⠝⠊⠫";
+"tour_section_11_text_1" = "⠨⠏⠕⠎⠇⠑ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊⠂ ⠺ ⠅⠁⠟⠑⠎⠞⠺⠑ ⠕⠋⠕⠗⠍⠇⠑⠝⠊⠫ ⠥ ⠺⠁⠎ ⠃⠥⠙⠑⠞ ⠥⠎⠞⠁⠝⠕⠺⠇⠑⠝⠁ ⠎⠞⠁⠝⠙⠁⠗⠞⠝⠁⠫ ⠞⠑⠍⠁";
+"tour_section_11_text_2" = "⠨⠝⠑⠅⠕⠞⠕⠗⠮⠓ ⠝⠕⠺⠮⠓ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯ ⠍⠕⠚⠑⠞ ⠎⠇⠑⠛⠅⠁ ⠕⠞⠏⠥⠛⠝⠥⠞⠾ ⠝⠮⠝⠑⠱⠝⠫⠫ ⠎⠞⠕⠅⠕⠺⠁⠫ ⠞⠑⠍⠁⠂ ⠅⠕⠞⠕⠗⠁⠫ ⠺⠑⠑⠞ ⠎⠕⠺⠎⠑⠍ ⠥⠚ ⠙⠗⠑⠺⠝⠕⠎⠞⠾⠳";
+"tour_section_11_text_3" = "<b>⠨⠝⠕ ⠝⠑ ⠃⠑⠙⠁⠒</b> ⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠎⠕⠵⠙⠁⠞⠾ ⠎⠺⠕⠳ ⠞⠑⠍⠥ ⠙⠇⠫ ⠎⠁⠯⠞⠁⠂ ⠕⠵⠝⠁⠅⠕⠍⠊⠺⠱⠊⠎⠾ ⠎ <a href='https://openvk.org/dev'>⠙⠕⠅⠥⠍⠑⠝⠞⠁⠉⠊⠑⠯</a> ⠊⠇⠊ ⠺⠮⠃⠗⠁⠞⠾ ⠥⠚⠑ ⠎⠥⠭⠑⠎⠞⠺⠥⠳⠭⠥⠳ ⠊⠵ ⠅⠁⠞⠁⠇⠕⠛⠁";
+"tour_section_11_bottom_text_1" = "⠨⠅⠁⠞⠁⠇⠕⠛ ⠞⠑⠍ ⠙⠕⠎⠞⠥⠏⠑⠝ ⠺ ⠗⠁⠵⠙⠑⠇⠑ &quot;⠨⠍⠕⠊ ⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊&quot; ⠺⠕ ⠺⠅⠇⠁⠙⠅⠑ &quot;⠨⠊⠝⠞⠑⠗⠋⠑⠯⠎&quot; ";
+"tour_section_11_wordart" = "<img src='/assets/packages/static/openvk/img/tour/wordart.png' width='65%'>";
+
+"tour_section_12_title_1" = "⠨⠋⠕⠝ ⠏⠗⠕⠋⠊⠇⠫ ⠊ ⠛⠗⠥⠏⠏⠮";
+"tour_section_12_text_1" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠥⠎⠞⠁⠝⠕⠺⠊⠞⠾ ⠙⠺⠁ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠫ ⠺ ⠅⠁⠟⠑⠎⠞⠺⠑ ⠋⠕⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"tour_section_12_text_2" = "⠨⠕⠝⠊ ⠃⠥⠙⠥⠞ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾⠎⠫ ⠏⠕ ⠃⠕⠅⠁⠍ ⠥ ⠞⠑⠓⠂ ⠅⠞⠕ ⠵⠁⠯⠙⠡⠞ ⠝⠁ ⠺⠁⠱⠥ ⠎⠞⠗⠁⠝⠊⠉⠥";
+"tour_section_12_text_3" = "<b>⠨⠎⠕⠺⠑⠞⠒</b> ⠏⠑⠗⠑⠙ ⠥⠎⠞⠁⠝⠕⠺⠅⠕⠯ ⠋⠕⠝⠁⠂ ⠏⠕⠪⠅⠎⠏⠑⠗⠊⠍⠑⠝⠞⠊⠗⠥⠯⠞⠑ ⠎ ⠗⠁⠵⠍⠑⠞⠅⠕⠯⠒ ⠏⠕⠏⠗⠕⠃⠥⠯⠞⠑ ⠕⠞⠵⠑⠗⠅⠁⠇⠊⠞⠾ ⠃⠥⠙⠥⠭⠥⠳ ⠋⠕⠝⠕⠺⠥⠳ ⠅⠁⠗⠞⠊⠝⠅⠥⠂ ⠊⠇⠊ ⠺⠕⠕⠃⠭⠑ ⠏⠗⠕⠎⠞⠕ ⠎⠕⠵⠙⠁⠯⠞⠑ ⠅⠗⠁⠎⠊⠺⠮⠯ ⠛⠗⠁⠙⠊⠑⠝⠞";
+"tour_section_12_title_2" = "⠨⠁⠺⠁⠞⠁⠗⠮";
+"tour_section_12_text_2_1" = "⠨⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠵⠁⠙⠁⠞⠾ ⠺⠁⠗⠊⠁⠝⠞ ⠏⠕⠅⠁⠵⠁ ⠁⠺⠁⠞⠁⠗⠁ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫⠒ ⠎⠞⠁⠝⠙⠁⠗⠞⠝⠕⠑⠂ ⠵⠁⠅⠗⠥⠛⠇⠡⠝⠝⠮⠑ ⠊ ⠅⠺⠁⠙⠗⠁⠞⠝⠮⠑ ⠶⠼⠁⠒⠼⠁⠶";
+"tour_section_12_text_2_2" = "⠨⠙⠁⠝⠝⠮⠑ ⠝⠁⠎⠞⠗⠕⠯⠅⠊ ⠃⠥⠙⠥⠞ ⠺⠊⠙⠝⠮ ⠞⠕⠇⠾⠅⠕ ⠺⠁⠍";
+"tour_section_12_title_3" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠝⠊⠑ ⠇⠑⠺⠕⠛⠕ ⠍⠑⠝⠳";
+"tour_section_12_text_3_1" = "⠨⠏⠗⠊ ⠝⠑⠕⠃⠓⠕⠙⠊⠍⠕⠎⠞⠊ ⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠎⠅⠗⠮⠞⠾ ⠝⠑⠝⠥⠚⠝⠮⠑ ⠗⠁⠵⠙⠑⠇⠮ ⠎⠁⠯⠞⠁";
+"tour_section_12_text_3_2" = "<b>⠨⠝⠁⠏⠕⠍⠊⠝⠁⠝⠊⠑⠒ </b>⠨⠗⠁⠵⠙⠑⠇⠮ ⠏⠑⠗⠺⠕⠯ ⠝⠑⠕⠃⠓⠕⠙⠊⠍⠕⠎⠞⠊ ⠶⠨⠍⠕⠫ ⠨⠎⠞⠗⠁⠝⠊⠉⠁⠆ ⠨⠍⠕⠊ ⠨⠙⠗⠥⠵⠾⠫⠆ ⠨⠍⠕⠊ ⠨⠕⠞⠺⠑⠞⠮⠆ ⠨⠍⠕⠊ ⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊⠶ ⠎⠅⠗⠮⠞⠾ ⠝⠑⠇⠾⠵⠫";
+"tour_section_12_title_4" = "⠨⠺⠊⠙ ⠏⠕⠎⠞⠕⠺";
+"tour_section_12_text_4_1" = "⠨⠑⠎⠇⠊ ⠝⠁⠙⠕⠑⠇ ⠎⠞⠁⠗⠮⠯ ⠙⠊⠵⠁⠯⠝ ⠎⠞⠑⠝⠮⠂ ⠅⠕⠞⠕⠗⠮⠯ ⠃⠮⠇ ⠺ ⠝⠑⠅⠕⠛⠙⠁ ⠏⠕⠏⠥⠇⠫⠗⠝⠕⠍ ⠕⠗⠊⠛⠊⠝⠁⠇⠾⠝⠕⠍ ⠨⠺⠨⠅⠕⠝⠞⠁⠅⠞⠑⠲⠗⠥⠂ ⠞⠕ ⠺⠮ ⠺⠎⠑⠛⠙⠁ ⠍⠕⠚⠑⠞⠑ ⠊⠵⠍⠑⠝⠊⠞⠾ ⠺⠊⠙ ⠏⠕⠎⠞⠕⠺ ⠝⠁ ⠨⠍⠊⠅⠗⠕⠃⠇⠕⠛";
+"tour_section_12_text_4_2" = "⠨⠺⠊⠙ ⠏⠕⠎⠞⠕⠺ ⠍⠕⠚⠝⠕ ⠍⠑⠝⠫⠞⠾ ⠍⠑⠚⠙⠥ ⠙⠺⠥⠍⠫ ⠺⠁⠗⠊⠁⠝⠞⠁⠍⠊ ⠺ ⠇⠳⠃⠕⠑ ⠺⠗⠑⠍⠫";
+"tour_section_12_text_4_3" = "<b>⠨⠕⠃⠗⠁⠞⠊⠞⠑ ⠺⠝⠊⠍⠁⠝⠊⠑</b>⠂ ⠟⠞⠕ ⠑⠎⠇⠊ ⠺⠮⠃⠗⠁⠝ ⠎⠞⠁⠗⠮⠯ ⠺⠊⠙ ⠕⠞⠕⠃⠗⠁⠚⠑⠝⠊⠫ ⠏⠕⠎⠞⠕⠺⠂ ⠞⠕ ⠏⠕⠎⠇⠑⠙⠝⠊⠑ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊ ⠏⠕⠙⠛⠗⠥⠚⠁⠞⠾⠎⠫ ⠝⠑ ⠃⠥⠙⠥⠞";
+"tour_section_12_bottom_text_1" = "⠨⠎⠞⠗⠁⠝⠊⠉⠁ ⠥⠎⠞⠁⠝⠕⠺⠅⠊ ⠋⠕⠝⠁";
+"tour_section_12_bottom_text_2" = "⠨⠏⠗⠊⠍⠑⠗⠮ ⠎⠞⠗⠁⠝⠊⠉ ⠎ ⠥⠎⠞⠁⠝⠕⠺⠇⠑⠝⠝⠮⠍ ⠋⠕⠝⠕⠍";
+"tour_section_12_bottom_text_3" = "⠨⠎ ⠏⠕⠍⠕⠭⠾⠳ ⠪⠞⠕⠯ ⠺⠕⠵⠍⠕⠚⠝⠕⠎⠞⠊ ⠺⠮ ⠍⠕⠚⠑⠞⠑ ⠙⠕⠃⠁⠺⠊⠞⠾ ⠎⠺⠕⠑⠍⠥ ⠏⠗⠕⠋⠊⠇⠳ ⠃⠕⠇⠾⠱⠑ ⠊⠝⠙⠊⠺⠊⠙⠥⠁⠇⠾⠝⠕⠎⠞⠊";
+"tour_section_12_bottom_text_4" = "⠨⠎⠞⠁⠗⠮⠯ ⠺⠊⠙ ⠏⠕⠎⠞⠕⠺";
+"tour_section_12_bottom_text_5" = "⠨⠍⠊⠅⠗⠕⠃⠇⠕⠛";
+
+
+"tour_section_13_title_1" = "⠨⠺⠁⠥⠟⠑⠗⠮";
+"tour_section_13_text_1" = "⠨⠺⠁⠥⠟⠑⠗ ⠺ ⠨⠕⠏⠑⠝⠨⠧⠨⠅ ⠪⠞⠕ ⠟⠞⠕⠤⠞⠕ ⠺⠗⠕⠙⠑ ⠏⠗⠕⠍⠕⠅⠕⠙⠁ ⠝⠁ ⠙⠕⠃⠁⠺⠇⠑⠝⠊⠑ ⠅⠁⠅⠕⠯⠤⠇⠊⠃⠕ ⠺⠁⠇⠳⠞⠮ ⠶⠏⠗⠕⠉⠑⠝⠞⠮ ⠗⠑⠯⠞⠊⠝⠛⠁⠂ ⠛⠕⠇⠕⠎⠕⠺ ⠊ ⠞⠁⠅ ⠙⠁⠇⠑⠑⠶";
+"tour_section_13_text_2" = "⠨⠏⠕⠙⠕⠃⠝⠮⠑ ⠅⠥⠏⠕⠝⠮ ⠎⠕⠵⠙⠁⠳⠞⠎⠫ ⠏⠕ ⠅⠁⠅⠊⠍⠤⠇⠊⠃⠕ ⠵⠝⠁⠟⠊⠍⠮⠍ ⠎⠕⠃⠮⠞⠊⠫⠍ ⠊ ⠏⠗⠁⠵⠙⠝⠊⠅⠁⠍⠲ ⠨⠎⠇⠑⠙⠊⠞⠑ ⠵⠁ <a href='https://t.me/openvk'>⠨⠞⠑⠇⠑⠛⠗⠁⠍⠤⠅⠁⠝⠁⠇⠕⠍</a> ⠨⠕⠏⠑⠝⠨⠧⠨⠅";
+"tour_section_13_text_3" = "⠨⠏⠕⠎⠇⠑ ⠁⠅⠞⠊⠺⠁⠉⠊⠊ ⠅⠁⠅⠕⠛⠕⠤⠇⠊⠃⠕ ⠺⠁⠥⠟⠑⠗⠁⠂ ⠵⠁⠙⠁⠝⠝⠁⠫ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁⠍⠊ ⠺⠁⠇⠳⠞⠁ ⠃⠥⠙⠑⠞ ⠏⠑⠗⠑⠟⠊⠎⠇⠑⠝⠁ ⠺ ⠺⠁⠱⠥ ⠏⠕⠇⠾⠵⠥";
+"tour_section_13_text_4" = "<b>⠨⠏⠕⠍⠝⠊⠞⠑⠒ </b>⠨⠺⠎⠑ ⠺⠁⠥⠟⠑⠗⠮ ⠊⠍⠑⠳⠞ ⠕⠛⠗⠁⠝⠊⠟⠑⠝⠝⠮⠯ ⠎⠗⠕⠅ ⠁⠅⠞⠊⠺⠁⠉⠊⠊";
+"tour_section_13_bottom_text_1" = "⠨⠺⠁⠥⠟⠑⠗⠮ ⠎⠕⠎⠞⠕⠫⠞ ⠊⠵ ⠼⠃⠙ ⠉⠊⠋⠗ ⠊ ⠃⠥⠅⠺";
+"tour_section_13_bottom_text_2" = "⠨⠥⠎⠏⠑⠱⠝⠁⠫ ⠁⠅⠞⠊⠺⠁⠉⠊⠫ ⠶⠝⠁⠏⠗⠊⠍⠑⠗⠂ ⠝⠁⠍ ⠵⠁⠟⠊⠎⠇⠊⠇⠊ ⠼⠁⠚⠚ ⠛⠕⠇⠕⠎⠕⠺⠶";
+"tour_section_13_bottom_text_3" = "<b>⠨⠺⠝⠊⠍⠁⠝⠊⠑⠒ </b>⠨⠏⠕⠎⠇⠑ ⠁⠅⠞⠊⠺⠁⠉⠊⠊ ⠺⠁⠥⠟⠑⠗⠁ ⠝⠁ ⠺⠁⠱⠥ ⠎⠞⠗⠁⠝⠊⠉⠥⠂ ⠞⠕⠞ ⠚⠑ ⠎⠁⠍⠮⠯ ⠺⠁⠥⠟⠑⠗ ⠝⠑⠇⠾⠵⠫ ⠃⠥⠙⠑⠞ ⠁⠅⠞⠊⠺⠊⠗⠕⠺⠁⠞⠾ ⠏⠕⠺⠞⠕⠗⠝⠕";
+
+"tour_section_14_title_1" = "⠨⠍⠕⠃⠊⠇⠾⠝⠁⠫ ⠺⠑⠗⠎⠊⠫";
+"tour_section_14_text_1" = "⠨⠝⠁ ⠙⠁⠝⠝⠮⠯ ⠍⠕⠍⠑⠝⠞ ⠍⠕⠃⠊⠇⠾⠝⠕⠯ ⠺⠑⠃⠤⠺⠑⠗⠎⠊⠊ ⠎⠁⠯⠞⠁ ⠏⠕⠅⠁ ⠝⠑⠞⠂ ⠝⠕ ⠵⠁⠞⠕ ⠑⠎⠞⠾ ⠍⠕⠃⠊⠇⠾⠝⠕⠑ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑ ⠙⠇⠫ ⠨⠁⠝⠙⠗⠕⠊⠙";
+"tour_section_14_text_2" = "⠨⠕⠏⠑⠝⠨⠧⠨⠅ ⠨⠇⠑⠛⠁⠉⠽ ⠤ ⠪⠞⠕ ⠍⠕⠃⠊⠇⠾⠝⠕⠑ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑ ⠨⠕⠏⠑⠝⠨⠧⠨⠅ ⠙⠇⠫ ⠗⠑⠞⠗⠕⠤⠥⠎⠞⠗⠕⠯⠎⠞⠺ ⠝⠁ ⠨⠁⠝⠙⠗⠕⠊⠙ ⠎ ⠙⠊⠵⠁⠯⠝⠕⠍ ⠨⠺⠨⠅⠕⠝⠞⠁⠅⠞⠑ ⠼⠉⠲⠼⠚⠲⠼⠙ ⠊⠵ ⠼⠃⠚⠁⠉ ⠛⠕⠙⠁";
+"tour_section_14_text_3" = "⠨⠍⠊⠝⠊⠍⠁⠇⠾⠝⠕ ⠏⠕⠙⠙⠑⠗⠚⠊⠺⠁⠑⠍⠕⠯ ⠺⠑⠗⠎⠊⠑⠯ ⠫⠺⠇⠫⠑⠞⠎⠫ ⠨⠁⠝⠙⠗⠕⠊⠙ ⠼⠃⠲⠼⠁ ⠨⠑⠉⠇⠁⠊⠗⠂ ⠞⠕ ⠑⠎⠞⠾ ⠁⠏⠏⠁⠗⠁⠞⠮ ⠺⠗⠑⠍⠡⠝ ⠝⠁⠟⠁⠇⠁ ⠼⠃⠚⠁⠚⠤⠮⠓ ⠺⠏⠕⠇⠝⠑ ⠏⠗⠊⠛⠕⠙⠫⠞⠎⠫";
+
+"tour_section_14_title_2" = "⠨⠛⠙⠑ ⠪⠞⠕ ⠍⠕⠚⠝⠕ ⠎⠅⠁⠟⠁⠞⠾⠢";
+"tour_section_14_text_2_1" = "⠨⠗⠑⠇⠊⠵⠝⠮⠑ ⠺⠑⠗⠎⠊⠊ ⠎⠅⠁⠟⠊⠺⠁⠳⠞⠎⠫ ⠟⠑⠗⠑⠵ ⠕⠋⠊⠉⠊⠁⠇⠾⠝⠮⠯ ⠗⠑⠏⠕⠵⠊⠞⠕⠗⠊⠯ ⠨⠋⠤⠨⠙⠗⠕⠊⠙";
+"tour_section_14_text_2_2" = "⠨⠑⠎⠇⠊ ⠺⠮ ⠫⠺⠇⠫⠑⠞⠑⠎⠾ ⠃⠑⠞⠁⠤⠞⠑⠎⠞⠊⠗⠕⠺⠭⠊⠅⠕⠍ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫⠂ ⠞⠕ ⠝⠕⠺⠮⠑ ⠺⠑⠗⠎⠊⠊ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫ ⠺⠮⠅⠇⠁⠙⠮⠺⠁⠳⠞⠎⠫ ⠺ ⠕⠞⠙⠑⠇⠾⠝⠮⠯ ⠅⠁⠝⠁⠇ ⠕⠃⠝⠕⠺⠇⠑⠝⠊⠫";
+"tour_section_14_text_2_3" = "<b>⠨⠺⠁⠚⠝⠕⠒ </b>⠨⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑ ⠍⠕⠚⠑⠞ ⠊⠍⠑⠞⠾ ⠗⠁⠵⠇⠊⠟⠝⠮⠑ ⠃⠁⠛⠊ ⠊ ⠝⠑⠙⠕⠟⠡⠞⠮⠂ ⠕⠃ ⠕⠱⠊⠃⠅⠁⠓ ⠎⠕⠕⠃⠭⠁⠯⠞⠑ ⠺ <a href='/app'>⠕⠋⠊⠉⠊⠁⠇⠾⠝⠥⠳ ⠛⠗⠥⠏⠏⠥ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫</a>";
+
+"tour_section_14_bottom_text_1" = "⠨⠎⠅⠗⠊⠝⠱⠕⠞⠮ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫";
+"tour_section_14_bottom_text_2" = "⠨⠝⠁ ⠪⠞⠕⠍ ⠪⠅⠎⠅⠥⠗⠎⠊⠫ ⠏⠕ ⠎⠁⠯⠞⠥ ⠵⠁⠺⠑⠗⠱⠑⠝⠁⠲ ⠨⠑⠎⠇⠊ ⠺⠮ ⠓⠕⠞⠊⠞⠑ ⠏⠕⠏⠗⠕⠃⠕⠺⠁⠞⠾ ⠝⠁⠱⠑ ⠍⠕⠃⠊⠇⠾⠝⠕⠑ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠑⠂ ⠎⠕⠵⠙⠁⠞⠾ ⠵⠙⠑⠎⠾ ⠎⠺⠕⠳ ⠛⠗⠥⠏⠏⠥⠂ ⠏⠕⠵⠺⠁⠞⠾ ⠎⠺⠕⠊⠓ ⠙⠗⠥⠵⠑⠯ ⠊⠇⠊ ⠝⠁⠯⠞⠊ ⠝⠕⠺⠮⠓⠂ ⠊⠇⠊ ⠺⠕⠕⠃⠭⠑ ⠏⠗⠕⠎⠞⠕ ⠅⠁⠅⠤⠝⠊⠃⠥⠙⠾ ⠏⠕⠗⠁⠵⠺⠇⠑⠅⠁⠞⠾⠎⠫⠂ ⠞⠕ ⠪⠞⠕ ⠍⠕⠚⠝⠕ ⠎⠙⠑⠇⠁⠞⠾ ⠏⠗⠫⠍⠕ ⠎⠑⠯⠟⠁⠎⠂ ⠏⠗⠕⠯⠙⠫ ⠝⠑⠃⠕⠇⠾⠱⠥⠳ <a href='/reg'>⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠳</a>";
+"tour_section_14_bottom_text_3" = "⠨⠝⠁ ⠪⠞⠕⠍ ⠪⠅⠎⠅⠥⠗⠎⠊⠫ ⠏⠕ ⠎⠁⠯⠞⠥ ⠵⠁⠺⠑⠗⠱⠑⠝⠁⠲";
+
+/* Search */
+
+"s_params" = "⠨⠏⠁⠗⠁⠍⠑⠞⠗⠮ ⠏⠕⠊⠎⠅⠁";
+"s_people" = "⠨⠇⠳⠙⠊";
+"s_groups" = "⠨⠛⠗⠥⠏⠏⠮";
+"s_events" = "⠨⠺⠎⠞⠗⠑⠟⠊";
+"s_apps" = "⠨⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫";
+"s_posts" = "⠨⠵⠁⠏⠊⠎⠊";
+"s_comments" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊";
+"s_photos" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"s_videos" = "⠨⠺⠊⠙⠑⠕";
+"s_audios" = "⠨⠁⠥⠙⠊⠕";
+"s_audios_playlists" = "⠨⠏⠇⠑⠯⠇⠊⠎⠞⠮";
+"s_documents" = "⠨⠙⠕⠅⠥⠍⠑⠝⠞⠮";
+
+"s_by_people" = "⠏⠕ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫⠍";
+"s_by_groups" = "⠏⠕ ⠛⠗⠥⠏⠏⠁⠍";
+"s_by_events" = "⠏⠕ ⠺⠎⠞⠗⠑⠟⠁⠍";
+"s_by_posts" = "⠏⠕ ⠵⠁⠏⠊⠎⠫⠍";
+"s_by_comments" = "⠏⠕ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠫⠍";
+"s_by_videos" = "⠏⠕ ⠺⠊⠙⠑⠕";
+"s_by_apps" = "⠏⠕ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫⠍";
+"s_by_audios" = "⠏⠕ ⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠫⠍";
+"s_by_audios_playlists" = "⠏⠕ ⠏⠇⠑⠯⠇⠊⠎⠞⠁⠍";
+"s_by_documents" = "⠏⠕ ⠙⠕⠅⠥⠍⠑⠝⠞⠁⠍";
+
+"s_order_by" = "⠨⠏⠕⠗⠫⠙⠕⠅";
+
+"s_order_by_id" = "⠨⠏⠕ ⠊⠙";
+"s_order_by_name" = "⠨⠏⠕ ⠊⠍⠑⠝⠊";
+"s_order_by_random" = "⠨⠏⠕ ⠎⠇⠥⠟⠁⠯⠝⠕⠎⠞⠊";
+"s_order_by_rating" = "⠨⠏⠕ ⠗⠑⠯⠞⠊⠝⠛⠥";
+"s_order_by_length" = "⠨⠏⠕ ⠙⠇⠊⠝⠑";
+"s_order_by_listens" = "⠨⠏⠕ ⠟⠊⠎⠇⠥ ⠏⠗⠕⠎⠇⠥⠱⠊⠺⠁⠝⠊⠯";
+"s_order_invert" = "⠨⠊⠝⠺⠑⠗⠞⠊⠗⠕⠺⠁⠞⠾";
+"s_order_by_reg_date" = "⠨⠏⠕ ⠙⠁⠞⠑ ⠗⠑⠛⠊⠎⠞⠗⠁⠉⠊⠊";
+"s_order_by_creation_date" = "⠨⠏⠕ ⠙⠁⠞⠑ ⠎⠕⠵⠙⠁⠝⠊⠫";
+"s_order_by_publishing_date" = "⠨⠏⠕ ⠙⠁⠞⠑ ⠏⠥⠃⠇⠊⠅⠁⠉⠊⠊";
+"s_order_by_upload_date" = "⠨⠏⠕ ⠙⠁⠞⠑ ⠵⠁⠛⠗⠥⠵⠅⠊";
+
+"s_by_date" = "⠨⠏⠕ ⠙⠁⠞⠑";
+"s_registered_before" = "⠨⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠕⠺⠁⠝ ⠙⠕";
+"s_registered_after" = "⠨⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠕⠺⠁⠝ ⠏⠕⠎⠇⠑";
+"s_date_before" = "⠨⠙⠕";
+"s_date_after" = "⠨⠏⠕⠎⠇⠑";
+
+"s_main" = "⠨⠕⠎⠝⠕⠺⠝⠕⠑";
+"s_type" = "⠨⠞⠊⠏";
+
+"s_now_on_site" = "⠉⠑⠯⠟⠁⠎ ⠝⠁ ⠎⠁⠯⠞⠑";
+"s_with_photo" = "⠎ ⠋⠕⠞⠕";
+"s_only_in_names" = "⠞⠕⠇⠾⠅⠕ ⠺ ⠊⠍⠑⠝⠁⠓";
+"s_only_youtube" = "⠞⠕⠇⠾⠅⠕ ⠎ ⠨⠽⠕⠥⠨⠞⠥⠃⠑";
+
+"s_any" = "⠇⠳⠃⠮⠑";
+"s_any_single" = "⠇⠳⠃⠕⠯";
+"reset" = "⠨⠎⠃⠗⠕⠎";
+
+"closed_group_post" = "⠨⠵⠁⠏⠊⠎⠾ ⠎ ⠵⠁⠅⠗⠮⠞⠕⠯ ⠎⠞⠑⠝⠮";
+"deleted_target_comment" = "⠨⠪⠞⠕⠞ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯ ⠏⠗⠊⠝⠁⠙⠇⠑⠚⠊⠞ ⠅ ⠥⠙⠁⠇⠡⠝⠝⠕⠯ ⠵⠁⠏⠊⠎⠊";
+
+"no_results" = "⠨⠗⠑⠵⠥⠇⠾⠞⠁⠞⠕⠺ ⠝⠑⠞";
+"s_only_performers" = "⠨⠏⠕ ⠊⠎⠏⠕⠇⠝⠊⠞⠑⠇⠫⠍";
+"s_with_lyrics" = "⠨⠎ ⠞⠑⠅⠎⠞⠕⠍";
+
+"showing_x_y" = "⠶⠏⠕⠅⠁⠵⠮⠺⠁⠑⠞⠎⠫ $1⠤$2⠶";
+"no_results_by_this_query" = "⠨⠏⠕ ⠙⠁⠝⠝⠕⠍⠥ ⠵⠁⠏⠗⠕⠎⠥ ⠝⠊⠟⠑⠛⠕ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠕⠲";
+"s_additional" = "⠨⠙⠕⠏⠕⠇⠝⠊⠞⠑⠇⠾⠝⠕";
+"s_it_is_you" = "⠪⠞⠕ ⠺⠮";
+
+/* BadBrowser */
+
+"deprecated_browser" = "⠨⠥⠎⠞⠁⠗⠑⠺⠱⠊⠯ ⠃⠗⠁⠥⠵⠑⠗";
+"deprecated_browser_description" = "⠨⠙⠇⠫ ⠏⠗⠕⠎⠍⠕⠞⠗⠁ ⠪⠞⠕⠛⠕ ⠅⠕⠝⠞⠑⠝⠞⠁ ⠺⠁⠍ ⠏⠕⠝⠁⠙⠕⠃⠊⠞⠎⠫ ⠨⠋⠊⠗⠑⠋⠕⠭ ⠨⠑⠨⠎⠨⠗ ⠼⠑⠃+ ⠊⠇⠊ ⠪⠅⠺⠊⠺⠁⠇⠑⠝⠞⠝⠮⠯ ⠏⠕ ⠋⠥⠝⠅⠉⠊⠕⠝⠁⠇⠥ ⠝⠁⠺⠊⠛⠁⠞⠕⠗ ⠏⠕ ⠺⠎⠑⠍⠊⠗⠝⠕⠯ ⠎⠑⠞⠊ ⠊⠝⠞⠑⠗⠝⠑⠞⠲ ⠨⠎⠕⠚⠁⠇⠑⠑⠍ ⠕⠃ ⠪⠞⠕⠍⠲";
+
+/* Statistics */
+
+"coverage" = "⠨⠕⠓⠺⠁⠞";
+"coverage_this_week" = "⠨⠪⠞⠕⠞ ⠛⠗⠁⠋⠊⠅ ⠕⠞⠕⠃⠗⠁⠚⠁⠑⠞ ⠕⠓⠺⠁⠞ ⠵⠁ ⠏⠕⠎⠇⠑⠙⠝⠊⠑ ⠼⠛ ⠙⠝⠑⠯⠲";
+"views" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗⠮";
+"views_this_week" = "⠨⠪⠞⠕⠞ ⠛⠗⠁⠋⠊⠅ ⠕⠞⠕⠃⠗⠁⠚⠁⠑⠞ ⠏⠗⠕⠎⠍⠕⠞⠗⠮ ⠏⠕⠎⠞⠕⠺ ⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁ ⠵⠁ ⠏⠕⠎⠇⠑⠙⠝⠊⠑ ⠼⠛ ⠙⠝⠑⠯⠲";
+
+"full_coverage" = "⠨⠏⠕⠇⠝⠮⠯ ⠕⠓⠺⠁⠞";
+"all_views" = "⠨⠺⠎⠑ ⠏⠗⠕⠎⠍⠕⠞⠗⠮";
+
+"subs_coverage" = "⠨⠕⠓⠺⠁⠞ ⠏⠕⠙⠏⠊⠎⠟⠊⠅⠕⠺";
+"subs_views" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗⠮ ⠏⠕⠙⠏⠊⠎⠟⠊⠅⠕⠺";
+
+"viral_coverage" = "⠨⠺⠊⠗⠁⠇⠾⠝⠮⠯ ⠕⠓⠺⠁⠞";
+"viral_views" = "⠨⠺⠊⠗⠁⠇⠾⠝⠮⠑ ⠏⠗⠕⠎⠍⠕⠞⠗⠮";
+
+/* Sudo */
+
+"you_entered_as" = "⠨⠺⠮ ⠺⠕⠱⠇⠊ ⠅⠁⠅";
+"please_rights" = "⠏⠕⠚⠁⠇⠥⠯⠎⠞⠁⠂ ⠥⠺⠁⠚⠁⠯⠞⠑ ⠏⠗⠁⠺⠕ ⠝⠁ ⠞⠁⠯⠝⠥ ⠏⠑⠗⠑⠏⠊⠎⠅⠊ ⠙⠗⠥⠛⠊⠓ ⠇⠳⠙⠑⠯ ⠊ ⠝⠑ ⠵⠇⠕⠥⠏⠕⠞⠗⠑⠃⠇⠫⠯⠞⠑ ⠏⠕⠙⠍⠑⠝⠕⠯ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫⠲";
+"click_on" = "⠨⠝⠁⠚⠍⠊⠞⠑";
+"there" = "⠵⠙⠑⠎⠾";
+"to_leave" = "⠟⠞⠕⠃⠮ ⠺⠮⠯⠞⠊";
+
+/* Phone number */
+
+"verify_phone_number" = "⠨⠏⠕⠙⠞⠺⠑⠗⠙⠊⠞⠾ ⠝⠕⠍⠑⠗ ⠞⠑⠇⠑⠋⠕⠝⠁";
+"we_sended_first" = "⠨⠍⠮ ⠕⠞⠏⠗⠁⠺⠊⠇⠊ ⠨⠎⠨⠍⠨⠎ ⠎ ⠅⠕⠙⠕⠍ ⠝⠁ ⠝⠕⠍⠑⠗";
+"we_sended_end" = "⠺⠺⠑⠙⠊⠞⠑ ⠑⠛⠕ ⠎⠳⠙⠁";
+
+/* Mobile */
+"mobile_friends" = "⠨⠙⠗⠥⠵⠾⠫";
+"mobile_photos" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"mobile_audios" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"mobile_videos" = "⠨⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"mobile_messages" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"mobile_notes" = "⠨⠵⠁⠍⠑⠞⠅⠊";
+"mobile_groups" = "⠨⠛⠗⠥⠏⠏⠮";
+"mobile_search" = "⠨⠏⠕⠊⠎⠅";
+"mobile_settings" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊";
+"mobile_desktop_version" = "⠨⠏⠕⠇⠝⠁⠫ ⠺⠑⠗⠎⠊⠫";
+"mobile_log_out" = "⠨⠺⠮⠯⠞⠊";
+"mobile_menu" = "⠨⠍⠑⠝⠳";
+"mobile_like" = "⠨⠝⠗⠁⠺⠊⠞⠎⠫";
+"mobile_user_info_hide" = "⠨⠎⠅⠗⠮⠞⠾";
+"mobile_user_info_show_details" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠏⠕⠙⠗⠕⠃⠝⠑⠑";
+"mobile_attachment_only_for_pc" = "⠨⠺⠇⠕⠚⠑⠝⠊⠑ ⠝⠑⠙⠕⠎⠞⠥⠏⠝⠕ ⠺ ⠨⠏⠨⠙⠨⠁ ⠺⠑⠗⠎⠊⠊⠂ ⠑⠛⠕ ⠏⠗⠕⠎⠍⠕⠞⠗ ⠺⠕⠵⠍⠕⠚⠑⠝ ⠞⠕⠇⠾⠅⠕ ⠎ ⠙⠗⠥⠛⠕⠛⠕ ⠥⠎⠞⠗⠕⠯⠎⠞⠺⠁";
+
+/* Fullscreen player */
+
+"hide_player" = "⠨⠎⠺⠑⠗⠝⠥⠞⠾";
+"close_player" = "⠨⠵⠁⠅⠗⠮⠞⠾";
+"toggle_queue_video" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠎⠏⠊⠎⠕⠅";
+"show_comments" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠳";
+"close_comments" = "⠨⠎⠅⠗⠮⠞⠾ ⠊⠝⠋⠕⠗⠍⠁⠉⠊⠳";
+"to_page" = "⠨⠏⠑⠗⠑⠯⠞⠊ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠥";
+"download_video" = "⠨⠎⠅⠁⠟⠁⠞⠾";
+"added" = "⠨⠙⠕⠃⠁⠺⠇⠑⠝⠕";
+"x_views" = "$1 ⠏⠗⠕⠎⠍⠕⠞⠗⠕⠺";
+
+"video_author" = "⠨⠁⠺⠞⠕⠗ ⠺⠊⠙⠑⠕";
+"video_delete" = "⠨⠥⠙⠁⠇⠊⠞⠾";
+"no_description" = "⠕⠏⠊⠎⠁⠝⠊⠫ ⠝⠑⠞";
+
+"show_more_comments" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠃⠕⠇⠾⠱⠑ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠑⠺";
+"video_processing" = "⠨⠺⠊⠙⠑⠕ ⠥⠎⠏⠑⠱⠝⠕ ⠵⠁⠛⠗⠥⠚⠑⠝⠕ ⠊ ⠝⠁ ⠙⠁⠝⠝⠮⠯ ⠍⠕⠍⠑⠝⠞ ⠕⠃⠗⠁⠃⠁⠞⠮⠺⠁⠑⠞⠎⠫⠲";
+"video_access_denied" = "⠨⠙⠕⠎⠞⠥⠏ ⠅ ⠺⠊⠙⠑⠕ ⠵⠁⠏⠗⠑⠭⠡⠝";
+"open_page_to_read_comms" = "⠨⠙⠇⠫ ⠟⠞⠑⠝⠊⠫ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠑⠺ ⠕⠞⠅⠗⠕⠯⠞⠑ <a href=\"$1\">⠎⠞⠗⠁⠝⠊⠉⠥</a>⠲";
+
+"no_video_error" = "⠨⠝⠑⠞⠥ ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"no_video_description" = "⠨⠺⠮⠃⠑⠗⠊⠞⠑ ⠋⠁⠯⠇ ⠊⠇⠊ ⠥⠅⠁⠚⠊⠞⠑ ⠎⠎⠮⠇⠅⠥⠲";
+
+"error_video" = "⠨⠏⠗⠕⠊⠵⠕⠱⠇⠁ ⠕⠱⠊⠃⠅⠁";
+"file_corrupted" = "⠨⠋⠁⠯⠇ ⠏⠕⠺⠗⠑⠚⠙⠡⠝ ⠊⠇⠊ ⠝⠑ ⠎⠕⠙⠑⠗⠚⠊⠞ ⠺⠊⠙⠑⠕⠲";
+"link_incorrect" = "⠨⠺⠕⠵⠍⠕⠚⠝⠕⠂ ⠎⠎⠮⠇⠅⠁ ⠝⠑⠅⠕⠗⠗⠑⠅⠞⠝⠁ ⠶⠏⠕⠏⠗⠕⠃⠥⠯ ⠥⠃⠗⠁⠞⠾ ⠏⠁⠗⠁⠍⠑⠞⠗⠮ ⠏⠕ ⠞⠊⠏⠥ &⠞= ⠊⠇⠊ &⠎⠊=⠶";
+
+"no_name_error" = "⠨⠺⠊⠙⠑⠕ ⠝⠑ ⠍⠕⠚⠑⠞ ⠃⠮⠞⠾ ⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠝⠕ ⠃⠑⠵ ⠝⠁⠵⠺⠁⠝⠊⠫";
+"access_denied_error" = "⠨⠕⠱⠊⠃⠅⠁ ⠙⠕⠎⠞⠥⠏⠁";
+"access_denied_error_description" = "⠨⠺⠮ ⠝⠑ ⠊⠍⠑⠑⠞⠑ ⠏⠗⠁⠺⠁ ⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠞⠾ ⠪⠞⠕⠞ ⠗⠑⠎⠥⠗⠎";
+
+"changes_saved_video_comment" = "⠨⠕⠃⠝⠕⠺⠇⠡⠝⠝⠮⠑ ⠙⠁⠝⠝⠮⠑ ⠏⠕⠫⠺⠫⠞⠎⠫ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠑ ⠎ ⠺⠊⠙⠑⠕";
+"cant_delete_video" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠥⠙⠁⠇⠊⠞⠾ ⠺⠊⠙⠑⠕";
+"cant_delete_video_comment" = "⠨⠺⠮ ⠝⠑ ⠺⠕⠱⠇⠊ ⠺ ⠁⠅⠅⠁⠥⠝⠞⠲";
+
+"change_video" = "⠨⠊⠵⠍⠑⠝⠊⠞⠾ ⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠾";
+
+"video_is_deleted" = "⠨⠺⠊⠙⠑⠕ ⠥⠙⠁⠇⠑⠝⠕⠲";
+"share_video" = "⠨⠏⠕⠙⠑⠇⠊⠞⠾⠎⠫ ⠺⠊⠙⠑⠕⠗⠕⠇⠊⠅⠕⠍";
+"shared_succ_video" = "⠨⠺⠊⠙⠑⠕ ⠏⠕⠫⠺⠊⠞⠎⠫ ⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠑⠝⠑⠲ ⠨⠝⠁⠚⠍⠊⠞⠑ ⠝⠁ ⠥⠺⠑⠙⠕⠍⠇⠑⠝⠊⠑⠂ ⠟⠞⠕⠃⠮ ⠏⠑⠗⠑⠯⠞⠊ ⠅ ⠵⠁⠏⠊⠎⠊⠲";
+"watch_in_window" = "⠨⠎⠍⠕⠞⠗⠑⠞⠾ ⠺ ⠕⠅⠝⠑";
+
+"comments_load_timeout" = "⠨⠺⠕⠵⠍⠕⠚⠝⠕⠂ ⠊⠝⠎⠞⠁⠝⠉⠊⠫ ⠥⠏⠁⠇⠁⠲";
+
+"my" = "⠨⠍⠕⠊";
+"enter_a_name_or_artist" = "⠨⠺⠺⠑⠙⠊⠞⠑ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠊⠇⠊ ⠁⠺⠞⠕⠗⠁⠲⠲⠲";
+
+/* Moderation */
+
+"section" = "⠨⠗⠁⠵⠙⠑⠇";
+"template_ban" = "⠨⠃⠁⠝ ⠏⠕ ⠱⠁⠃⠇⠕⠝⠥";
+"active_templates" = "⠨⠙⠑⠯⠎⠞⠺⠥⠳⠭⠊⠑ ⠱⠁⠃⠇⠕⠝⠮";
+"users_reports" = "⠨⠚⠁⠇⠕⠃⠮ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠑⠯";
+"substring" = "⠨⠏⠕⠙⠎⠞⠗⠕⠅⠁";
+"n_user" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾";
+"time_before" = "⠨⠺⠗⠑⠍⠫ ⠗⠁⠝⠾⠱⠑⠂ ⠟⠑⠍";
+"time_after" = "⠨⠺⠗⠑⠍⠫ ⠏⠕⠵⠚⠑⠂ ⠟⠑⠍";
+"where_for_search" = "⠨⠺⠨⠓⠨⠑⠨⠗⠨⠑ ⠙⠇⠫ ⠏⠕⠊⠎⠅⠁ ⠏⠕ ⠗⠁⠵⠙⠑⠇⠥";
+"block_params" = "⠨⠏⠁⠗⠁⠍⠑⠞⠗⠮ ⠃⠇⠕⠅⠊⠗⠕⠺⠅⠊";
+"only_rollback" = "⠨⠞⠕⠇⠾⠅⠕ ⠕⠞⠅⠁⠞";
+"only_block" = "⠨⠞⠕⠇⠾⠅⠕ ⠃⠇⠕⠅⠊⠗⠕⠺⠅⠁";
+"rollback_and_block" = "⠨⠕⠞⠅⠁⠞ ⠊ ⠃⠇⠕⠅⠊⠗⠕⠺⠅⠁";
+"subm" = "⠨⠏⠗⠊⠍⠑⠝⠊⠞⠾";
+
+"select_section_for_start" = "⠨⠺⠮⠃⠑⠗⠊⠞⠑ ⠗⠁⠵⠙⠑⠇ ⠙⠇⠫ ⠝⠁⠟⠁⠇⠁ ⠗⠁⠃⠕⠞⠮";
+"results_will_be_there" = "⠨⠵⠙⠑⠎⠾ ⠃⠥⠙⠥⠞ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾⠎⠫ ⠗⠑⠵⠥⠇⠾⠞⠁⠞⠮ ⠏⠕⠊⠎⠅⠁";
+"search_results" = "⠨⠗⠑⠵⠥⠇⠾⠞⠁⠞⠮ ⠏⠕⠊⠎⠅⠁";
+"cnt" = "⠱⠞";
+
+"link_to_page" = "⠨⠎⠎⠮⠇⠅⠁ ⠝⠁ ⠎⠞⠗⠁⠝⠊⠉⠥";
+"or_subnet" = "⠊⠇⠊ ⠏⠕⠙⠎⠑⠞⠾";
+"error_when_searching" = "⠨⠕⠱⠊⠃⠅⠁ ⠏⠗⠊ ⠺⠮⠏⠕⠇⠝⠑⠝⠊⠊ ⠵⠁⠏⠗⠕⠎⠁";
+"no_found" = "⠨⠝⠊⠟⠑⠛⠕ ⠝⠑ ⠝⠁⠯⠙⠑⠝⠕";
+"operation_successfully" = "⠨⠕⠏⠑⠗⠁⠉⠊⠫ ⠵⠁⠺⠑⠗⠱⠑⠝⠁ ⠥⠎⠏⠑⠱⠝⠕";
+
+"unknown_error" = "⠨⠝⠑⠊⠵⠺⠑⠎⠞⠝⠁⠫ ⠕⠱⠊⠃⠅⠁";
+"templates" = "⠨⠱⠁⠃⠇⠕⠝⠮";
+"type" = "⠨⠞⠊⠏";
+"count" = "⠨⠅⠕⠇⠊⠟⠑⠎⠞⠺⠕";
+"time" = "⠨⠺⠗⠑⠍⠫";
+
+"roll_back" = "⠕⠞⠅⠁⠞⠊⠞⠾";
+"roll_backed" = "⠕⠞⠅⠁⠟⠑⠝⠕";
+
+"nospam_prevention" = "⠨⠙⠁⠝⠝⠕⠑ ⠙⠑⠯⠎⠞⠺⠊⠑ ⠵⠁⠞⠗⠕⠝⠑⠞ ⠍⠝⠕⠚⠑⠎⠞⠺⠕ ⠙⠁⠝⠝⠮⠓⠲ ⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠏⠗⠊⠍⠑⠝⠊⠞⠾⠢";
+"nospam_album" = "⠨⠁⠇⠾⠃⠕⠍⠮";
+"nospam_application" = "⠨⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫";
+"nospam_audio" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠊";
+"nospam_club" = "⠨⠎⠕⠕⠃⠭⠑⠎⠞⠺⠁";
+"nospam_comment" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊";
+"nospam_document" = "⠨⠙⠕⠅⠥⠍⠑⠝⠞⠮";
+"nospam_message" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"nospam_photo" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊";
+"nospam_playlist" = "⠨⠏⠇⠑⠯⠇⠊⠎⠞⠮";
+"nospam_poll" = "⠨⠕⠏⠗⠕⠎⠮";
+"nospam_post" = "⠨⠵⠁⠏⠊⠎⠊ ⠝⠁ ⠎⠞⠑⠝⠑";
+"nospam_ticket" = "⠨⠺⠕⠏⠗⠕⠎⠮ ⠺ ⠨⠏⠕⠙⠙⠑⠗⠚⠅⠥";
+"nospam_ticketcomment" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊ ⠅ ⠺⠕⠏⠗⠕⠎⠁⠍ ⠺ ⠨⠏⠕⠙⠙⠑⠗⠚⠅⠥";
+"nospam_topic" = "⠨⠕⠃⠎⠥⠚⠙⠑⠝⠊⠫";
+"nospam_user" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠊";
+"nospam_video" = "⠨⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠊";
+"nospam_videoalbum" = "⠨⠺⠊⠙⠑⠕⠤⠁⠇⠾⠃⠕⠍⠮";
+
+/* RSS */
+
+"post_deact_in_general" = "⠨⠥⠙⠁⠇⠑⠝⠊⠑ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"upd_in_general" = "⠨⠕⠃⠝⠕⠺⠇⠑⠝⠊⠑ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"on_wall" = "⠨⠝⠁ ⠎⠞⠑⠝⠑";
+"sign_short" = "⠨⠏⠕⠙⠏⠊⠎⠾";
+
+/* Documents */
+
+"my_documents" = "⠨⠙⠕⠅⠥⠍⠑⠝⠞⠮";
+"my_documents_objectively" = "⠨⠍⠕⠊ ⠨⠙⠕⠅⠥⠍⠑⠝⠞⠮";
+"documents_of_group" = "⠨⠙⠕⠅⠥⠍⠑⠝⠞⠮ ⠛⠗⠥⠏⠏⠮";
+"search_by_documents" = "⠨⠏⠕⠊⠎⠅ ⠏⠕ ⠙⠕⠅⠥⠍⠑⠝⠞⠁⠍⠲⠲⠲";
+"documents" = "⠨⠙⠕⠅⠥⠍⠑⠝⠞⠮";
+"document_uploading_in_general" = "⠨⠵⠁⠛⠗⠥⠵⠅⠁ ⠙⠕⠅⠥⠍⠑⠝⠞⠁";
+"document_editing_in_general" = "⠨⠗⠑⠙⠁⠅⠞⠊⠗⠕⠺⠁⠝⠊⠑ ⠙⠕⠅⠥⠍⠑⠝⠞⠁";
+"file" = "⠨⠋⠁⠯⠇";
+"tags" = "⠨⠞⠑⠛⠊";
+"owner_is_hidden" = "⠨⠁⠺⠞⠕⠗ ⠎⠅⠗⠮⠞";
+"accessbility" = "⠨⠙⠕⠎⠞⠥⠏⠝⠕⠎⠞⠾";
+"download_file" = "⠨⠎⠅⠁⠟⠁⠞⠾ ⠋⠁⠯⠇";
+"remove" = "⠨⠥⠙⠁⠇⠊⠞⠾";
+
+"document" = "⠨⠙⠕⠅⠥⠍⠑⠝⠞";
+"documents_all" = "⠨⠺⠎⠑ ⠙⠕⠅⠥⠍⠑⠝⠞⠮";
+"document_type_0" = "⠨⠺⠎⠑";
+"document_type_1" = "⠨⠞⠑⠅⠎⠞⠕⠺⠮⠑";
+"document_type_2" = "⠨⠁⠗⠓⠊⠺⠮";
+"document_type_3" = "⠨⠛⠨⠊⠨⠋";
+"document_type_4" = "⠨⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠫";
+"document_type_5" = "⠨⠁⠥⠙⠊⠕";
+"document_type_6" = "⠨⠺⠊⠙⠑⠕";
+"document_type_7" = "⠨⠅⠝⠊⠛⠊";
+"document_type_8" = "⠨⠕⠎⠞⠁⠇⠾⠝⠮⠑";
+
+"documents_one" = "$1 ⠙⠕⠅⠥⠍⠑⠝⠞";
+"documents_few" = "$1 ⠙⠕⠅⠥⠍⠑⠝⠞⠁";
+"documents_many" = "$1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+"documents_other" = "$1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+"documents_zero" = "$1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+
+"you_have_x_documents_one" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠕⠅⠥⠍⠑⠝⠞";
+"you_have_x_documents_few" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠁";
+"you_have_x_documents_many" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+"you_have_x_documents_other" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+"you_have_x_documents_zero" = "⠨⠥ ⠨⠺⠁⠎ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+
+"group_has_x_documents_one" = "⠨⠥ ⠪⠞⠕⠯ ⠛⠗⠥⠏⠏⠮ $1 ⠙⠕⠅⠥⠍⠑⠝⠞";
+"group_has_x_documents_few" = "⠨⠥ ⠪⠞⠕⠯ ⠛⠗⠥⠏⠏⠮ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠁";
+"group_has_x_documents_many" = "⠨⠥ ⠪⠞⠕⠯ ⠛⠗⠥⠏⠏⠮ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+"group_has_x_documents_other" = "⠨⠥ ⠪⠞⠕⠯ ⠛⠗⠥⠏⠏⠮ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+"group_has_x_documents_zero" = "⠨⠥ ⠪⠞⠕⠯ ⠛⠗⠥⠏⠏⠮ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+
+"x_documents_in_tab_one" = "⠨⠺ ⠪⠞⠕⠯ ⠺⠅⠇⠁⠙⠅⠑ $1 ⠙⠕⠅⠥⠍⠑⠝⠞";
+"x_documents_in_tab_few" = "⠨⠺ ⠪⠞⠕⠯ ⠺⠅⠇⠁⠙⠅⠑ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠁";
+"x_documents_in_tab_many" = "⠨⠺ ⠪⠞⠕⠯ ⠺⠅⠇⠁⠙⠅⠑ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+"x_documents_in_tab_other" = "⠨⠺ ⠪⠞⠕⠯ ⠺⠅⠇⠁⠙⠅⠑ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+"x_documents_in_tab_zero" = "⠨⠺ ⠪⠞⠕⠯ ⠺⠅⠇⠁⠙⠅⠑ $1 ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺";
+
+"there_is_no_documents_alright" = "⠨⠵⠙⠑⠎⠾ ⠝⠑⠞ ⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺⠲";
+"limitations_file_limit_size" = "⠨⠋⠁⠯⠇ ⠝⠑ ⠙⠕⠇⠚⠑⠝ ⠏⠗⠑⠺⠮⠱⠁⠞⠾ $1 ⠨⠍⠨⠃";
+"limitations_file_allowed_formats" = "⠨⠗⠁⠵⠗⠑⠱⠑⠝⠮ ⠎⠇⠑⠙⠥⠳⠭⠊⠑ ⠞⠊⠏⠮ ⠋⠁⠯⠇⠕⠺";
+"limitations_file_author_rights" = "⠨⠋⠁⠯⠇ ⠝⠑ ⠙⠕⠇⠚⠑⠝ ⠝⠁⠗⠥⠱⠁⠞⠾ ⠁⠺⠞⠕⠗⠎⠅⠊⠑ ⠏⠗⠁⠺⠁ ⠊ ⠏⠗⠁⠺⠊⠇⠁ ⠎⠁⠯⠞⠁";
+"select_file_fp" = "⠨⠺⠮⠃⠗⠁⠞⠾ ⠋⠁⠯⠇";
+"error_file_too_big" = "⠨⠋⠁⠯⠇ ⠎⠇⠊⠱⠅⠕⠍ ⠃⠕⠇⠾⠱⠕⠯⠲";
+"error_file_invalid_format" = "⠨⠋⠕⠗⠍⠁⠞ ⠋⠁⠯⠇⠁ ⠝⠑ ⠗⠁⠵⠗⠑⠱⠡⠝⠲";
+"error_file_adding_copied" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠙⠕⠃⠁⠺⠊⠞⠾ ⠋⠁⠯⠇⠆ ⠕⠝ ⠥⠚⠑ ⠙⠕⠃⠁⠺⠇⠑⠝⠲";
+"error_file_preview" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠋⠁⠯⠇⠒ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠑ ⠊⠍⠑⠑⠞ ⠎⠞⠗⠁⠝⠝⠕⠎⠞⠊⠲";
+
+"private_document" = "⠨⠏⠗⠊⠺⠁⠞⠝⠮⠯ ⠶⠏⠕ ⠎⠎⠮⠇⠅⠑⠶";
+"public_document" = "⠨⠏⠥⠃⠇⠊⠟⠝⠮⠯";
+"documents_sort_add" = "⠨⠏⠕ ⠙⠁⠞⠑ ⠙⠕⠃⠁⠺⠇⠑⠝⠊⠫";
+"documents_sort_alphabet" = "⠨⠁⠤⠨⠵/⠨⠁⠤⠨⠫";
+"documents_sort_size" = "⠨⠏⠕ ⠗⠁⠵⠍⠑⠗⠥";
+"select_doc" = "⠨⠺⠮⠃⠕⠗ ⠙⠕⠅⠥⠍⠑⠝⠞⠁";
+"no_documents" = "⠨⠙⠕⠅⠥⠍⠑⠝⠞⠕⠺ ⠝⠑⠞";
+"go_to_my_documents" = "⠨⠏⠑⠗⠑⠯⠞⠊ ⠅ ⠎⠺⠕⠊⠍ ⠙⠕⠅⠥⠍⠑⠝⠞⠁⠍";
+
+/* Fave */
+
+"faves" = "⠨⠵⠁⠅⠇⠁⠙⠅⠊";
+"faves_empty_tip" = "⠨⠵⠙⠑⠎⠾ ⠃⠥⠙⠑⠞ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾⠎⠫ ⠏⠕⠝⠗⠁⠺⠊⠺⠱⠊⠯⠎⠫ ⠨⠺⠁⠍ ⠅⠕⠝⠞⠑⠝⠞⠲⠲⠲";
+"faves_posts_empty_tip" = "⠨⠵⠙⠑⠎⠾ ⠃⠥⠙⠥⠞ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾⠎⠫ ⠏⠕⠝⠗⠁⠺⠊⠺⠱⠊⠑⠎⠫ ⠨⠺⠁⠍ ⠵⠁⠏⠊⠎⠊⠲";
+"faves_comments_empty_tip" = "⠨⠵⠙⠑⠎⠾ ⠃⠥⠙⠥⠞ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾⠎⠫ ⠏⠕⠝⠗⠁⠺⠊⠺⠱⠊⠑⠎⠫ ⠨⠺⠁⠍ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊⠲";
+"faves_photos_empty_tip" = "⠨⠵⠙⠑⠎⠾ ⠃⠥⠙⠥⠞ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾⠎⠫ ⠏⠕⠝⠗⠁⠺⠊⠺⠱⠊⠑⠎⠫ ⠨⠺⠁⠍ ⠋⠕⠞⠕⠛⠗⠁⠋⠊⠊⠲";
+"faves_videos_empty_tip" = "⠨⠵⠙⠑⠎⠾ ⠃⠥⠙⠥⠞ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾⠎⠫ ⠏⠕⠝⠗⠁⠺⠊⠺⠱⠊⠑⠎⠫ ⠨⠺⠁⠍ ⠺⠊⠙⠑⠕⠲";
+"faves_notes_empty_tip" = "⠨⠵⠙⠑⠎⠾ ⠃⠥⠙⠥⠞ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾⠎⠫ ⠏⠕⠝⠗⠁⠺⠊⠺⠱⠊⠑⠎⠫ ⠨⠺⠁⠍ ⠵⠁⠍⠑⠞⠅⠊⠲";
+"faves_zero" = "⠨⠝⠊ ⠕⠙⠝⠕⠯ ⠵⠁⠅⠇⠁⠙⠅⠊";
+"faves_one" = "$1 ⠵⠁⠅⠇⠁⠙⠅⠁";
+"faves_few" = "$1 ⠵⠁⠅⠇⠁⠙⠅⠊";
+"faves_many" = "$1 ⠵⠁⠅⠇⠁⠙⠕⠅";
+"faves_other" = "$1 ⠵⠁⠅⠇⠁⠙⠕⠅";
+
+/* Timezones */
+
+"ui_settings_timezone" = "⠨⠟⠁⠎⠕⠺⠕⠯ ⠏⠕⠫⠎";
+"timezone_change_success" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠁ ⠟⠁⠎⠕⠺⠕⠛⠕ ⠏⠕⠫⠎⠁ ⠥⠎⠏⠑⠱⠝⠕ ⠎⠕⠓⠗⠁⠝⠑⠝⠁⠲ ⠨⠥⠟⠞⠊⠞⠑⠂ ⠟⠞⠕ ⠪⠞⠁ ⠝⠁⠎⠞⠗⠕⠯⠅⠁ ⠙⠑⠯⠎⠞⠺⠥⠑⠞ ⠞⠕⠇⠾⠅⠕ ⠺ ⠏⠗⠑⠙⠑⠇⠁⠓ ⠪⠞⠕⠛⠕ ⠃⠗⠁⠥⠵⠑⠗⠁⠲";
+
+"timezone-720" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠁⠃⠶⠒ ⠨⠕⠎⠞⠗⠕⠺ ⠨⠃⠑⠯⠅⠑⠗⠂ ⠨⠓⠁⠥⠇⠑⠝⠙";
+"timezone-660" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠁⠁⠶⠒ ⠨⠏⠁⠛⠕⠤⠨⠏⠁⠛⠕⠂ ⠨⠝⠊⠥⠪⠂ ⠨⠍⠊⠙⠥⠪⠯";
+"timezone-600" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠁⠚⠶⠒ ⠨⠛⠕⠝⠕⠇⠥⠇⠥⠂ ⠨⠏⠁⠏⠑⠪⠞⠑⠂ ⠨⠁⠙⠁⠅";
+"timezone-540" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠚⠊⠶⠒ ⠨⠁⠝⠅⠕⠗⠊⠙⠚⠂ ⠨⠋⠪⠗⠃⠁⠝⠅⠎⠂ ⠨⠙⠚⠥⠝⠕";
+"timezone-480" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠚⠓⠶⠒ ⠨⠇⠕⠎⠤⠨⠁⠝⠙⠚⠑⠇⠑⠎⠂ ⠨⠺⠁⠝⠅⠥⠺⠑⠗⠂ ⠨⠞⠊⠓⠥⠁⠝⠁";
+"timezone-420" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠚⠛⠶⠒ ⠨⠙⠑⠝⠺⠑⠗⠂ ⠨⠪⠙⠍⠕⠝⠞⠕⠝⠂ ⠨⠋⠊⠝⠊⠅⠎";
+"timezone-360" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠚⠋⠶⠒ ⠨⠍⠑⠓⠊⠅⠕⠂ ⠨⠟⠊⠅⠁⠛⠕⠂ ⠨⠛⠺⠁⠞⠑⠍⠁⠇⠁";
+"timezone-300" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠚⠑⠶⠒ ⠨⠝⠾⠳⠤⠨⠯⠕⠗⠅⠂ ⠨⠞⠕⠗⠕⠝⠞⠕⠂ ⠨⠛⠁⠺⠁⠝⠁";
+"timezone-270" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠚⠙⠒⠼⠉⠚⠶⠒ ⠨⠅⠁⠗⠁⠅⠁⠎⠂ ⠨⠍⠁⠗⠁⠅⠁⠯⠃⠕";
+"timezone-240" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠚⠙⠶⠒ ⠨⠎⠁⠝⠞⠾⠫⠛⠕⠂ ⠨⠇⠁⠤⠨⠏⠁⠎⠂ ⠨⠛⠁⠇⠊⠋⠁⠅⠎";
+"timezone-210" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠚⠉⠒⠼⠉⠚⠶⠒ ⠨⠎⠑⠝⠞⠤⠨⠙⠚⠕⠝⠎ ⠶⠨⠝⠾⠳⠋⠁⠥⠝⠙⠇⠑⠝⠙⠶";
+"timezone-180" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠚⠉⠶⠒ ⠨⠃⠥⠪⠝⠕⠎⠤⠨⠁⠯⠗⠑⠎⠂ ⠨⠎⠁⠝⠤⠨⠏⠁⠥⠇⠥⠂ ⠨⠍⠕⠝⠞⠑⠺⠊⠙⠑⠕";
+"timezone-120" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠚⠃⠶⠒ ⠨⠳⠚⠝⠁⠫ ⠨⠛⠑⠕⠗⠛⠊⠫";
+"timezone-60" = "⠶⠨⠛⠨⠍⠨⠞⠤⠼⠚⠁⠶⠒ ⠨⠁⠵⠕⠗⠎⠅⠊⠑ ⠕⠎⠞⠗⠕⠺⠁⠂ ⠨⠏⠗⠁⠫";
+"timezone-0" = "⠶⠨⠛⠨⠍⠨⠞⠶⠒ ⠨⠇⠕⠝⠙⠕⠝⠂ ⠨⠇⠊⠎⠎⠁⠃⠕⠝⠂ ⠨⠅⠁⠎⠁⠃⠇⠁⠝⠅⠁";
+"timezone--60" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠁⠶⠒ ⠨⠃⠑⠗⠇⠊⠝⠂ ⠨⠏⠁⠗⠊⠚⠂ ⠨⠗⠊⠍";
+"timezone--120" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠃⠶⠒ ⠨⠅⠁⠇⠊⠝⠊⠝⠛⠗⠁⠙ ⠶⠨⠍⠨⠎⠨⠅⠤⠼⠁⠶⠂ ⠨⠅⠊⠑⠺⠂ ⠨⠅⠁⠊⠗";
+"timezone--180" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠉⠶⠒ ⠨⠍⠕⠎⠅⠺⠁⠂ ⠨⠎⠞⠁⠍⠃⠥⠇⠂ ⠨⠍⠊⠝⠎⠅";
+"timezone--210" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠉⠒⠼⠉⠚⠶⠒ ⠨⠞⠑⠛⠑⠗⠁⠝⠂ ⠨⠊⠎⠋⠁⠓⠁⠝";
+"timezone--240" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠙⠶⠒ ⠨⠎⠁⠍⠁⠗⠁ ⠶⠨⠍⠨⠎⠨⠅+⠼⠁⠶⠂ ⠨⠙⠥⠃⠁⠯⠂ ⠨⠃⠁⠅⠥";
+"timezone--270" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠙⠒⠼⠉⠚⠶⠒ ⠨⠅⠁⠃⠥⠇⠂ ⠨⠅⠁⠝⠙⠁⠛⠁⠗";
+"timezone--300" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠑⠶⠒ ⠨⠑⠅⠁⠞⠑⠗⠊⠝⠃⠥⠗⠛ ⠶⠨⠍⠨⠎⠨⠅+⠼⠃⠶⠂ ⠨⠞⠁⠱⠅⠑⠝⠞⠂ ⠨⠅⠁⠗⠁⠟⠊";
+"timezone--330" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠑⠒⠼⠉⠚⠶⠒ ⠨⠝⠾⠳⠤⠨⠙⠑⠇⠊⠂ ⠨⠍⠥⠍⠃⠁⠊⠂ ⠨⠅⠕⠇⠕⠍⠃⠕";
+"timezone--345" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠑⠒⠼⠙⠑⠶⠒ ⠨⠅⠁⠞⠍⠁⠝⠙⠥⠂ ⠨⠏⠕⠅⠓⠁⠗⠁";
+"timezone--360" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠋⠶⠒ ⠨⠕⠍⠎⠅ ⠶⠨⠍⠨⠎⠨⠅+⠼⠉⠶⠂ ⠨⠁⠇⠍⠁⠞⠮⠂ ⠨⠙⠁⠅⠅⠁";
+"timezone--390" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠋⠒⠼⠉⠚⠶⠒ ⠨⠫⠝⠛⠕⠝ ⠶⠨⠗⠁⠝⠛⠥⠝⠶⠂ ⠨⠝⠑⠯⠏⠾⠊⠙⠕";
+"timezone--420" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠛⠶⠒ ⠨⠝⠕⠺⠕⠎⠊⠃⠊⠗⠎⠅ ⠶⠨⠍⠨⠎⠨⠅+⠼⠙⠶⠂ ⠨⠅⠗⠁⠎⠝⠕⠫⠗⠎⠅⠂ ⠨⠃⠁⠝⠛⠅⠕⠅";
+"timezone--480" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠓⠶⠒ ⠨⠊⠗⠅⠥⠞⠎⠅ ⠶⠨⠍⠨⠎⠨⠅+⠼⠑⠶⠂ ⠨⠏⠑⠅⠊⠝⠂ ⠨⠎⠊⠝⠛⠁⠏⠥⠗";
+"timezone--510" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠓⠒⠼⠉⠚⠶⠒ ⠨⠏⠓⠑⠝⠾⠫⠝";
+"timezone--540" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠊⠶⠒ ⠨⠫⠅⠥⠞⠎⠅ ⠶⠨⠍⠨⠎⠨⠅+⠼⠋⠶⠂ ⠨⠞⠕⠅⠊⠕⠂ ⠨⠎⠑⠥⠇";
+"timezone--570" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠊⠒⠼⠉⠚⠶⠒ ⠨⠁⠙⠑⠇⠁⠊⠙⠁⠂ ⠨⠙⠁⠗⠺⠊⠝";
+"timezone--600" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠁⠚⠶⠒ ⠨⠺⠇⠁⠙⠊⠺⠕⠎⠞⠕⠅ ⠶⠨⠍⠨⠎⠨⠅+⠼⠛⠶⠂ ⠨⠎⠊⠙⠝⠑⠯⠂ ⠨⠍⠑⠇⠾⠃⠥⠗⠝";
+"timezone--630" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠁⠚⠒⠼⠉⠚⠶⠒ ⠨⠇⠕⠗⠙⠤⠨⠓⠁⠥";
+"timezone--660" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠁⠁⠶⠒ ⠨⠍⠁⠛⠁⠙⠁⠝ ⠶⠨⠍⠨⠎⠨⠅+⠼⠓⠶⠂ ⠨⠎⠁⠓⠁⠇⠊⠝⠂ ⠨⠟⠕⠅⠥⠗⠙⠁⠓";
+"timezone--720" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠁⠃⠶⠒ ⠨⠅⠁⠍⠟⠁⠞⠅⠁ ⠶⠨⠍⠨⠎⠨⠅+⠼⠊⠶⠂ ⠨⠁⠝⠁⠙⠮⠗⠾⠂ ⠨⠕⠅⠇⠑⠝⠙";
+"timezone--765" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠁⠃⠒⠼⠙⠑⠶⠒ ⠨⠕⠎⠞⠗⠕⠺⠁ ⠨⠟⠁⠞⠑⠍";
+"timezone--780" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠁⠉⠶⠒ ⠨⠝⠥⠅⠥⠁⠇⠕⠋⠁⠂ ⠨⠁⠏⠊⠁";
+"timezone--840" = "⠶⠨⠛⠨⠍⠨⠞+⠼⠁⠙⠶⠒ ⠨⠅⠊⠗⠊⠞⠊⠍⠁⠞⠊ ⠶⠕⠤⠺⠁ ⠨⠇⠁⠯⠝⠶";
+"suggestion_successfully_published" = "⠨⠏⠕⠎⠞ ⠥⠎⠏⠑⠱⠝⠕ ⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠝";
+"suggestion_successfully_declined" = "⠨⠏⠕⠎⠞ ⠥⠎⠏⠑⠱⠝⠕ ⠕⠞⠅⠇⠕⠝⠡⠝";
+"deleted_avatar_notification" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫ ⠥⠎⠏⠑⠱⠝⠕ ⠥⠙⠁⠇⠑⠝⠁";
+"failed_to_transfer_points" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠏⠑⠗⠑⠙⠁⠞⠾ ⠛⠕⠇⠕⠎⠁";
+"active" = "⠁⠅⠞⠊⠺⠝⠮⠯";
+"verified" = "⠺⠑⠗⠊⠋⠊⠉⠊⠗⠕⠺⠁⠝⠝⠮⠯";
+"can_be_unbanned_now" = "⠍⠕⠚⠑⠞ ⠃⠮⠞⠾ ⠗⠁⠵⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝ ⠏⠗⠫⠍⠕ ⠎⠑⠯⠟⠁⠎";
+"nospam_templates" = "⠨⠁⠅⠞⠊⠺⠝⠮⠑ ⠱⠁⠃⠇⠕⠝⠮ ⠝⠕⠨⠎⠏⠁⠍";
+"verified_groups" = "⠺⠑⠗⠊⠋⠊⠉⠊⠗⠕⠺⠁⠝⠝⠮⠯";
+"banned_groups" = "⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠝⠮⠯";
+"search_by_events" = "⠨⠏⠕⠊⠎⠅ ⠏⠕ ⠺⠎⠞⠗⠑⠟⠁⠍";
+
+// Messenger strings (auto-added)
+"offline" = "⠝⠑ ⠺ ⠎⠑⠞⠊";
+"copy" = "⠨⠎⠅⠕⠏⠊⠗⠕⠺⠁⠞⠾";
+"download" = "⠨⠎⠅⠁⠟⠁⠞⠾";
+"attachments" = "⠨⠺⠇⠕⠚⠑⠝⠊⠫";
+"attachment_photo" = "⠨⠋⠕⠞⠕⠛⠗⠁⠋⠊⠫";
+"attachment_video" = "⠨⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠾";
+"attachment_audio" = "⠨⠁⠥⠙⠊⠕⠵⠁⠏⠊⠎⠾";
+"attachment_doc" = "⠨⠙⠕⠅⠥⠍⠑⠝⠞";
+"attachment_sticker" = "⠨⠎⠞⠊⠅⠑⠗";
+"chat_moderator" = "⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗";
+"kick_confirm" = "⠨⠺⠮ ⠥⠺⠑⠗⠑⠝⠮⠂ ⠟⠞⠕ ⠓⠕⠞⠊⠞⠑ ⠊⠎⠅⠇⠳⠟⠊⠞⠾ <b>$1</b> ⠊⠵ ⠃⠑⠎⠑⠙⠮⠢";
+"link_copied" = "⠨⠎⠎⠮⠇⠅⠁ ⠎⠅⠕⠏⠊⠗⠕⠺⠁⠝⠁ ⠺ ⠃⠥⠋⠑⠗ ⠕⠃⠍⠑⠝⠁⠖";
+"was_n_mins_ago" = "⠃⠮⠇⠶⠁⠶ $1 ⠍⠊⠝⠲ ⠝⠁⠵⠁⠙";
+"reply_to_message_prefix" = "⠺ ⠕⠞⠺⠑⠞ ⠝⠁ ⠎⠕⠕⠃⠭⠑⠝⠊⠑ ";
+"view_grid" = "⠨⠎⠑⠞⠅⠁";
+"view_list" = "⠨⠎⠏⠊⠎⠕⠅";
+"loading_materials" = "⠨⠵⠁⠛⠗⠥⠵⠅⠁ ⠍⠁⠞⠑⠗⠊⠁⠇⠕⠺⠲⠲⠲";
+"load_more" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠑⠭⠡";
+"voice_message" = "⠨⠛⠕⠇⠕⠎⠕⠺⠕⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"video_views" = "$1 ⠏⠗⠕⠎⠍⠕⠞⠗⠕⠺";
+"audio_unknown_artist" = "⠨⠝⠑⠊⠵⠺⠑⠎⠞⠝⠮⠯";
+"audio_unknown_title" = "⠨⠃⠑⠵ ⠝⠁⠵⠺⠁⠝⠊⠫";
+"members_count" = "$1 ⠥⠟⠁⠎⠞⠝⠊⠅⠕⠺";
+"event_chat_invite_user_by_link_impersonal" = "⠨⠥⠟⠁⠎⠞⠝⠊⠅ ⠏⠗⠊⠎⠕⠑⠙⠊⠝⠊⠇⠎⠫ ⠅ ⠃⠑⠎⠑⠙⠑ ⠏⠕ ⠎⠎⠮⠇⠅⠑";
+"event_chat_moderator_add_male" = "⠝⠁⠵⠝⠁⠟⠊⠇ $1 ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍";
+"event_chat_moderator_add_female" = "⠝⠁⠵⠝⠁⠟⠊⠇⠁ $1 ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍";
+"event_chat_moderator_add_neutral" = "⠝⠁⠵⠝⠁⠟⠊⠇⠊ $1 ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍";
+"event_chat_moderator_add_verb_male" = "⠝⠁⠵⠝⠁⠟⠊⠇ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍";
+"event_chat_moderator_add_verb_female" = "⠝⠁⠵⠝⠁⠟⠊⠇⠁ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍";
+"event_chat_moderator_add_verb_neutral" = "⠝⠁⠵⠝⠁⠟⠊⠇⠊ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍";
+"event_chat_moderator_add_impersonal" = "⠨⠝⠁⠵⠝⠁⠟⠑⠝ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗";
+"event_chat_moderator_remove_male" = "⠎⠝⠫⠇ ⠏⠕⠇⠝⠕⠍⠕⠟⠊⠫ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁ ⠎ $1";
+"event_chat_moderator_remove_female" = "⠎⠝⠫⠇⠁ ⠏⠕⠇⠝⠕⠍⠕⠟⠊⠫ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁ ⠎ $1";
+"event_chat_moderator_remove_neutral" = "⠎⠝⠫⠇⠊ ⠏⠕⠇⠝⠕⠍⠕⠟⠊⠫ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁ ⠎ $1";
+"event_chat_moderator_remove_verb_male" = "⠎⠝⠫⠇ ⠏⠕⠇⠝⠕⠍⠕⠟⠊⠫ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁ ⠎";
+"event_chat_moderator_remove_verb_female" = "⠎⠝⠫⠇⠁ ⠏⠕⠇⠝⠕⠍⠕⠟⠊⠫ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁ ⠎";
+"event_chat_moderator_remove_verb_neutral" = "⠎⠝⠫⠇⠊ ⠏⠕⠇⠝⠕⠍⠕⠟⠊⠫ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁ ⠎";
+"event_chat_moderator_remove_impersonal" = "⠨⠎⠝⠫⠞⠮ ⠏⠕⠇⠝⠕⠍⠕⠟⠊⠫ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁";
+"im_was_online_unknown_male" = "⠃⠮⠇ ⠺ ⠎⠑⠞⠊ ⠝⠑⠙⠁⠺⠝⠕";
+"im_was_online_unknown_female" = "⠃⠮⠇⠁ ⠺ ⠎⠑⠞⠊ ⠝⠑⠙⠁⠺⠝⠕";
+"im_was_online_unknown_neutral" = "⠃⠮⠇⠊ ⠺ ⠎⠑⠞⠊ ⠝⠑⠙⠁⠺⠝⠕";
+"set_as_moderator" = "⠨⠝⠁⠵⠝⠁⠟⠊⠞⠾ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍";
+"remove_moderator" = "⠨⠎⠝⠫⠞⠾ ⠏⠕⠇⠝⠕⠍⠕⠟⠊⠫ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁";
+"chat_topic_already_attached_error" = "⠨⠅ ⠪⠞⠕⠯ ⠞⠑⠍⠑ ⠥⠚⠑ ⠏⠗⠊⠅⠗⠑⠏⠇⠑⠝ ⠟⠁⠞";
+"error_sending_message" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"conversations_count_title" = "⠨⠃⠑⠎⠑⠙⠮ ⠶$1⠶";
+"messages_search_count" = "⠨⠝⠁⠯⠙⠑⠝⠕ ⠎⠕⠕⠃⠭⠑⠝⠊⠯⠒ $1";
+"friends_online_count" = "$1 ⠙⠗⠥⠵⠑⠯ ⠕⠝⠇⠁⠯⠝";
+"set_moderator_confirm" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠝⠁⠵⠝⠁⠟⠊⠞⠾ $1 ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠍ ⠪⠞⠕⠯ ⠃⠑⠎⠑⠙⠮⠢";
+"remove_moderator_confirm" = "⠨⠺⠮ ⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠕ ⠓⠕⠞⠊⠞⠑ ⠎⠝⠫⠞⠾ ⠏⠕⠇⠝⠕⠍⠕⠟⠊⠫ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠁ ⠎ $1⠢";
+"chat_invite_unauthorized" = "⠨⠺⠮ ⠝⠑ ⠁⠺⠞⠕⠗⠊⠵⠕⠺⠁⠝⠮";
+"chat_invite_unauth_notice" = "⠨⠟⠞⠕⠃⠮ ⠺⠎⠞⠥⠏⠊⠞⠾ ⠺ ⠃⠑⠎⠑⠙⠥⠂ ⠝⠑⠕⠃⠓⠕⠙⠊⠍⠕ ⠺⠕⠯⠞⠊ ⠝⠁ ⠎⠁⠯⠞⠲";
+"chat_invite_login_btn" = "⠨⠺⠕⠯⠞⠊";
+"chat_invite_not_registered" = "⠨⠑⠭⠡ ⠝⠑ ⠵⠁⠗⠑⠛⠊⠎⠞⠗⠊⠗⠕⠺⠁⠝⠮⠢";
+"chat_invite_invalid_error" = "⠨⠎⠎⠮⠇⠅⠁ ⠏⠗⠊⠛⠇⠁⠱⠑⠝⠊⠫ ⠝⠑⠙⠑⠯⠎⠞⠺⠊⠞⠑⠇⠾⠝⠁ ⠊⠇⠊ ⠎⠗⠕⠅ ⠑⠡ ⠙⠑⠯⠎⠞⠺⠊⠫ ⠊⠎⠞⠡⠅⠲";
+"stickers_empty_prompt" = "⠨⠥ ⠺⠁⠎ ⠏⠕⠅⠁ ⠝⠑⠞ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_goto_store" = "⠨⠍⠁⠛⠁⠵⠊⠝ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"stickers_recent" = "⠨⠝⠑⠙⠁⠺⠝⠊⠑ ⠎⠞⠊⠅⠑⠗⠮";
+"chat_permissions_settings" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠊ ⠏⠗⠁⠺ ⠃⠑⠎⠑⠙⠮";
+"chat_permissions_desc" = "⠨⠝⠁⠎⠞⠗⠕⠯⠞⠑⠂ ⠅⠁⠅⠊⠑ ⠙⠑⠯⠎⠞⠺⠊⠫ ⠍⠕⠛⠥⠞ ⠎⠕⠺⠑⠗⠱⠁⠞⠾ ⠥⠟⠁⠎⠞⠝⠊⠅⠊ ⠊ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠮ ⠪⠞⠕⠯ ⠃⠑⠎⠑⠙⠮⠲";
+"chat_perm_invite" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠏⠗⠊⠛⠇⠁⠱⠁⠞⠾ ⠝⠕⠺⠮⠓ ⠥⠟⠁⠎⠞⠝⠊⠅⠕⠺";
+"chat_perm_change_info" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠍⠑⠝⠫⠞⠾ ⠝⠁⠵⠺⠁⠝⠊⠑⠂ ⠋⠕⠞⠕ ⠊ ⠕⠏⠊⠎⠁⠝⠊⠑";
+"chat_perm_change_pin" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠵⠁⠅⠗⠑⠏⠇⠫⠞⠾ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"chat_perm_use_mass_mentions" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠊⠎⠏⠕⠇⠾⠵⠕⠺⠁⠞⠾ @⠁⠇⠇ ⠊ @⠕⠝⠇⠊⠝⠑";
+"chat_perm_see_invite_link" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠺⠊⠙⠑⠞⠾ ⠎⠎⠮⠇⠅⠥⠤⠏⠗⠊⠛⠇⠁⠱⠑⠝⠊⠑";
+"chat_perm_change_invite_link" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠎⠃⠗⠁⠎⠮⠺⠁⠞⠾ ⠎⠎⠮⠇⠅⠥⠤⠏⠗⠊⠛⠇⠁⠱⠑⠝⠊⠑";
+"chat_perm_change_admins" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠝⠁⠵⠝⠁⠟⠁⠞⠾ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠕⠺";
+"chat_perm_all" = "⠨⠺⠎⠑ ⠥⠟⠁⠎⠞⠝⠊⠅⠊";
+"chat_perm_admin" = "⠨⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗⠮ ⠊ ⠎⠕⠵⠙⠁⠞⠑⠇⠾";
+"chat_perm_owner" = "⠨⠞⠕⠇⠾⠅⠕ ⠎⠕⠵⠙⠁⠞⠑⠇⠾";
+"chat_mute_notifications" = "⠨⠕⠞⠅⠇⠳⠟⠊⠞⠾ ⠥⠺⠑⠙⠕⠍⠇⠑⠝⠊⠫";
+"chat_unmute_notifications" = "⠨⠺⠅⠇⠳⠟⠊⠞⠾ ⠥⠺⠑⠙⠕⠍⠇⠑⠝⠊⠫";
+"chat_mute_1_hour" = "⠨⠝⠁ ⠼⠁ ⠟⠁⠎";
+"chat_mute_8_hours" = "⠨⠝⠁ ⠼⠓ ⠟⠁⠎⠕⠺";
+"chat_mute_forever" = "⠨⠝⠁⠺⠎⠑⠛⠙⠁";
+"chat_mute_title" = "⠨⠝⠁⠎⠞⠗⠕⠯⠅⠁ ⠥⠺⠑⠙⠕⠍⠇⠑⠝⠊⠯";
+"chat_mute_sound" = "⠨⠵⠺⠥⠅⠕⠺⠮⠑ ⠕⠏⠕⠺⠑⠭⠑⠝⠊⠫";
+"chat_mention_all" = "⠨⠺⠎⠑ ⠥⠟⠁⠎⠞⠝⠊⠅⠊ ⠃⠑⠎⠑⠙⠮";
+"chat_mention_online" = "⠨⠥⠟⠁⠎⠞⠝⠊⠅⠊ ⠕⠝⠇⠁⠯⠝";
+
+"router_reconnect_error" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠎⠞⠗⠁⠝⠊⠉⠥ ⠏⠕⠎⠇⠑ ⠝⠑⠎⠅⠕⠇⠾⠅⠊⠓ ⠏⠕⠏⠮⠞⠕⠅⠲ ⠨⠏⠕⠏⠗⠕⠃⠕⠺⠁⠞⠾ ⠕⠞⠅⠗⠮⠞⠾ ⠑⠡ ⠝⠁⠏⠗⠫⠍⠥⠳⠢";
+
+/* Catalogues */
+
+"catalogues" = "⠨⠅⠁⠞⠁⠇⠕⠛⠊";
+"new_posts" = "⠨⠇⠑⠝⠞⠁";
+"new_posts_global" = "⠨⠺⠎⠑ ⠝⠕⠺⠕⠎⠞⠊";
+
+"post_target_note" = "⠨⠵⠁⠍⠑⠞⠅⠁";
+"post_target_photo" = "⠨⠋⠕⠞⠕";
+"post_target_topic" = "⠨⠕⠃⠎⠥⠚⠙⠑⠝⠊⠑";
+"post_target_video" = "⠨⠺⠊⠙⠑⠕⠵⠁⠏⠊⠎⠾";
+"post_target_playlist" = "⠨⠏⠇⠑⠯⠇⠊⠎⠞";
+"toggle_comments_checkbox" = "⠨⠗⠁⠵⠗⠑⠱⠊⠞⠾ ⠅⠕⠍⠍⠑⠝⠞⠊⠗⠕⠺⠁⠝⠊⠑";
+
+/* Synchronization & Codebase Coverage Keys */
+
+"access_denied" = "⠨⠙⠕⠎⠞⠥⠏ ⠵⠁⠏⠗⠑⠭⠡⠝";
+"admin_public" = "⠨⠏⠥⠃⠇⠊⠟⠝⠮⠯";
+"admin_hide_from_catalog" = "⠨⠎⠅⠗⠮⠞⠾ ⠊⠵ ⠅⠁⠞⠁⠇⠕⠛⠁";
+"admin_hidden_from_catalog" = "⠨⠎⠅⠗⠮⠞⠕ ⠊⠵ ⠅⠁⠞⠁⠇⠕⠛⠁";
+"admin_return_to_catalog" = "⠨⠺⠑⠗⠝⠥⠞⠾ ⠺ ⠅⠁⠞⠁⠇⠕⠛";
+"admin_returned_to_catalog" = "⠨⠺⠕⠵⠺⠗⠁⠭⠑⠝⠕ ⠺ ⠅⠁⠞⠁⠇⠕⠛";
+"admin_sticker_added" = "⠨⠎⠞⠊⠅⠑⠗ ⠙⠕⠃⠁⠺⠇⠑⠝";
+"admin_sticker_added_desc" = "⠨⠎⠞⠊⠅⠑⠗ ⠃⠮⠇ ⠥⠎⠏⠑⠱⠝⠕ ⠙⠕⠃⠁⠺⠇⠑⠝ ⠺ ⠝⠁⠃⠕⠗⠲";
+"admin_sticker_deleted" = "⠨⠎⠞⠊⠅⠑⠗ ⠥⠙⠁⠇⠡⠝";
+"admin_sticker_image_bad" = "⠨⠝⠑⠺⠑⠗⠝⠮⠯ ⠋⠕⠗⠍⠁⠞ ⠊⠵⠕⠃⠗⠁⠚⠑⠝⠊⠫ ⠎⠞⠊⠅⠑⠗⠁";
+"admin_sticker_outline_uploaded" = "⠨⠅⠕⠝⠞⠥⠗ ⠎⠞⠊⠅⠑⠗⠁ ⠵⠁⠛⠗⠥⠚⠑⠝";
+"admin_sticker_saved" = "⠨⠎⠞⠊⠅⠑⠗ ⠎⠕⠓⠗⠁⠝⠡⠝";
+"admin_sticker_upload_failed" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠎⠞⠊⠅⠑⠗";
+"admin_stickerpack_new" = "⠨⠝⠕⠺⠮⠯ ⠝⠁⠃⠕⠗ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"admin_stickerpack_saved" = "⠨⠝⠁⠃⠕⠗ ⠎⠞⠊⠅⠑⠗⠕⠺ ⠎⠕⠓⠗⠁⠝⠡⠝";
+"admin_stickerpack_saved_desc" = "⠨⠝⠁⠃⠕⠗ ⠎⠞⠊⠅⠑⠗⠕⠺ ⠃⠮⠇ ⠥⠎⠏⠑⠱⠝⠕ ⠎⠕⠓⠗⠁⠝⠡⠝⠲";
+"admin_stickerpacks" = "⠨⠝⠁⠃⠕⠗⠮ ⠎⠞⠊⠅⠑⠗⠕⠺";
+"admin_unlisted" = "⠨⠎⠅⠗⠮⠞⠮⠯";
+"admin_user_online_incognite" = "⠨⠕⠝⠇⠁⠯⠝ ⠶⠊⠝⠅⠕⠛⠝⠊⠞⠕⠶";
+"clear" = "⠨⠕⠟⠊⠎⠞⠊⠞⠾";
+"error_loading_post" = "⠨⠕⠱⠊⠃⠅⠁ ⠏⠗⠊ ⠵⠁⠛⠗⠥⠵⠅⠑ ⠵⠁⠏⠊⠎⠊";
+"error_no_album_name" = "⠨⠝⠑ ⠥⠅⠁⠵⠁⠝⠕ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠁⠇⠾⠃⠕⠍⠁";
+"error_no_app_name" = "⠨⠝⠑ ⠥⠅⠁⠵⠁⠝⠕ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠏⠗⠊⠇⠕⠚⠑⠝⠊⠫";
+"error_no_video_name" = "⠨⠝⠑ ⠥⠅⠁⠵⠁⠝⠕ ⠝⠁⠵⠺⠁⠝⠊⠑ ⠺⠊⠙⠑⠕";
+"events" = "⠨⠍⠑⠗⠕⠏⠗⠊⠫⠞⠊⠫";
+"feature_disabled" = "⠨⠪⠞⠁ ⠋⠥⠝⠅⠉⠊⠫ ⠕⠞⠅⠇⠳⠟⠑⠝⠁";
+"feed_ignore" = "⠨⠎⠅⠗⠮⠞⠾ ⠊⠵ ⠇⠑⠝⠞⠮";
+"feed_unignore" = "⠨⠺⠑⠗⠝⠥⠞⠾ ⠺ ⠇⠑⠝⠞⠥";
+"gender" = "⠨⠏⠕⠇";
+"graffiti_flash_color" = "⠨⠉⠺⠑⠞";
+"graffiti_flash_opacity" = "⠨⠊⠝⠞⠑⠝⠎⠊⠺⠝⠕⠎⠞⠾";
+"graffiti_flash_thickness" = "⠨⠞⠕⠇⠭⠊⠝⠁";
+"graffiti_full_screen" = "⠨⠝⠁ ⠺⠑⠎⠾ ⠪⠅⠗⠁⠝";
+"graffiti_normal_size" = "⠨⠕⠃⠮⠟⠝⠮⠯ ⠗⠁⠵⠍⠑⠗";
+"invalid_playlist" = "⠨⠝⠑⠺⠑⠗⠝⠮⠯ ⠏⠇⠑⠯⠇⠊⠎⠞";
+"members" = "⠨⠥⠟⠁⠎⠞⠝⠊⠅⠊";
+"messenger_friends_info" = "⠨⠎⠏⠊⠎⠕⠅ ⠙⠗⠥⠵⠑⠯";
+"minimize" = "⠨⠎⠺⠑⠗⠝⠥⠞⠾";
+"new_message" = "⠨⠝⠕⠺⠕⠑ ⠎⠕⠕⠃⠭⠑⠝⠊⠑";
+"next" = "⠨⠙⠁⠇⠑⠑";
+"not_your_pc" = "⠨⠟⠥⠚⠕⠯ ⠅⠕⠍⠏⠾⠳⠞⠑⠗";
+"only_audios_accepted" = "⠨⠗⠁⠵⠗⠑⠱⠑⠝⠮ ⠞⠕⠇⠾⠅⠕ ⠁⠥⠙⠊⠕⠋⠁⠯⠇⠮";
+"peformer" = "⠨⠊⠎⠏⠕⠇⠝⠊⠞⠑⠇⠾";
+"post_display_error_switching_unavailable" = "⠨⠏⠑⠗⠑⠅⠇⠳⠟⠑⠝⠊⠑ ⠝⠑⠙⠕⠎⠞⠥⠏⠝⠕";
+"purchase_failed" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠎⠕⠺⠑⠗⠱⠊⠞⠾ ⠏⠕⠅⠥⠏⠅⠥";
+"reported_message_contains_1" = "⠨⠺⠇⠕⠚⠑⠝⠊⠑ ⠺ ⠎⠕⠕⠃⠭⠑⠝⠊⠫⠓";
+"reported_message_contains_2" = "⠨⠞⠑⠅⠎⠞ ⠎⠕⠕⠃⠭⠑⠝⠊⠫";
+"reported_message_contains_3" = "⠨⠁⠺⠞⠕⠗ ⠎⠕⠕⠃⠭⠑⠝⠊⠫ ⠤ ⠊⠙ $1⠂ ⠝⠁⠏⠊⠎⠁⠝⠝⠮⠯ ⠺ ⠟⠁⠞⠑ ⠎ ⠊⠙ $2⠲";
+"resolve_message_context" = "⠨⠥⠎⠞⠗⠁⠝⠊⠞⠾ ⠅⠕⠝⠞⠑⠅⠎⠞";
+"select" = "⠨⠺⠮⠃⠗⠁⠞⠾";
+"show_slideshow" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠎⠇⠁⠯⠙⠤⠱⠕⠥";
+"smiles" = "⠨⠎⠍⠁⠯⠇⠮";
+"stickers_not_authorized" = "⠨⠺⠮ ⠝⠑ ⠁⠺⠞⠕⠗⠊⠵⠕⠺⠁⠝⠮ ⠙⠇⠫ ⠗⠁⠃⠕⠞⠮ ⠎⠕ ⠎⠞⠊⠅⠑⠗⠁⠍⠊";
+"unlisted" = "⠨⠙⠕⠎⠞⠥⠏⠝⠕ ⠞⠕⠇⠾⠅⠕ ⠏⠕ ⠎⠎⠮⠇⠅⠑";
+"upload" = "⠨⠵⠁⠛⠗⠥⠵⠊⠞⠾";
+"user" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾";
+"admin_deactivated" = "⠙⠑⠁⠅⠞⠊⠺⠊⠗⠕⠺⠁⠝";
+"admin_show_deleted" = "⠨⠏⠕⠅⠁⠵⠁⠞⠾ ⠥⠙⠁⠇⠡⠝⠝⠮⠓";
+"admin_hide_deleted" = "⠨⠎⠅⠗⠮⠞⠾ ⠥⠙⠁⠇⠡⠝⠝⠮⠓";
+"moderation_view_title" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗ ⠎⠅⠗⠮⠞⠕⠯ ⠎⠞⠗⠁⠝⠊⠉⠮";
+"moderation_view_warning" = "⠨⠺⠮ ⠺⠊⠙⠊⠞⠑ ⠪⠞⠥ ⠎⠞⠗⠁⠝⠊⠉⠥ ⠅⠁⠅ ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠕⠗ ⠊⠝⠎⠞⠁⠝⠎⠁⠲ ⠨⠝⠑ ⠙⠑⠇⠁⠯⠞⠑ ⠎⠅⠗⠊⠝⠱⠕⠞⠮ ⠊ ⠝⠑ ⠏⠑⠗⠑⠙⠁⠺⠁⠯⠞⠑ ⠑⠡ ⠎⠕⠙⠑⠗⠚⠊⠍⠕⠑ ⠞⠗⠑⠞⠾⠊⠍ ⠇⠊⠉⠁⠍⠲";
+"moderation_view_readonly" = "⠨⠺⠵⠁⠊⠍⠕⠙⠑⠯⠎⠞⠺⠊⠑ ⠎ ⠪⠞⠕⠯ ⠎⠞⠗⠁⠝⠊⠉⠑⠯ ⠕⠞⠅⠇⠳⠟⠑⠝⠕⠲";
+"moderation_view_readonly_friends" = "⠨⠺⠵⠁⠊⠍⠕⠙⠑⠯⠎⠞⠺⠊⠑ ⠕⠛⠗⠁⠝⠊⠟⠑⠝⠕⠒ ⠍⠕⠚⠝⠕ ⠕⠞⠏⠗⠁⠺⠊⠞⠾ ⠵⠁⠫⠺⠅⠥ ⠺ ⠙⠗⠥⠵⠾⠫⠲";
+"moderation_view_closed" = "⠨⠏⠗⠕⠋⠊⠇⠾ ⠵⠁⠅⠗⠮⠞⠲";
+"moderation_view_banned" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠵⠁⠃⠇⠕⠅⠊⠗⠕⠺⠁⠝⠲";
+"moderation_view_deleted" = "⠨⠎⠞⠗⠁⠝⠊⠉⠁ ⠥⠙⠁⠇⠑⠝⠁⠲";
+"moderation_view_deactivated" = "⠨⠎⠞⠗⠁⠝⠊⠉⠁ ⠙⠑⠁⠅⠞⠊⠺⠊⠗⠕⠺⠁⠝⠁⠲ ⠨⠺⠕⠎⠎⠞⠁⠝⠕⠺⠇⠑⠝⠊⠑ ⠺⠕⠵⠍⠕⠚⠝⠕ ⠙⠕ $1⠲";
+"moderation_view_blacklisted" = "⠨⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠾ ⠕⠛⠗⠁⠝⠊⠟⠊⠇ ⠙⠕⠎⠞⠥⠏ ⠅ ⠎⠺⠕⠑⠯ ⠎⠞⠗⠁⠝⠊⠉⠑ ⠶⠟⠡⠗⠝⠮⠯ ⠎⠏⠊⠎⠕⠅⠶⠲";
+"moderation_view_blacklisted_by_viewer" = "⠨⠺⠮ ⠙⠕⠃⠁⠺⠊⠇⠊ ⠪⠞⠕⠛⠕ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ ⠺ ⠟⠡⠗⠝⠮⠯ ⠎⠏⠊⠎⠕⠅⠲";
+"moderation_view_restore" = "⠨⠺⠕⠎⠎⠞⠁⠝⠕⠺⠊⠞⠾ ⠎⠞⠗⠁⠝⠊⠉⠥";
+"moderation_view_unban_title" = "⠨⠗⠁⠵⠃⠇⠕⠅⠊⠗⠕⠺⠁⠞⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫";
+"moderation_view_restore_title" = "⠨⠺⠕⠎⠎⠞⠁⠝⠕⠺⠊⠞⠾ ⠎⠞⠗⠁⠝⠊⠉⠥";
+"moderation_view_unban_confirm" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠗⠁⠵⠃⠇⠕⠅⠊⠗⠕⠺⠁⠞⠾ ⠏⠕⠇⠾⠵⠕⠺⠁⠞⠑⠇⠫ $1⠲";
+"moderation_view_restore_confirm" = "⠨⠺⠮ ⠎⠕⠃⠊⠗⠁⠑⠞⠑⠎⠾ ⠺⠕⠎⠎⠞⠁⠝⠕⠺⠊⠞⠾ ⠎⠞⠗⠁⠝⠊⠉⠥ $1⠲";
+
+"funny_setting" = "⠨⠺⠑⠎⠡⠇⠁⠫ ⠝⠁⠎⠞⠗⠕⠯⠅⠁";
+
+/* Instance stories */
+"stories_more" = "⠨⠙⠗⠥⠛⠊⠑ ⠙⠑⠯⠎⠞⠺⠊⠫";
+"stories" = "⠨⠊⠎⠞⠕⠗⠊⠊";
+"stories_title" = "⠨⠊⠎⠞⠕⠗⠊⠊";
+"stories_expiry" = "⠨⠊⠎⠟⠑⠵⠁⠳⠞ ⠟⠑⠗⠑⠵ ⠼⠃⠙ ⠟⠁⠎⠁";
+"stories_new" = "⠨⠝⠕⠺⠁⠫ ⠊⠎⠞⠕⠗⠊⠫";
+"stories_watch" = "⠨⠎⠍⠕⠞⠗⠑⠞⠾ ⠊⠎⠞⠕⠗⠊⠳";
+"stories_close" = "⠨⠵⠁⠅⠗⠮⠞⠾";
+"stories_error" = "⠨⠏⠗⠕⠊⠵⠕⠱⠇⠁ ⠕⠱⠊⠃⠅⠁⠲ ⠨⠏⠕⠏⠗⠕⠃⠥⠯⠞⠑ ⠑⠭⠡ ⠗⠁⠵⠲";
+"stories_empty" = "⠨⠊⠎⠞⠕⠗⠊⠯ ⠏⠕⠅⠁ ⠝⠑⠞⠲";
+"stories_upload_help" = "⠨⠋⠕⠞⠕ ⠊⠇⠊ ⠺⠊⠙⠑⠕ ⠙⠕ ⠼⠋⠚ ⠎⠑⠅⠥⠝⠙ ⠊ ⠼⠑⠚ ⠨⠍⠨⠃⠲ ⠨⠊⠎⠞⠕⠗⠊⠊ ⠊⠎⠟⠑⠵⠁⠳⠞ ⠟⠑⠗⠑⠵ ⠼⠃⠙ ⠟⠁⠎⠁⠲";
+"stories_media" = "⠨⠋⠕⠞⠕ ⠊⠇⠊ ⠺⠊⠙⠑⠕";
+"stories_caption" = "⠨⠏⠕⠙⠏⠊⠎⠾";
+"stories_music" = "⠨⠍⠥⠵⠮⠅⠁ ⠎ ⠎⠑⠗⠺⠑⠗⠁ ⠶⠝⠑⠕⠃⠫⠵⠁⠞⠑⠇⠾⠝⠕⠶";
+"stories_search_music" = "⠨⠝⠁⠯⠞⠊ ⠊⠎⠏⠕⠇⠝⠊⠞⠑⠇⠫ ⠊⠇⠊ ⠅⠕⠍⠏⠕⠵⠊⠉⠊⠳";
+"stories_no_music" = "⠨⠃⠑⠵ ⠍⠥⠵⠮⠅⠊";
+"stories_music_start" = "⠨⠝⠁⠟⠁⠇⠕ ⠍⠥⠵⠮⠅⠊ ⠶⠎⠑⠅⠥⠝⠙⠮⠶";
+"stories_privacy" = "⠨⠅⠞⠕ ⠍⠕⠚⠑⠞ ⠎⠍⠕⠞⠗⠑⠞⠾";
+"stories_everyone" = "⠨⠺⠎⠑";
+"stories_followers" = "⠨⠍⠕⠊ ⠏⠕⠙⠏⠊⠎⠟⠊⠅⠊";
+"stories_friends" = "⠨⠙⠗⠥⠵⠾⠫";
+"stories_only_me" = "⠨⠞⠕⠇⠾⠅⠕ ⠫";
+"stories_allow_comments" = "⠨⠗⠁⠵⠗⠑⠱⠊⠞⠾ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊";
+"stories_allow_share" = "⠨⠗⠁⠵⠗⠑⠱⠊⠞⠾ ⠗⠑⠏⠕⠎⠞⠮ ⠶⠞⠕⠇⠾⠅⠕ ⠙⠇⠫ ⠕⠃⠭⠑⠙⠕⠎⠞⠥⠏⠝⠮⠓ ⠊⠎⠞⠕⠗⠊⠯⠶";
+"stories_publish" = "⠨⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠞⠾ ⠊⠎⠞⠕⠗⠊⠳";
+"stories_file_too_large" = "⠨⠋⠁⠯⠇ ⠏⠗⠑⠺⠮⠱⠁⠑⠞ ⠼⠑⠚ ⠨⠍⠨⠃⠲";
+"stories_video_too_long" = "⠨⠺⠊⠙⠑⠕ ⠙⠕⠇⠚⠝⠕ ⠃⠮⠞⠾ ⠝⠑ ⠙⠇⠊⠝⠝⠑⠑ ⠼⠋⠚ ⠎⠑⠅⠥⠝⠙⠲";
+"stories_uploading" = "⠨⠵⠁⠛⠗⠥⠵⠅⠁…";
+"stories_processing" = "⠨⠕⠃⠗⠁⠃⠕⠞⠅⠁⠲ ⠨⠝⠑ ⠵⠁⠅⠗⠮⠺⠁⠯⠞⠑ ⠪⠞⠕ ⠕⠅⠝⠕…";
+"stories_cancelled" = "⠨⠵⠁⠛⠗⠥⠵⠅⠁ ⠕⠞⠍⠑⠝⠑⠝⠁⠲";
+"stories_previous" = "⠨⠏⠗⠑⠙⠮⠙⠥⠭⠁⠫ ⠊⠎⠞⠕⠗⠊⠫";
+"stories_next" = "⠨⠎⠇⠑⠙⠥⠳⠭⠁⠫ ⠊⠎⠞⠕⠗⠊⠫";
+"stories_pause" = "⠨⠏⠁⠥⠵⠁ / ⠺⠕⠎⠏⠗⠕⠊⠵⠺⠑⠙⠑⠝⠊⠑";
+"stories_comments" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠊";
+"stories_write_comment" = "⠨⠝⠁⠏⠊⠎⠁⠞⠾ ⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠯…";
+"stories_send" = "⠨⠕⠞⠏⠗⠁⠺⠊⠞⠾";
+"stories_delete" = "⠨⠥⠙⠁⠇⠊⠞⠾";
+"stories_no_comments" = "⠨⠅⠕⠍⠍⠑⠝⠞⠁⠗⠊⠑⠺ ⠏⠕⠅⠁ ⠝⠑⠞⠲";
+"stories_unavailable" = "⠨⠪⠞⠁ ⠊⠎⠞⠕⠗⠊⠫ ⠝⠑⠙⠕⠎⠞⠥⠏⠝⠁ ⠊⠇⠊ ⠎⠗⠕⠅ ⠑⠡ ⠙⠑⠯⠎⠞⠺⠊⠫ ⠊⠎⠞⠡⠅⠲";
+"stories_repost" = "⠨⠏⠕⠙⠑⠇⠊⠞⠾⠎⠫";
+"stories_repost_message" = "⠨⠎⠕⠕⠃⠭⠑⠝⠊⠑ ⠅ ⠗⠑⠏⠕⠎⠞⠥ ⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠑⠝⠑⠒";
+"stories_reposted" = "⠨⠕⠏⠥⠃⠇⠊⠅⠕⠺⠁⠝⠕ ⠝⠁ ⠺⠁⠱⠑⠯ ⠎⠞⠑⠝⠑⠲ ⠨⠎⠎⠮⠇⠅⠁ ⠏⠑⠗⠑⠎⠞⠁⠝⠑⠞ ⠗⠁⠃⠕⠞⠁⠞⠾ ⠏⠕⠎⠇⠑ ⠊⠎⠞⠑⠟⠑⠝⠊⠫ ⠎⠗⠕⠅⠁ ⠊⠎⠞⠕⠗⠊⠊⠲";
+"stories_report" = "⠨⠏⠕⠚⠁⠇⠕⠺⠁⠞⠾⠎⠫";
+"stories_reason" = "⠨⠏⠗⠊⠟⠊⠝⠁";
+"stories_reported_ok" = "⠨⠺⠁⠱⠁ ⠚⠁⠇⠕⠃⠁ ⠕⠞⠏⠗⠁⠺⠇⠑⠝⠁ ⠍⠕⠙⠑⠗⠁⠞⠕⠗⠁⠍⠲";
+"stories_delete_confirm" = "⠨⠥⠙⠁⠇⠊⠞⠾ ⠪⠞⠥ ⠊⠎⠞⠕⠗⠊⠳⠢";
+"stories_views" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗⠮";
+"stories_moderation" = "⠨⠍⠕⠙⠑⠗⠁⠉⠊⠫ ⠊⠎⠞⠕⠗⠊⠯";
+"stories_retention" = "⠨⠊⠎⠞⠕⠗⠊⠊ ⠎⠅⠗⠮⠺⠁⠳⠞⠎⠫ ⠟⠑⠗⠑⠵ ⠼⠃⠙ ⠟⠁⠎⠁⠲ ⠨⠍⠑⠙⠊⠁ ⠊⠎⠞⠡⠅⠱⠊⠓ ⠊ ⠥⠙⠁⠇⠡⠝⠝⠮⠓ ⠊⠎⠞⠕⠗⠊⠯ ⠓⠗⠁⠝⠫⠞⠎⠫ ⠙⠇⠫ ⠍⠕⠙⠑⠗⠁⠉⠊⠊ ⠼⠉⠚ ⠙⠝⠑⠯⠲";
+"stories_active" = "⠨⠁⠅⠞⠊⠺⠝⠮⠑";
+"stories_reported" = "⠨⠚⠁⠇⠕⠃⠮";
+"stories_expired" = "⠨⠊⠎⠞⠡⠅⠱⠊⠑";
+"stories_preview" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗";
+"stories_details" = "⠨⠎⠺⠑⠙⠑⠝⠊⠫ ⠊ ⠚⠁⠇⠕⠃⠮";
+"stories_resolve" = "⠨⠵⠁⠅⠗⠮⠞⠾ ⠚⠁⠇⠕⠃⠮";
