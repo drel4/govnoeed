@@ -2295,6 +2295,7 @@
 "admin_first_known_ip" = "⠨⠏⠑⠗⠺⠮⠯ ⠨⠊⠨⠏";
 "admin_shortcode" = "⠨⠅⠕⠗⠕⠞⠅⠊⠯ ⠁⠙⠗⠑⠎";
 "admin_verification" = "⠨⠺⠑⠗⠊⠋⠊⠅⠁⠉⠊⠫";
+"admin_verification_second" = "⠨⠺⠑⠗⠊⠋⠊⠅⠁⠉⠊⠫ ⠼⠃";
 "admin_hide_global_feed" = "⠨⠝⠑ ⠕⠞⠕⠃⠗⠁⠚⠁⠞⠾ ⠺ ⠛⠇⠕⠃⠁⠇⠾⠝⠕⠯ ⠇⠑⠝⠞⠑";
 "admin_can_create_stickers" = "⠨⠎⠕⠵⠙⠁⠝⠊⠑ ⠝⠁⠃⠕⠗⠕⠺ ⠎⠞⠊⠅⠑⠗⠕⠺";
 "admin_banreason" = "⠨⠏⠗⠊⠟⠊⠝⠁ ⠃⠇⠕⠅⠊⠗⠕⠺⠅⠊";
