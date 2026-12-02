@@ -43,6 +43,10 @@
          class="name-checkmark"
          src="/assets/packages/static/openvk/img/checkmark.png"
          />
+    <img n:if="$user->isVerifiedSecond()"
+         class="name-checkmark name-checkmark-second"
+         src="/assets/packages/static/openvk/img/checkmark2.png"
+         />
     <span n:if="isset($thisUser) && $user->getId() == $thisUser->getId()"><b>({_this_is_you})</b></span>
 
     <!-- DEBUG: ONLINE REPORT: static {$user->getOnline()->timestamp()}s adjusted {$user->getOnline()->timestamp() + 2505600}s real {time()}s -->

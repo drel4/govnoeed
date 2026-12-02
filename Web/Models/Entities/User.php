@@ -333,6 +333,11 @@ class User extends RowModel
         return $this->getRecord()->alert;
     }
 
+    public function rawVerifiedSecond(): bool
+    {
+        return (bool) ($this->getRecord()->verified_second ?? false);
+    }
+
     public function getTextForContentBan(string $type): string
     {
         switch ($type) {
@@ -1321,6 +1326,23 @@ class User extends RowModel
         }
 
         return (bool) $this->getRecord()->verified;
+    }
+
+    /**
+     * Second verification tier.
+     *
+     * Behaves exactly like isVerified() as far as permissions and the API are concerned;
+     * it only renders an additional checkmark next to the regular one. A user cannot hold
+     * this tier without the regular verification, so it is reported as false whenever
+     * isVerified() is false.
+     */
+    public function isVerifiedSecond(): bool
+    {
+        if (!$this->isVerified()) {
+            return false;
+        }
+
+        return $this->rawVerifiedSecond();
     }
 
     public function canCreateStickers(): bool

@@ -131,6 +131,10 @@
                                                                 class="name-checkmark"
                                                                 src="/assets/packages/static/openvk/img/checkmark.png"
                                                             />
+                                                            <img n:if="$dat->isVerifiedSecond()"
+                                                                class="name-checkmark name-checkmark-second"
+                                                                src="/assets/packages/static/openvk/img/checkmark2.png"
+                                                            />
                                                         </b>
                                                         {if $dat->getId() == $thisUser->getId()}
                                                             ({_s_it_is_you})
@@ -231,6 +235,10 @@
                                                                 class="name-checkmark"
                                                                 src="/assets/packages/static/openvk/img/checkmark.png"
                                                             />
+                                                            <img n:if="$dat->isVerifiedSecond()"
+                                                                class="name-checkmark name-checkmark-second"
+                                                                src="/assets/packages/static/openvk/img/checkmark2.png"
+                                                            />
                                                         </b>
                                                     </a>
 
@@ -289,6 +297,10 @@
                                                             <img n:if="$dat->isVerified()" 
                                                                 class="name-checkmark"
                                                                 src="/assets/packages/static/openvk/img/checkmark.png"
+                                                            />
+                                                            <img n:if="$dat->isVerifiedSecond()"
+                                                                class="name-checkmark name-checkmark-second"
+                                                                src="/assets/packages/static/openvk/img/checkmark2.png"
                                                             />
                                                         </b>
                                                     </a>

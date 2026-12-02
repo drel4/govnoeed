@@ -165,6 +165,9 @@ final class Users extends VKAPIRequestHandler
                         case "verified":
                             $response[$i]->verified = (int) $usr->isVerified();
                             break;
+                        case "verified_second":
+                            $response[$i]->verified_second = (int) $usr->isVerifiedSecond();
+                            break;
                         case "sex":
                             $response[$i]->sex = $usr->isFemale() ? 1 : ($usr->isNeutral() ? 0 : 2);
                             break;

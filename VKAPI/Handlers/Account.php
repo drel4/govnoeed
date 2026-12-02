@@ -27,6 +27,7 @@ final class Account extends VKAPIRequestHandler
             "is_service_account"  => false,
             "id"                  => $user->getId(),
             "is_verified"         => $user->isVerified(),
+            "is_verified_second"  => $user->isVerifiedSecond(),
             "verification_status" => $user->isVerified() ? 'verified' : 'unverified',
             "can_create_stickers" => $user->canCreateStickers(),
             "last_name"           => $user->getLastName(),

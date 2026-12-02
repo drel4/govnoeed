@@ -656,6 +656,10 @@ body.no_footer .navigation_footer {
     margin-left: 2pt;
 }
 
+.name-checkmark-second {
+    margin-left: 1pt;
+}
+
 #profile_link,
 .profile_link {
     display: block;

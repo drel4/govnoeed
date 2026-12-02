@@ -252,7 +252,9 @@ final class AdminPresenter extends OpenVKPresenter
                 if ($user->onlineStatus() != $this->postParam("online")) {
                     $user->setOnline(intval($this->postParam("online")));
                 }
-                $user->setVerified(empty($this->postParam("verify") ? 0 : 1));
+                $isVerified = !empty($this->postParam("verify"));
+                $user->setVerified($isVerified);
+                $user->setVerified_Second($isVerified && !empty($this->postParam("verify_second")));
                 $user->setCanCreateStickers(!empty($this->postParam("can_create_stickers")));
                 if ($this->postParam("add-to-group")) {
                     if (!(new ChandlerGroups())->isUserAMember($this->postParam("add-to-group"), $user->getChandlerGUID())) {

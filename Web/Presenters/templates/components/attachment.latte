@@ -72,7 +72,7 @@
                     <td width="100%" valign="top">
                         <div class="post-author">
                             <a href="{$archivedPostAuthor->getURL()}"><b class="post-author-name">{$archivedPostAuthor->getCanonicalName()}</b></a>
-                            <img n:if="$archivedPostAuthor->isVerified()" class="name-checkmark" src="/assets/packages/static/openvk/img/checkmark.png">
+                            <img n:if="$archivedPostAuthor->isVerified()" class="name-checkmark" src="/assets/packages/static/openvk/img/checkmark.png"><img n:if="$archivedPostAuthor->isVerifiedSecond()" class="name-checkmark name-checkmark-second" src="/assets/packages/static/openvk/img/checkmark2.png">
                             <br>
                             <a href="javascript:void(0)" class="date" style="color: grey; cursor: default;">{_post_deleted}</a>
                         </div>

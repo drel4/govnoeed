@@ -160,6 +160,7 @@ final class Auth extends VKAPIRequestHandler
             "is_celebrity"           => false,
             "is_deactivated"         => false,
             "is_verified"            => (bool) $user->isVerified(),
+            "is_verified_second"     => (bool) $user->isVerifiedSecond(),
             "account_security_level" => 0,
             "age_group"              => 0,
         ];

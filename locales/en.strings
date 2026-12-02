@@ -1941,6 +1941,7 @@
 "admin_first_known_ip" = "First known IP";
 "admin_shortcode" = "Short code";
 "admin_verification" = "Verification";
+"admin_verification_second" = "Verification 2";
 "admin_hide_global_feed" = "Hide global feed";
 "admin_can_create_stickers" = "Create sticker packs";
 

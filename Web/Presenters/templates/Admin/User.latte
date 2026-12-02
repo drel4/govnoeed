@@ -71,8 +71,12 @@
             </div>
             <hr>
             <div class="field-group">
-                <label for="city">{_admin_verification}</label>
+                <label for="verify">{_admin_verification}</label>
                 <input class="toggle-large" type="checkbox" id="verify" name="verify" value="1" {if $user->isVerified()} checked {/if} />
+            </div>
+            <div class="field-group">
+                <label for="verify_second">{_admin_verification_second}</label>
+                <input class="toggle-large" type="checkbox" id="verify_second" name="verify_second" value="1" n:attr="checked => $user->rawVerifiedSecond(), disabled => !$user->isVerified()" />
             </div>
             <div class="field-group">
              <label for="city">{_admin_hide_global_feed}</label>
