@@ -93,8 +93,11 @@
     {/if}
 {elseif $attachment instanceof \openvk\Web\Models\Entities\Audio}
     {if $attachment->isVoicePost()}
+        {* Voice posts play from the plain MP3 export: the DASH manifest needs dash.js,
+           which the music player uses, but a short speech clip does not need adaptive
+           streaming and a native <audio> element keeps it simple and cheap. *}
         <div class="voice-post" data-att_type="voice" data-att_id="{$attachment->getPrettyId()}">
-            <audio class="voice-post-audio" preload="metadata" src="{$attachment->getURL()}"></audio>
+            <audio class="voice-post-audio" preload="metadata" src="{$attachment->getOriginalURL(true)}"></audio>
             <a href="javascript:void(0)" class="voice-post-toggle" aria-label="{_voice_play}"></a>
             <img class="voice-post-avatar" src="{$attachment->getOwner()->getAvatarURL("tiny")}" alt="" />
             <div class="voice-post-meta">

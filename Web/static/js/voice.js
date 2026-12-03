@@ -147,7 +147,12 @@ function startVoicePostComposer(form) {
                 return
             }
 
-            preview.nodes[0].src = URL.createObjectURL(blob)
+            // Some browsers (notably older Firefox) refuse to play back a blob whose
+            // WebM container lacks a duration; the preview is only a convenience, so a
+            // failure here must not block attaching the recording.
+            const previewNode = preview.nodes[0]
+            previewNode.src = URL.createObjectURL(blob)
+            previewNode.load()
             preview.attr("style", "")
             reviewBtn.attr("style", "")
             reviewBtn.nodes[0].__blob = blob
@@ -251,16 +256,32 @@ u(document).on("click", ".voice-post-toggle", (e) => {
         return
     }
 
+    // Pause any other voice post that is currently playing.
+    document.querySelectorAll("audio.voice-post-audio").forEach(other => {
+        if (other !== audio && !other.paused) {
+            other.pause()
+        }
+    })
+
     if (audio.paused) {
         audio.play().then(() => {
             wrapper.addClass("is-playing")
-        }).catch(() => {
+        }).catch((err) => {
+            console.error("voice post playback failed:", err, audio.currentSrc || audio.src)
             fastError(tr("voice_play_failed"))
         })
     } else {
         audio.pause()
         wrapper.removeClass("is-playing")
     }
+})
+
+u(document).on("play", "audio.voice-post-audio", (e) => {
+    u(e.target).closest(".voice-post").addClass("is-playing")
+})
+
+u(document).on("pause", "audio.voice-post-audio", (e) => {
+    u(e.target).closest(".voice-post").removeClass("is-playing")
 })
 
 u(document).on("ended", "audio.voice-post-audio", (e) => {
