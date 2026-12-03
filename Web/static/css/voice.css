@@ -1,0 +1,177 @@
+/* Voice posts
+ *
+ * Deliberately plain: colours come from the same variables/palette as the rest of the
+ * classic interface so the block blends into a post's attachment area. Keep selectors
+ * scoped to .voice-post / .voice-composer so themepacks (e.g. Midnight) can override
+ * individual rules in their own stylesheet without fighting specificity.
+ */
+
+.voice-post {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 420px;
+    padding: 7px 9px;
+    border: 1px solid #dae1e8;
+    border-radius: 3px;
+    background: #f7f9fb;
+    color: #45688e;
+    font-size: 12px;
+}
+
+.voice-post-audio {
+    display: none;
+}
+
+.voice-post-toggle {
+    flex: 0 0 auto;
+    position: relative;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #5079a2;
+    border: 1px solid #45688e;
+    cursor: pointer;
+}
+
+.voice-post-toggle::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-40%, -50%);
+    border-style: solid;
+    border-width: 6px 0 6px 9px;
+    border-color: transparent transparent transparent #fff;
+}
+
+.voice-post.is-playing .voice-post-toggle::after {
+    transform: translate(-50%, -50%);
+    border: 0;
+    width: 7px;
+    height: 9px;
+    border-left: 3px solid #fff;
+    border-right: 3px solid #fff;
+}
+
+.voice-post-avatar {
+    flex: 0 0 auto;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.voice-post-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+.voice-post-title {
+    font-weight: bold;
+    color: #45688e;
+}
+
+.voice-post-length {
+    color: #777;
+    font-variant-numeric: tabular-nums;
+}
+
+.voice-post-wave {
+    flex: 1 1 auto;
+    height: 14px;
+    min-width: 40px;
+    background-image: repeating-linear-gradient(
+        90deg,
+        #b9c9d9 0,
+        #b9c9d9 2px,
+        transparent 2px,
+        transparent 5px
+    );
+    background-position: center;
+    background-repeat: repeat-x;
+    background-size: 5px 10px;
+    opacity: .85;
+}
+
+.voice-post.is-playing .voice-post-wave {
+    background-image: repeating-linear-gradient(
+        90deg,
+        #5079a2 0,
+        #5079a2 2px,
+        transparent 2px,
+        transparent 5px
+    );
+    animation: voice-post-wave 900ms steps(2, end) infinite;
+}
+
+@keyframes voice-post-wave {
+    from { background-position-x: 0; }
+    to   { background-position-x: 10px; }
+}
+
+/* Composer dialog */
+
+.voice-composer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.voice-composer-hint {
+    color: #777;
+}
+
+.voice-composer-state {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-variant-numeric: tabular-nums;
+}
+
+.voice-composer-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #c6d1dc;
+}
+
+.voice-composer-state.is-recording .voice-composer-dot {
+    background: #c0392b;
+    animation: voice-composer-pulse 1s ease-in-out infinite;
+}
+
+@keyframes voice-composer-pulse {
+    0%, 100% { opacity: 1; }
+    50%      { opacity: .35; }
+}
+
+.voice-composer-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.voice-composer-actions .button {
+    margin: 0;
+}
+
+.voice-composer-preview {
+    width: 100%;
+}
+
+.voice-post .voice-post-toggle:focus-visible {
+    outline: 2px solid #45688e;
+    outline-offset: 2px;
+}
+
+/* Compact variant used inside comments, where attachment space is tighter. */
+.textarea_comments .voice-post,
+.comments .voice-post {
+    max-width: 100%;
+}

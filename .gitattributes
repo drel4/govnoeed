@@ -1,0 +1,20 @@
+# Shell scripts are executed inside the Linux container/host, so they must keep LF
+# endings even when the repository is checked out on Windows.
+*.sh            text eol=lf
+Web/Models/shell/*.sh  text eol=lf
+
+# Languages with strict parsers are safer normalised too.
+*.php           text eol=lf
+*.latte         text eol=lf
+*.yml           text eol=lf
+*.css           text eol=lf
+*.js            text eol=lf
+*.strings       text eol=lf
+*.sql           text eol=lf
+
+*.png           binary
+*.gif           binary
+*.jpg           binary
+*.mp4           binary
+*.mp3           binary
+*.webm          binary

@@ -1,5 +1,6 @@
 services:
     - openvk\Web\Presenters\StoriesPresenter
+    - openvk\Web\Presenters\VoicePresenter
     - openvk\Web\Presenters\AwayPresenter
     - openvk\Web\Presenters\AboutPresenter
     - openvk\Web\Presenters\AuthPresenter

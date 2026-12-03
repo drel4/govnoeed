@@ -92,9 +92,22 @@
         {/if}
     {/if}
 {elseif $attachment instanceof \openvk\Web\Models\Entities\Audio}
-    <div style="width:100%;" data-att_type='audio' data-att_id="{$attachment->getPrettyId()}">
-        {include "../Audio/player.latte", audio => $attachment}
-    </div>
+    {if $attachment->isVoicePost()}
+        <div class="voice-post" data-att_type="voice" data-att_id="{$attachment->getPrettyId()}">
+            <audio class="voice-post-audio" preload="metadata" src="{$attachment->getURL()}"></audio>
+            <a href="javascript:void(0)" class="voice-post-toggle" aria-label="{_voice_play}"></a>
+            <img class="voice-post-avatar" src="{$attachment->getOwner()->getAvatarURL("tiny")}" alt="" />
+            <div class="voice-post-meta">
+                <span class="voice-post-title">{_voice}</span>
+                <span class="voice-post-length" data-length="{$attachment->getLength()}">{$attachment->getFormattedLength()}</span>
+                <span class="voice-post-wave" aria-hidden="true"></span>
+            </div>
+        </div>
+    {else}
+        <div style="width:100%;" data-att_type='audio' data-att_id="{$attachment->getPrettyId()}">
+            {include "../Audio/player.latte", audio => $attachment}
+        </div>
+    {/if}
 {elseif $attachment instanceof \openvk\Web\Models\Entities\Document}
     <div style="width:100%;">
         <div style="display:none" data-att_type="doc" data-att_id="{$attachment->getPrettiestId()}">

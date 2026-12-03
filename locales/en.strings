@@ -3592,3 +3592,19 @@
 "stories_preview" = "Preview";
 "stories_details" = "Details and reports";
 "stories_resolve" = "Resolve reports";
+
+/* Voice posts */
+"voice" = "Voice";
+"voice_post" = "Voice post";
+"voice_hint" = "Record a voice message with your microphone. It will be attached to your post.";
+"voice_record" = "Start recording";
+"voice_rerecord" = "Record again";
+"voice_stop" = "Stop";
+"voice_review" = "Attach recording";
+"voice_play" = "Play voice post";
+"voice_seconds_short" = "s";
+"voice_not_supported" = "Your browser cannot record audio. Try a recent version of Firefox or Chrome.";
+"voice_mic_denied" = "Microphone access was denied. Allow it in your browser settings and try again.";
+"voice_too_short" = "The recording is too short.";
+"voice_upload_failed" = "The voice post could not be uploaded.";
+"voice_play_failed" = "The voice post could not be played.";

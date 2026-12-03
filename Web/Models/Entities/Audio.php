@@ -21,6 +21,19 @@ class Audio extends Media
     public $shortName        = "audio";
     protected $fileExtension = "mpd";
 
+    /**
+     * Voice posts are stored as contextual attachments (context_id/context_vid), exactly
+     * like Documents and Videos. Music never sets context_id, so enabling the columns for
+     * all audios leaves existing behaviour untouched.
+     */
+    protected $containsContextColumns = true;
+
+    # Voice posts are always encoded mono at 16 kHz and a forced 8 kbps. These are not
+    # configurable per request or per instance on purpose (see getEncodingProfile()).
+    public const VOICE_BITRATE     = "8k";
+    public const VOICE_SAMPLE_RATE = "16000";
+    public const VOICE_CHANNELS    = "1";
+
     # Taken from winamp :D
     public const genres = [
         'A Cappella', 'Abstract', 'Acid', 'Acid Jazz', 'Acid Punk', 'Acoustic', 'AlternRock', 'Alternative', 'Ambient', 'Anime', 'Art Rock', 'Audio Theatre', 'Audiobook', 'Avantgarde', 'Ballad', 'Baroque', 'Bass', 'Beat', 'Bebob', 'Bhangra', 'Big Band', 'Big Beat', 'Black Metal', 'Bluegrass', 'Blues', 'Booty Bass', 'Breakbeat', 'BritPop', 'Cabaret', 'Celtic', 'Chamber Music', 'Chanson', 'Chillout', 'Chorus', 'Christian Gangsta Rap', 'Christian Rap', 'Christian Rock', 'Classic Rock', 'Classical', 'Club', 'Club-House', 'Comedy', 'Contemporary Christian', 'Country', 'Crossover', 'Cult', 'Dance', 'Dance Hall', 'Darkwave', 'Death Metal', 'Disco', 'Downtempo', 'Dream', 'Drum & Bass', 'Drum Solo', 'Dub', 'Dubstep', 'Duet', 'EBM', 'Easy Listening', 'Eclectic', 'Electro', 'Electroclash', 'Electronic', 'Emo', 'Ethnic', 'Euro-House', 'Euro-Techno', 'Eurodance', 'Experimental', 'Fast Fusion', 'Folk', 'Folk-Rock', 'Folklore', 'Freestyle', 'Funk', 'Fusion', 'G-Funk', 'Game', 'Gangsta Rap', 'Garage', 'Garage Rock', 'Global', 'Goa', 'Gospel', 'Gothic', 'Gothic Rock', 'Grunge', 'Hard Rock', 'Hardcore', 'Heavy Metal', 'Hip-Hop', 'House', 'Humour', 'IDM', 'Illbient', 'Indie', 'Indie Rock', 'Industrial', 'Industro-Goth', 'Instrumental', 'Instrumental Pop', 'Instrumental Rock', 'JPop', 'Jam Band', 'Jazz', 'Jazz+Funk', 'Jungle', 'Krautrock', 'Latin', 'Leftfield', 'Lo-Fi', 'Lounge', 'Math Rock', 'Meditative', 'Merengue', 'Metal', 'Musical', 'National Folk', 'Native American', 'Negerpunk', 'Neoclassical', 'Neue Deutsche Welle', 'New Age', 'New Romantic', 'New Wave', 'Noise', 'Nu-Breakz', 'Oldies', 'Opera', 'Other', 'Podcast', 'Polka', 'Polsk Punk', 'Pop', 'Pop / Funk', 'Pop-Folk', 'Porn Groove', 'Post-Punk', 'Post-Rock', 'Power Ballad', 'Pranks', 'Primus', 'Progressive Rock', 'Psybient', 'Psychedelic', 'Psychedelic Rock', 'Psychobilly', 'Psytrance', 'Punk', 'Punk Rock', 'R&B', 'Rap', 'Rave', 'Reggae', 'Retro', 'Revival', 'Rhythmic Soul', 'Rock', 'Rock & Roll', 'Salsa', 'Samba', 'Satire', 'Shoegaze', 'Showtunes', 'Ska', 'Slow Jam', 'Slow Rock', 'Sonata', 'Soul', 'Sound Clip', 'Soundtrack', 'Southern Rock', 'Space', 'Space Rock', 'Speech', 'Swing', 'Symphonic Rock', 'Symphony', 'Synthpop', 'Tango', 'Techno', 'Techno-Industrial', 'Terror', 'Thrash Metal', 'Top 40', 'Touhou', 'Trailer', 'Trance', 'Tribal', 'Trip-Hop', 'Trop Rock', 'Vocal', 'World Music',
@@ -115,6 +128,7 @@ class Audio extends Media
         $this->stateChanges("length", $duration);
 
         try {
+            $profile = $this->getEncodingProfile();
             $args = [
                 str_replace("enabled", "available", OPENVK_ROOT),
                 str_replace("enabled", "available", $this->getBaseDir()),
@@ -125,6 +139,9 @@ class Audio extends Media
                 bin2hex($key),
                 bin2hex($tok),
                 $ss,
+                $profile["bitrate"] ?? "",
+                $profile["sampleRate"] ?? "44100",
+                $profile["channels"] ?? "",
             ];
 
             if (Shell::isPowershell()) {
@@ -153,6 +170,43 @@ class Audio extends Media
     public function getTitle(): string
     {
         return $this->getRecord()->name;
+    }
+
+    /**
+     * Voice posts are Audios that are flagged as instance-context attachments.
+     * They are never shown as music, only as post/comment attachments.
+     *
+     * Checks pending changes as well, because the flag has to be honoured while the
+     * record is still being built (the transcoding profile is chosen in setFile()).
+     */
+    public function isVoicePost(): bool
+    {
+        if (array_key_exists("context_voice", $this->changes ?? [])) {
+            return (bool) $this->changes["context_voice"];
+        }
+
+        return (bool) ($this->getRecord()->context_voice ?? false);
+    }
+
+    /**
+     * Encoding profile handed to the transcoding script.
+     *
+     * Voice posts are always speech-only: mono, 16 kHz, forced 8 kbps CBR. These are
+     * constants on purpose and are never read from the request, so a client cannot ask
+     * for better quality; a ~1 minute voice post lands around 60 kB instead of ~1 MB.
+     * Music keeps the historical profile touched by nothing here.
+     */
+    protected function getEncodingProfile(): array
+    {
+        if ($this->isVoicePost()) {
+            return [
+                "bitrate"    => self::VOICE_BITRATE,
+                "sampleRate" => self::VOICE_SAMPLE_RATE,
+                "channels"   => self::VOICE_CHANNELS,
+            ];
+        }
+
+        return ["bitrate" => null, "sampleRate" => "44100", "channels" => null];
     }
 
     public function getPerformer(): string

@@ -73,6 +73,25 @@ class Audios
         return $this->toAudio($audio);
     }
 
+    /**
+     * Resolves a voice post by its contextual ids.
+     *
+     * Voice posts are instance-context attachments, so their pretty id is built from
+     * context_id/context_vid rather than owner/virtual_id; looking them up through
+     * getByOwnerAndVID() would never match.
+     */
+    public function getVoicePostByOwnerAndVID(int $owner, int $vId): ?Audio
+    {
+        $audio = $this->audios->where([
+            "context_id"    => $owner,
+            "context_vid"   => $vId,
+            "context_voice" => 1,
+            "deleted"       => 0,
+        ])->fetch();
+
+        return $this->toAudio($audio);
+    }
+
     public function getPlaylistByOwnerAndVID(int $owner, int $vId): ?Playlist
     {
         $playlist = $this->playlists->where([
@@ -190,8 +209,9 @@ class Audios
     public function getByUploader(User $user): EntityStream
     {
         $search = $this->audios->where([
-            "owner"   => $user->getId(),
-            "deleted" => 0,
+            "owner"         => $user->getId(),
+            "deleted"       => 0,
+            "context_voice" => 0,
         ]);
 
         return new EntityStream("Audio", $search);
@@ -200,9 +220,10 @@ class Audios
     public function getGlobal(int $order, ?string $genreId = null): EntityStream
     {
         $search = $this->audios->where([
-            "deleted"   => 0,
-            "unlisted"  => 0,
-            "withdrawn" => 0,
+            "deleted"       => 0,
+            "unlisted"      => 0,
+            "withdrawn"     => 0,
+            "context_voice" => 0,
         ])->order($order == Audios::ORDER_NEW ? "created DESC" : "listens DESC");
 
         if (!is_null($genreId)) {
@@ -218,8 +239,9 @@ class Audios
         $order   = (["created", "length", "listens"][$sortMode] ?? "") . " DESC";
 
         $search = $this->audios->where([
-            "unlisted" => 0,
-            "deleted"  => 0,
+            "unlisted"      => 0,
+            "deleted"       => 0,
+            "context_voice" => 0,
         ])->where("MATCH ($columns) AGAINST (? IN BOOLEAN MODE)", "%$query%")->order($order);
 
         if ($withLyrics) {
@@ -241,12 +263,12 @@ class Audios
 
     public function getNew(): EntityStream
     {
-        return new EntityStream("Audio", $this->audios->where("created >= " . (time() - 259200))->where(["withdrawn" => 0, "deleted" => 0, "unlisted" => 0])->order("created DESC")->limit(25));
+        return new EntityStream("Audio", $this->audios->where("created >= " . (time() - 259200))->where(["withdrawn" => 0, "deleted" => 0, "unlisted" => 0, "context_voice" => 0])->order("created DESC")->limit(25));
     }
 
     public function getPopular(): EntityStream
     {
-        return new EntityStream("Audio", $this->audios->where("listens > 0")->where(["withdrawn" => 0, "deleted" => 0, "unlisted" => 0])->order("listens DESC")->limit(25));
+        return new EntityStream("Audio", $this->audios->where("listens > 0")->where(["withdrawn" => 0, "deleted" => 0, "unlisted" => 0, "context_voice" => 0])->order("listens DESC")->limit(25));
     }
 
     public function isAdded(int $user_id, int $audio_id): bool

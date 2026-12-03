@@ -1,6 +1,8 @@
 static: "static"
 
 routes:
+    - url: "/voice/upload"
+      handler: "Voice->upload"
     - url: "/stories/upload"
       handler: "Stories->upload"
     - url: "/stories/media/{num}/{text}"

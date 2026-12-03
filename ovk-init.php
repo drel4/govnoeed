@@ -365,6 +365,10 @@ function parseAttachments($attachments, array $allow_types = ['photo', 'video', 
             'repo' => 'openvk\Web\Models\Repositories\Audios',
             'method' => 'getByOwnerAndVID',
         ],
+        'voice' => [
+            'repo' => 'openvk\Web\Models\Repositories\Audios',
+            'method' => 'getVoicePostByOwnerAndVID',
+        ],
         'note'  => [
             'repo' => 'openvk\Web\Models\Repositories\Notes',
             'method' => 'getNoteById',
@@ -438,6 +442,13 @@ function parseAttachments($attachments, array $allow_types = ['photo', 'video', 
                         continue;
                     }
                     $attachment_model = (new $repository_class())->{$repositories[$attachment_type]['method']}($attachment_owner, $attachment_id);
+                    // Voice posts are attachable only through the dedicated "voice" token,
+                    // and plain "audio" tokens must keep pointing at the music library.
+                    if ($attachment_model && $attachment_type === 'voice' && !$attachment_model->isVoicePost()) {
+                        $attachment_model = null;
+                    } elseif ($attachment_model && $attachment_type === 'audio' && $attachment_model->isVoicePost()) {
+                        $attachment_model = null;
+                    }
                     if ($attachment_model) {
                         $output_attachments[] = $attachment_model;
                     }

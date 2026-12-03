@@ -18,6 +18,8 @@
         {css "css/fastchats.css"}
         {css "css/calendar.css"}
         {css "css/emoji/emoji.css"}
+        {css "css/stories.css"}
+        {css "css/voice.css"}
 
         {if $isXmas}
             {css "css/xmas.css"}
@@ -36,6 +38,13 @@
 
     <link n:if="$theme->hasStylesheet()" rel="stylesheet" href="/themepack/{$theme->getId()}/{$theme->getVersion()}/stylesheet/styles.css" />
 
+    {* Instance features that ship before the themepack catches up. Loaded after the
+       themepack stylesheet so these rules win without !important games. *}
+    {if $theme->getId() === "midnight"}
+        {css "css/stories-midnight.css"}
+        {css "css/voice-midnight.css"}
+    {/if}
+
     {if $isXmas}
         <link rel="stylesheet" href="/themepack/{$theme->getId()}/{$theme->getVersion()}/resource/xmas.css" />
     {/if}
@@ -51,6 +60,8 @@
     {css "css/calendar.css"}
     {css "css/mobile.css"}
     {css "css/emoji/emoji.css"}
+    {css "css/stories.css"}
+    {css "css/voice.css"}
 
     {if $isXmas}
         {css "css/xmas.css"}

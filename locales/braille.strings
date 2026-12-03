@@ -3422,3 +3422,19 @@
 "stories_preview" = "⠨⠏⠗⠕⠎⠍⠕⠞⠗";
 "stories_details" = "⠨⠎⠺⠑⠙⠑⠝⠊⠫ ⠊ ⠚⠁⠇⠕⠃⠮";
 "stories_resolve" = "⠨⠵⠁⠅⠗⠮⠞⠾ ⠚⠁⠇⠕⠃⠮";
+
+/* Voice posts */
+"voice" = "⠨⠛⠕⠇⠕⠎";
+"voice_post" = "⠨⠛⠕⠇⠕⠎⠕⠺⠁⠫ ⠵⠁⠏⠊⠎⠾";
+"voice_hint" = "⠨⠵⠁⠏⠊⠱⠊⠞⠑ ⠛⠕⠇⠕⠎⠕⠺⠕⠑ ⠎⠕⠕⠃⠱⠑⠝⠊⠑ ⠎ ⠍⠊⠅⠗⠕⠋⠕⠝⠁⠲";
+"voice_record" = "⠨⠝⠁⠟⠁⠞⠾ ⠵⠁⠏⠊⠎⠾";
+"voice_rerecord" = "⠨⠵⠁⠏⠊⠎⠁⠞⠾ ⠵⠁⠝⠕⠺⠕";
+"voice_stop" = "⠨⠕⠎⠞⠁⠝⠕⠺⠊⠞⠾";
+"voice_review" = "⠨⠏⠗⠊⠅⠗⠑⠏⠊⠞⠾ ⠵⠁⠏⠊⠎⠾";
+"voice_play" = "⠨⠺⠕⠎⠏⠗⠕⠊⠵⠺⠑⠎⠞⠊ ⠛⠕⠇⠕⠎⠕⠺⠥⠳ ⠵⠁⠏⠊⠎⠾";
+"voice_seconds_short" = "⠨⠎";
+"voice_not_supported" = "⠨⠺⠁⠱ ⠃⠗⠁⠥⠵⠑⠗ ⠝⠑ ⠥⠍⠑⠑⠞ ⠵⠁⠏⠊⠎⠮⠺⠁⠞⠾ ⠵⠺⠥⠅⠲";
+"voice_mic_denied" = "⠨⠙⠕⠎⠞⠥⠏ ⠅ ⠍⠊⠅⠗⠕⠋⠕⠝⠥ ⠵⠁⠏⠗⠑⠳⠡⠝⠲";
+"voice_too_short" = "⠨⠵⠁⠏⠊⠎⠾ ⠎⠇⠊⠱⠅⠕⠍ ⠅⠕⠗⠕⠞⠅⠁⠫⠲";
+"voice_upload_failed" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠵⠁⠛⠗⠥⠵⠊⠞⠾ ⠛⠕⠇⠕⠎⠕⠺⠥⠳ ⠵⠁⠏⠊⠎⠾.";
+"voice_play_failed" = "⠨⠝⠑ ⠥⠙⠁⠇⠕⠎⠾ ⠺⠕⠎⠏⠗⠕⠊⠵⠺⠑⠎⠞⠊ ⠛⠕⠇⠕⠎⠕⠺⠥⠳ ⠵⠁⠏⠊⠎⠾.";

@@ -1,0 +1,268 @@
+/**
+ * Voice posts.
+ *
+ * Records from the microphone with MediaRecorder, uploads the blob to /voice/upload and
+ * inserts the resulting attachment into the composer the same way the other attachment
+ * pickers do (a `.post-vertical > .vertical-attachment[data-type=voice]` node), so the
+ * regular form serialisation and drag/drop handling keep working untouched.
+ *
+ * The dialog deliberately reuses the classic OpenVK message box markup instead of
+ * introducing a new visual language; colouring comes from the stylesheet, which means the
+ * Midnight themepack can restyle it through its own `stylesheet.css`.
+ */
+u(document).on("click", "#__voiceAttachment", (e) => {
+    const form = e.target.closest("#write")
+    if (!form) {
+        return
+    }
+
+    if (!navigator.mediaDevices || !window.MediaRecorder) {
+        fastError(tr("voice_not_supported"))
+        return
+    }
+
+    startVoicePostComposer(form)
+})
+
+function startVoicePostComposer(form) {
+    const MAX_SECONDS = 180
+    let stream = null
+    let recorder = null
+    let chunks = []
+    let startedAt = 0
+    let timerId = null
+    let elapsed = 0
+    let cancelled = false
+
+    const msg = new CMessageBox({
+        title: tr("voice_post"),
+        body: `
+            <div class="voice-composer">
+                <div class="voice-composer-hint">${tr("voice_hint")}</div>
+                <div class="voice-composer-state">
+                    <span class="voice-composer-dot"></span>
+                    <span class="voice-composer-timer">00:00</span>
+                </div>
+                <div class="voice-composer-actions">
+                    <a class="button voice-composer-record">${tr("voice_record")}</a>
+                    <a class="button voice-composer-stop" style="display:none">${tr("voice_stop")}</a>
+                    <a class="button voice-composer-review" style="display:none">${tr("voice_review")}</a>
+                </div>
+                <audio class="voice-composer-preview" controls style="display:none"></audio>
+            </div>
+        `,
+        buttons: [tr("cancel")],
+        callbacks: [() => { cancelled = true; cleanup() }],
+        close_on_buttons: false,
+        warn_on_exit: false
+    })
+
+    if (!msg) {
+        return
+    }
+
+    const node = msg.getNode()
+    node.attr("style", "width: 420px;")
+    node.find(".ovk-diag-body").attr("style", "padding: 12px;")
+
+    const timeLabel = node.find(".voice-composer-timer")
+    const recordBtn = node.find(".voice-composer-record")
+    const stopBtn   = node.find(".voice-composer-stop")
+    const reviewBtn = node.find(".voice-composer-review")
+    const preview   = node.find(".voice-composer-preview")
+    const state     = node.find(".voice-composer-state")
+
+    function fmt(seconds) {
+        const m = Math.floor(seconds / 60).toString().padStart(2, "0")
+        const s = Math.floor(seconds % 60).toString().padStart(2, "0")
+        return `${m}:${s}`
+    }
+
+    function cleanup() {
+        if (timerId) {
+            clearInterval(timerId)
+            timerId = null
+        }
+        if (recorder && recorder.state !== "inactive") {
+            try { recorder.stop() } catch (e) {}
+        }
+        if (stream) {
+            stream.getTracks().forEach(track => track.stop())
+            stream = null
+        }
+    }
+
+    msg._voiceCleanup = cleanup
+
+    recordBtn.on("click", async () => {
+        try {
+            stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+        } catch (err) {
+            fastError(tr("voice_mic_denied"))
+            return
+        }
+
+        chunks = []
+        elapsed = 0
+        recordBtn.attr("style", "display:none")
+        stopBtn.attr("style", "")
+        preview.attr("style", "display:none")
+        reviewBtn.attr("style", "display:none")
+        state.addClass("is-recording")
+
+        let mime = ""
+        for (const candidate of ["audio/webm;codecs=opus", "audio/webm", "audio/ogg;codecs=opus", "audio/mp4"]) {
+            if (window.MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(candidate)) {
+                mime = candidate
+                break
+            }
+        }
+
+        try {
+            recorder = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined)
+        } catch (err) {
+            fastError(tr("voice_not_supported"))
+            cleanup()
+            return
+        }
+
+        recorder.ondataavailable = ev => {
+            if (ev.data && ev.data.size > 0) {
+                chunks.push(ev.data)
+            }
+        }
+
+        recorder.onstop = () => {
+            state.removeClass("is-recording")
+            stopBtn.attr("style", "display:none")
+            recordBtn.attr("style", "")
+
+            if (cancelled || chunks.length === 0) {
+                return
+            }
+
+            const blob = new Blob(chunks, { type: recorder.mimeType || "audio/webm" })
+            if (blob.size < 512) {
+                fastError(tr("voice_too_short"))
+                return
+            }
+
+            preview.nodes[0].src = URL.createObjectURL(blob)
+            preview.attr("style", "")
+            reviewBtn.attr("style", "")
+            reviewBtn.nodes[0].__blob = blob
+            recordBtn.nodes[0].textContent = tr("voice_rerecord")
+        }
+
+        recorder.start()
+        startedAt = Date.now()
+        timerId = setInterval(() => {
+            elapsed = Math.round((Date.now() - startedAt) / 1000)
+            timeLabel.nodes[0].textContent = fmt(elapsed)
+            if (elapsed >= MAX_SECONDS) {
+                stopBtn.nodes[0].click()
+            }
+        }, 250)
+    })
+
+    stopBtn.on("click", () => {
+        if (timerId) {
+            clearInterval(timerId)
+            timerId = null
+        }
+        if (recorder && recorder.state !== "inactive") {
+            recorder.stop()
+        }
+        if (stream) {
+            stream.getTracks().forEach(track => track.stop())
+            stream = null
+        }
+    })
+
+    reviewBtn.on("click", async () => {
+        const blob = reviewBtn.nodes[0].__blob
+        if (!blob) {
+            return
+        }
+
+        reviewBtn.attr("style", "display:none")
+        const fd = new FormData()
+        fd.append("voice", blob, "voice.webm")
+        fd.append("duration", String(elapsed))
+        fd.append("hash", form.querySelector("input[name='hash']").value)
+
+        let payload = null
+        try {
+            const response = await fetch("/voice/upload", {
+                method: "POST",
+                body: fd,
+                credentials: "same-origin"
+            })
+            payload = await response.json()
+        } catch (err) {
+            fastError(tr("voice_upload_failed"))
+            reviewBtn.attr("style", "")
+            return
+        }
+
+        if (!payload || payload.error) {
+            fastError((payload && payload.error && payload.error.error_msg) || tr("voice_upload_failed"))
+            reviewBtn.attr("style", "")
+            return
+        }
+
+        const duration = payload.duration || elapsed
+        u(form).find(".post-vertical").append(`
+            <div class="vertical-attachment upload-item" data-type="voice" data-id="${payload.id}">
+                <div class="vertical-attachment-content" draggable="false">
+                    <div class="voice-post">
+                        <a href="javascript:void(0)" class="voice-post-toggle" aria-label="${tr("voice_play")}"></a>
+                        <div class="voice-post-meta">
+                            <span class="voice-post-title">${tr("voice")}</span>
+                            <span class="voice-post-length" data-length="${duration}">${fmt(duration)}</span>
+                            <span class="voice-post-wave" aria-hidden="true"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="vertical-attachment-remove">
+                    <div id="small_remove_button"></div>
+                </div>
+            </div>
+        `)
+
+        cleanup()
+        msg.close()
+    })
+
+    const originalClose = msg.close.bind(msg)
+    msg.close = () => {
+        cancelled = true
+        cleanup()
+        originalClose()
+    }
+}
+
+/* Inline playback for rendered voice posts (feeds, comments, wall). */
+u(document).on("click", ".voice-post-toggle", (e) => {
+    const wrapper = u(e.target).closest(".voice-post")
+    const audio = wrapper.find("audio.voice-post-audio").nodes[0]
+
+    if (!audio) {
+        return
+    }
+
+    if (audio.paused) {
+        audio.play().then(() => {
+            wrapper.addClass("is-playing")
+        }).catch(() => {
+            fastError(tr("voice_play_failed"))
+        })
+    } else {
+        audio.pause()
+        wrapper.removeClass("is-playing")
+    }
+})
+
+u(document).on("ended", "audio.voice-post-audio", (e) => {
+    u(e.target).closest(".voice-post").removeClass("is-playing")
+})

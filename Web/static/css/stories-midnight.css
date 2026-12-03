@@ -1,0 +1,161 @@
+/* Stories — Midnight themepack support
+ *
+ * Only loaded when the active themepack is "midnight" (see @layout.latte). The stock
+ * stories.css is written for the light default theme with hardcoded colours, so a dark
+ * theme ends up with white dialogs, light rings and unreadable headers. These rules
+ * restate those colours using Midnight's own palette (#0e0b1a page, #1e1a2b surfaces,
+ * #2c2640 raised, #383052 controls, #c6d2e8 text, #7c94c5 accent).
+ *
+ * The story stage is deliberately left dark in both themes: media viewers are dark by
+ * convention.
+ */
+
+/* Feed strip */
+
+.ovk-stories {
+    border-bottom-color: #2c2640;
+}
+
+.ovk-stories-heading {
+    color: #7c94c5;
+}
+
+.ovk-stories-heading > span,
+.ovk-stories-status {
+    color: #8b9ab5;
+}
+
+.ovk-story-avatar {
+    color: #c6d2e8;
+}
+
+.ovk-story-ring {
+    background: #2c2640;
+}
+
+.ovk-story-ring img {
+    border-color: #1e1a2b;
+}
+
+.ovk-story-ring small {
+    background: #7c94c5;
+    color: #0e0b1a;
+}
+
+.ovk-story-new .ovk-story-ring {
+    background: #231e33;
+    color: #7c94c5;
+    border-color: #3f365b;
+}
+
+/* Dialog chrome */
+
+.ovk-story-dialog {
+    background: #1e1a2b;
+    color: #c6d2e8;
+    border-color: #3f365b;
+    box-shadow: 0 3px 20px #000a;
+}
+
+.ovk-story-dialog > header {
+    background: #383052;
+    color: #c6d2e8;
+}
+
+.ovk-story-error {
+    color: #e88a8a;
+}
+
+/* Compose form */
+
+.ovk-story-compose > p,
+.ovk-story-upload-status {
+    color: #8b9ab5;
+}
+
+.ovk-story-compose input:not([type=checkbox]),
+.ovk-story-compose textarea,
+.ovk-story-compose select,
+.ovk-story-discussion textarea {
+    background: #130f24;
+    border: 1px solid #3f365b;
+    color: #c6d2e8;
+}
+
+.ovk-story-compose fieldset {
+    border-color: #2c2640;
+}
+
+/* Viewer sidebar */
+
+.ovk-story-sidebar {
+    background: #1e1a2b;
+    color: #c6d2e8;
+}
+
+.ovk-story-author a {
+    color: #7c94c5;
+}
+
+.ovk-story-author small,
+.ovk-story-actions small {
+    color: #8b9ab5;
+}
+
+.ovk-story-actions button,
+.ovk-story-comments-toggle,
+.ovk-story-comment button {
+    background: #2c2640;
+    border-color: #3f365b;
+    color: #c6d2e8;
+}
+
+.ovk-story-actions button:hover,
+.ovk-story-comments-toggle:hover,
+.ovk-story-comment button:hover {
+    background: #383052;
+}
+
+.ovk-story-comment {
+    border-bottom-color: #2c2640;
+}
+
+/* The like sprite is a light GIF; blend it the same way Midnight does for the feed. */
+.ovk-story-like .heart {
+    mix-blend-mode: normal;
+    opacity: .55;
+}
+
+.ovk-story-like[aria-pressed="true"] .heart {
+    opacity: 1 !important;
+}
+
+/* Overflow menu */
+
+.ovk-story-more summary {
+    background: #2c2640;
+    border-color: #3f365b;
+    color: #c6d2e8;
+}
+
+.ovk-story-more > div {
+    background: #1e1a2b;
+    border-color: #3f365b;
+    box-shadow: 0 2px 6px #0008;
+}
+
+.ovk-story-more > div button {
+    color: #c6d2e8;
+}
+
+.ovk-story-more > div button:hover {
+    background: #2c2640;
+}
+
+/* Focus ring needs to be visible against the dark surfaces. */
+.ovk-story-dialog button:focus-visible,
+.ovk-story-dialog select:focus-visible,
+.ovk-story-more summary:focus-visible {
+    outline: 2px solid #7c94c5;
+    outline-offset: 1px;
+}
