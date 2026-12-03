@@ -221,7 +221,8 @@ function startVoicePostComposer(form) {
             <div class="vertical-attachment upload-item" data-type="voice" data-id="${payload.id}">
                 <div class="vertical-attachment-content" draggable="false">
                     <div class="voice-post">
-                        <a href="javascript:void(0)" class="voice-post-toggle" aria-label="${tr("voice_play")}"></a>
+                        <audio class="voice-post-audio" preload="metadata" src="${payload.url || ""}"></audio>
+                        <div class="voice-post-toggle" role="button" tabindex="0" aria-label="${tr("voice_play")}"></div>
                         <div class="voice-post-meta">
                             <span class="voice-post-title">${tr("voice")}</span>
                             <span class="voice-post-length" data-length="${duration}">${fmt(duration)}</span>
@@ -247,14 +248,22 @@ function startVoicePostComposer(form) {
     }
 }
 
-/* Inline playback for rendered voice posts (feeds, comments, wall). */
-u(document).on("click", ".voice-post-toggle", (e) => {
+/* Inline playback for rendered voice posts (feeds, comments, wall).
+   The whole card is the control: a 28px button was too small a target and users
+   naturally click the track/title. */
+u(document).on("click", ".voice-post", (e) => {
+    if (e.target.closest("a:not(.voice-post-toggle), button")) {
+        return
+    }
+
     const wrapper = u(e.target).closest(".voice-post")
     const audio = wrapper.find("audio.voice-post-audio").nodes[0]
 
     if (!audio) {
         return
     }
+
+    e.preventDefault()
 
     // Pause any other voice post that is currently playing.
     document.querySelectorAll("audio.voice-post-audio").forEach(other => {
@@ -276,14 +285,29 @@ u(document).on("click", ".voice-post-toggle", (e) => {
     }
 })
 
-u(document).on("play", "audio.voice-post-audio", (e) => {
-    u(e.target).closest(".voice-post").addClass("is-playing")
+// Tabbing to the card and pressing Enter/Space does the same thing.
+u(document).on("keydown", ".voice-post-toggle", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault()
+        u(e.target).closest(".voice-post").nodes[0].click()
+    }
 })
 
-u(document).on("pause", "audio.voice-post-audio", (e) => {
-    u(e.target).closest(".voice-post").removeClass("is-playing")
-})
+// Media events (play/pause/ended) do NOT bubble, so a delegated listener on document
+// never sees them. Capture phase does, which keeps this working for clips inserted
+// later by the feed/AJAX without binding per-element handlers.
+document.addEventListener("play", (e) => {
+    if (e.target && e.target.classList && e.target.classList.contains("voice-post-audio")) {
+        const card = e.target.closest(".voice-post")
+        if (card) card.classList.add("is-playing")
+    }
+}, true)
 
-u(document).on("ended", "audio.voice-post-audio", (e) => {
-    u(e.target).closest(".voice-post").removeClass("is-playing")
-})
+const voiceStopped = (e) => {
+    if (e.target && e.target.classList && e.target.classList.contains("voice-post-audio")) {
+        const card = e.target.closest(".voice-post")
+        if (card) card.classList.remove("is-playing")
+    }
+}
+document.addEventListener("pause", voiceStopped, true)
+document.addEventListener("ended", voiceStopped, true)

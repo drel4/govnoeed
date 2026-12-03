@@ -136,6 +136,7 @@ private const VOICE_SOURCE_EXTENSIONS = ["webm", "ogg", "m4a", "mp4", "aac"];
                 "duration" => $audio->getLength(),
                 "title"    => $audio->getTitle(),
                 "player"   => $audio->getVirtualId(),
+                "url"      => $audio->getOriginalURL(true),
             ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
         } catch (\Throwable $e) {
             http_response_code(400);

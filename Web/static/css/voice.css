@@ -19,6 +19,17 @@
     background: #f7f9fb;
     color: #45688e;
     font-size: 12px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.voice-post:hover {
+    background: #eef3f8;
+}
+
+.voice-post:focus-visible {
+    outline: 2px solid #45688e;
+    outline-offset: 1px;
 }
 
 .voice-post-audio {
@@ -168,6 +179,16 @@
 .voice-post .voice-post-toggle:focus-visible {
     outline: 2px solid #45688e;
     outline-offset: 2px;
+}
+
+/* The whole card starts playback, not just the round button. */
+.voice-post .voice-post-toggle {
+    pointer-events: none;
+}
+
+/* Keyboard users still get a focus target on the card itself. */
+.voice-post {
+    cursor: pointer;
 }
 
 /* Compact variant used inside comments, where attachment space is tighter. */

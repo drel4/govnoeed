@@ -98,7 +98,7 @@
            streaming and a native <audio> element keeps it simple and cheap. *}
         <div class="voice-post" data-att_type="voice" data-att_id="{$attachment->getPrettyId()}">
             <audio class="voice-post-audio" preload="metadata" src="{$attachment->getOriginalURL(true)}"></audio>
-            <a href="javascript:void(0)" class="voice-post-toggle" aria-label="{_voice_play}"></a>
+            <div class="voice-post-toggle" role="button" tabindex="0" aria-label="{_voice_play}"></div>
             <img class="voice-post-avatar" src="{$attachment->getOwner()->getAvatarURL("tiny")}" alt="" />
             <div class="voice-post-meta">
                 <span class="voice-post-title">{_voice}</span>
