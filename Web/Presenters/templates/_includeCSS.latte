@@ -91,6 +91,14 @@
         {css "css/avatar.5.css"}
     {/if}
 
+    {if $thisUser->getStyleAvatar() == 6}
+        {css "css/avatar.6.css"}
+    {/if}
+
+    {if $thisUser->getStyleAvatar() == 7}
+        {css "css/avatar.7.css"}
+    {/if}
+
     {if $thisUser->hasMicroblogEnabled() == 1}
         {css "css/microblog.css"}
     {/if}

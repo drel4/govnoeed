@@ -1,0 +1,74 @@
+/*
+ * Avatar shape: rhombus.
+ *
+ * Same selector list as avatar.2.css (round) so every place an avatar is rendered gets
+ * the same treatment. clip-path is used instead of border-radius because the shapes are
+ * not circles; the image keeps object-fit: cover so it fills the shape without distortion.
+ */
+
+.left_small_block > div > div > div > table > tbody > tr > td > a > img,
+table.User > tbody:nth-child(1) > tr:nth-child(1) > td:nth-child(1) > a:nth-child(1) > img:nth-child(1)
+{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.post > tbody:nth-child(1) > tr:nth-child(1) > td:nth-child(1) > a:nth-child(1) > img:nth-child(1)
+{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+div.content > table:nth-child(1) > tbody:nth-child(1) > tr:nth-child(1) > td:nth-child(1) > a:nth-child(1) > img:nth-child(1)
+{
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.crp-entry--message---av > img,
+.ava
+{
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.cCompactAvatars {
+    width: 30px !important;
+    height: 30px !important;
+    object-fit: cover;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.profile_thumb > a > img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.tippy-content > table > tbody > tr > td:nth-child(1) > img {
+    width: 54px;
+    height: 54px;
+    object-fit: cover;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.friendsAudiosList .elem img {
+    width: 30px;
+    height: 31px;
+    min-width: 30px;
+    object-fit: cover;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.entity_vertical_list .entity_vertical_list_item img {
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
