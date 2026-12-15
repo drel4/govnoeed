@@ -775,9 +775,10 @@
 "arbitrary_avatars" = "Arbitrary";
 "cut" = "Square";
 "round_avatars" = "Round";
+"avatars_style_hint" = "Applies to every avatar you see. Tick the box below to shape only your own avatar.";
 
 
-"avatar_shape_own_only" = "Only for my own avatar (do not reshape other people's avatars)";
+"avatar_shape_own_only" = "Only my own avatar (other people's avatars keep their default shape)";
 "triangle_avatars" = "Triangle";
 "star_avatars" = "Star";
 "hexagon_avatars" = "Hexagon";

@@ -357,6 +357,45 @@
             </table>
         </form>
 
+        {* Avatar shape lives here as well as in Interface settings, because this is the
+           page people open when they want to change how their avatar looks. *}
+        <h4>{_avatars_style}</h4>
+        <form action="/settings?act=interface" method="POST" enctype="multipart/form-data">
+            <table class="flexible_table" cellspacing="7" cellpadding="0" width="60%" border="0" align="center">
+                <tbody>
+                    <tr>
+                        <td width="120" valign="top">
+                            <span class="nobold">{_avatars_style}</span>
+                        </td>
+                        <td>
+                            <select name="style_avatar">
+                                <option value="0" {if $user->getStyleAvatar() == 0}selected{/if}>{_arbitrary_avatars} ({_default})</option>
+                                <option value="1" {if $user->getStyleAvatar() == 1}selected{/if}>{_cut}</option>
+                                <option value="2" {if $user->getStyleAvatar() == 2}selected{/if}>{_round_avatars}</option>
+                                <option value="3" {if $user->getStyleAvatar() == 3}selected{/if}>{_triangle_avatars}</option>
+                                <option value="4" {if $user->getStyleAvatar() == 4}selected{/if}>{_star_avatars}</option>
+                                <option value="5" {if $user->getStyleAvatar() == 5}selected{/if}>{_hexagon_avatars}</option>
+                            </select>
+                            <label style="display: block; margin-top: 6px;">
+                                <input type="checkbox" name="style_avatar_own_only" value="1" {if $thisUser->isAvatarShapeOwnOnly()}checked{/if}>
+                                {_avatar_shape_own_only}
+                            </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+
+                        </td>
+                        <td>
+                            <input type="hidden" name="hash" value="{$csrfToken}" />
+                            <input type="hidden" name="style" value="{$user->getStyle()}" />
+                            <input type="submit" value="{_save}" class="button" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </form>
+
         {elseif $isBackDrop}
 
         <h4>{_backdrop}</h4>
