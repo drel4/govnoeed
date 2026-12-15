@@ -773,7 +773,7 @@ final class UserPresenter extends OpenVKPresenter
                     $this->setSessionTheme($this->postParam("style"));
                 }
 
-                if ($this->postParam("style_avatar") <= 7 && $this->postParam("style_avatar") >= 0) {
+                if ($this->postParam("style_avatar") <= 9 && $this->postParam("style_avatar") >= 0) {
                     $user->setStyle_Avatar((int) $this->postParam("style_avatar"));
                 }
 

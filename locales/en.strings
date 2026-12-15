@@ -784,6 +784,8 @@
 "hexagon_avatars" = "Hexagon";
 "rhombus_avatars" = "Rhombus";
 "octagon_avatars" = "Octagon";
+"trapezoid_avatars" = "Trapezoid";
+"parallelepiped_avatars" = "Parallelepiped";
 
 "apply_style_for_this_device" = "Apply style only for this device";
 "ui_settings_window" = "Advanced settings";
