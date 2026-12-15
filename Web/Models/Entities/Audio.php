@@ -150,16 +150,35 @@ class Audio extends Media
                 Shell::powershell("-executionpolicy bypass", "-File", __DIR__ . "/../shell/processAudio.ps1", ...$args)
                 ->start();
             } else {
-                Shell::bash(__DIR__ . "/../shell/processAudio.sh", ...$args) // Pls workkkkk
-                ->start();                                                    // idk, not tested :")
+                // Run synchronously. Shell::bash()->start() detaches the job with nohup+&,
+                // and a detached child is reaped when the FPM worker finishes the request,
+                // so the transcode was often killed halfway and left a row pointing at
+                // files that were never written. The wait below then has something real
+                // to wait for.
+                Shell::bash(__DIR__ . "/../shell/processAudio.sh", ...$args)
+                ->execute($rc);
+
+                if ($rc !== 0) {
+                    throw new \RuntimeException("processAudio.sh exited with code $rc");
+                }
             }
 
-            # Wait until processAudio will consume the file
+            # Wait until processAudio has produced the export file. Waiting for the *input* to
+            # disappear is not enough: the script moves it away in its first statement and
+            # then keeps transcoding in the background, so on a fast machine this loop
+            # returned immediately and save() committed while ffmpeg was still running,
+            # leaving a row that points at files which do not exist yet.
+            $base = $this->getBaseDir();
+            $fragments = $base . substr($hash, 0, 2) . "/" . $hash . "_fragments";
+            $export = $fragments . "/original_" . bin2hex($tok) . ".mp3";
+
             $start = time();
-            while (file_exists($filename)) {
-                if (time() - $start > 5) {
+            while (!file_exists($export)) {
+                if (time() - $start > 30) {
                     throw new \RuntimeException("Timed out waiting FFMPEG");
                 }
+
+                usleep(100_000);
             }
 
         } catch (UnknownCommandException $ucex) {
