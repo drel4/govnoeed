@@ -1,9 +1,9 @@
 /* Voice posts
  *
- * Deliberately plain: colours come from the same variables/palette as the rest of the
- * classic interface so the block blends into a post's attachment area. Keep selectors
- * scoped to .voice-post / .voice-composer so themepacks (e.g. Midnight) can override
- * individual rules in their own stylesheet without fighting specificity.
+ * Deliberately plain: colours come from the same palette as the rest of the classic
+ * interface so the block blends into a post's attachment area. Keep selectors scoped to
+ * .voice-post / .voice-composer so themepacks (e.g. Midnight) can override individual
+ * rules in their own stylesheet without fighting specificity.
  */
 
 .voice-post {
@@ -19,7 +19,6 @@
     background: #f7f9fb;
     color: #45688e;
     font-size: 12px;
-    cursor: pointer;
     user-select: none;
 }
 
@@ -27,44 +26,51 @@
     background: #eef3f8;
 }
 
-.voice-post:focus-visible {
-    outline: 2px solid #45688e;
-    outline-offset: 1px;
-}
-
 .voice-post-audio {
     display: none;
 }
 
+/* Play / pause button */
+
 .voice-post-toggle {
     flex: 0 0 auto;
-    position: relative;
-    width: 26px;
-    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    padding: 0;
     border-radius: 50%;
     background: #5079a2;
     border: 1px solid #45688e;
+    color: #fff;
     cursor: pointer;
 }
 
-.voice-post-toggle::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-40%, -50%);
-    border-style: solid;
-    border-width: 6px 0 6px 9px;
-    border-color: transparent transparent transparent #fff;
+.voice-post-toggle:hover {
+    background: #45688e;
 }
 
-.voice-post.is-playing .voice-post-toggle::after {
-    transform: translate(-50%, -50%);
-    border: 0;
-    width: 7px;
-    height: 9px;
-    border-left: 3px solid #fff;
-    border-right: 3px solid #fff;
+.voice-post-toggle:focus-visible {
+    outline: 2px solid #45688e;
+    outline-offset: 2px;
+}
+
+.voice-post-toggle svg {
+    display: block;
+    width: 14px;
+    height: 14px;
+    fill: currentColor;
+}
+
+/* Show play by default, swap to pause while playing. */
+.voice-post-toggle .voice-post-icon-pause,
+.voice-post.is-playing .voice-post-toggle .voice-post-icon-play {
+    display: none;
+}
+
+.voice-post.is-playing .voice-post-toggle .voice-post-icon-pause {
+    display: block;
 }
 
 .voice-post-avatar {
@@ -86,44 +92,76 @@
 .voice-post-title {
     font-weight: bold;
     color: #45688e;
+    flex: 0 0 auto;
 }
 
 .voice-post-length {
     color: #777;
     font-variant-numeric: tabular-nums;
+    flex: 0 0 auto;
+    min-width: 30px;
+    text-align: right;
 }
 
-.voice-post-wave {
+/* Seek bar */
+
+.voice-post-seek {
     flex: 1 1 auto;
-    height: 14px;
     min-width: 40px;
-    background-image: repeating-linear-gradient(
-        90deg,
-        #b9c9d9 0,
-        #b9c9d9 2px,
-        transparent 2px,
-        transparent 5px
-    );
-    background-position: center;
-    background-repeat: repeat-x;
-    background-size: 5px 10px;
-    opacity: .85;
+    padding: 6px 0;
+    cursor: pointer;
 }
 
-.voice-post.is-playing .voice-post-wave {
-    background-image: repeating-linear-gradient(
-        90deg,
-        #5079a2 0,
-        #5079a2 2px,
-        transparent 2px,
-        transparent 5px
-    );
-    animation: voice-post-wave 900ms steps(2, end) infinite;
+.voice-post-seek:focus-visible {
+    outline: 2px solid #45688e;
+    outline-offset: 1px;
+    border-radius: 2px;
 }
 
-@keyframes voice-post-wave {
-    from { background-position-x: 0; }
-    to   { background-position-x: 10px; }
+.voice-post-seek-track {
+    position: relative;
+    height: 4px;
+    border-radius: 2px;
+    background: #d3dce6;
+}
+
+.voice-post-seek-buffer,
+.voice-post-seek-progress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    border-radius: 2px;
+    width: 0;
+}
+
+.voice-post-seek-buffer {
+    background: #c2cfdd;
+}
+
+.voice-post-seek-progress {
+    background: #5079a2;
+}
+
+.voice-post-seek-knob {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 10px;
+    height: 10px;
+    margin: -5px 0 0 -5px;
+    border-radius: 50%;
+    background: #5079a2;
+    border: 1px solid #fff;
+    box-shadow: 0 0 2px #0004;
+    opacity: 0;
+    transition: opacity 120ms ease-in;
+}
+
+.voice-post:hover .voice-post-seek-knob,
+.voice-post.is-playing .voice-post-seek-knob,
+.voice-post-seek:focus-visible .voice-post-seek-knob {
+    opacity: 1;
 }
 
 /* Composer dialog */
@@ -174,21 +212,6 @@
 
 .voice-composer-preview {
     width: 100%;
-}
-
-.voice-post .voice-post-toggle:focus-visible {
-    outline: 2px solid #45688e;
-    outline-offset: 2px;
-}
-
-/* The whole card starts playback, not just the round button. */
-.voice-post .voice-post-toggle {
-    pointer-events: none;
-}
-
-/* Keyboard users still get a focus target on the card itself. */
-.voice-post {
-    cursor: pointer;
 }
 
 /* Compact variant used inside comments, where attachment space is tighter. */

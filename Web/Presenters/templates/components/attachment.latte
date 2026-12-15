@@ -96,14 +96,25 @@
         {* Voice posts play from the plain MP3 export: the DASH manifest needs dash.js,
            which the music player uses, but a short speech clip does not need adaptive
            streaming and a native <audio> element keeps it simple and cheap. *}
-        <div class="voice-post" data-att_type="voice" data-att_id="{$attachment->getPrettyId()}">
+        <div class="voice-post" data-att_type="voice" data-att_id="{$attachment->getPrettyId()}"
+             data-length="{$attachment->getLength()}">
             <audio class="voice-post-audio" preload="metadata" src="{$attachment->getOriginalURL(true)}"></audio>
-            <div class="voice-post-toggle" role="button" tabindex="0" aria-label="{_voice_play}"></div>
+            <button type="button" class="voice-post-toggle" aria-label="{_voice_play}">
+                <svg class="voice-post-icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
+                <svg class="voice-post-icon-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z"/></svg>
+            </button>
             <img class="voice-post-avatar" src="{$attachment->getOwner()->getAvatarURL("tiny")}" alt="" />
             <div class="voice-post-meta">
                 <span class="voice-post-title">{_voice}</span>
+                <div class="voice-post-seek" role="slider" tabindex="0"
+                     aria-label="{_voice_seek}" aria-valuemin="0" aria-valuemax="{$attachment->getLength()}" aria-valuenow="0">
+                    <div class="voice-post-seek-track">
+                        <div class="voice-post-seek-buffer"></div>
+                        <div class="voice-post-seek-progress"></div>
+                        <div class="voice-post-seek-knob"></div>
+                    </div>
+                </div>
                 <span class="voice-post-length" data-length="{$attachment->getLength()}">{$attachment->getFormattedLength()}</span>
-                <span class="voice-post-wave" aria-hidden="true"></span>
             </div>
         </div>
     {else}

@@ -220,13 +220,22 @@ function startVoicePostComposer(form) {
         u(form).find(".post-vertical").append(`
             <div class="vertical-attachment upload-item" data-type="voice" data-id="${payload.id}">
                 <div class="vertical-attachment-content" draggable="false">
-                    <div class="voice-post">
+                    <div class="voice-post" data-length="${duration}">
                         <audio class="voice-post-audio" preload="metadata" src="${payload.url || ""}"></audio>
-                        <div class="voice-post-toggle" role="button" tabindex="0" aria-label="${tr("voice_play")}"></div>
+                        <button type="button" class="voice-post-toggle" aria-label="${tr("voice_play")}">
+                            <svg class="voice-post-icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
+                            <svg class="voice-post-icon-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z"/></svg>
+                        </button>
                         <div class="voice-post-meta">
                             <span class="voice-post-title">${tr("voice")}</span>
+                            <div class="voice-post-seek" role="slider" tabindex="0" aria-label="${tr("voice_seek")}" aria-valuemin="0" aria-valuemax="${duration}" aria-valuenow="0">
+                                <div class="voice-post-seek-track">
+                                    <div class="voice-post-seek-buffer"></div>
+                                    <div class="voice-post-seek-progress"></div>
+                                    <div class="voice-post-seek-knob"></div>
+                                </div>
+                            </div>
                             <span class="voice-post-length" data-length="${duration}">${fmt(duration)}</span>
-                            <span class="voice-post-wave" aria-hidden="true"></span>
                         </div>
                     </div>
                 </div>
@@ -252,7 +261,7 @@ function startVoicePostComposer(form) {
    The whole card is the control: a 28px button was too small a target and users
    naturally click the track/title. */
 u(document).on("click", ".voice-post", (e) => {
-    if (e.target.closest("a:not(.voice-post-toggle), button")) {
+    if (e.target.closest("a:not(.voice-post-toggle), button:not(.voice-post-toggle)")) {
         return
     }
 
@@ -293,21 +302,162 @@ u(document).on("keydown", ".voice-post-toggle", (e) => {
     }
 })
 
-// Media events (play/pause/ended) do NOT bubble, so a delegated listener on document
-// never sees them. Capture phase does, which keeps this working for clips inserted
-// later by the feed/AJAX without binding per-element handlers.
-document.addEventListener("play", (e) => {
-    if (e.target && e.target.classList && e.target.classList.contains("voice-post-audio")) {
-        const card = e.target.closest(".voice-post")
-        if (card) card.classList.add("is-playing")
+/* ---- seek bar ---- */
+
+function voiceSeekRatio(seek, clientX) {
+    const track = seek.find(".voice-post-seek-track").nodes[0]
+    if (!track) {
+        return 0
     }
+    const rect = track.getBoundingClientRect()
+    if (rect.width <= 0) {
+        return 0
+    }
+    return Math.min(1, Math.max(0, (clientX - rect.left) / rect.width))
+}
+
+function voiceSeekTo(seek, ratio) {
+    const card = u(seek).closest(".voice-post")
+    const audio = card.find("audio.voice-post-audio").nodes[0]
+    if (!audio || !isFinite(audio.duration) || audio.duration <= 0) {
+        return
+    }
+    audio.currentTime = ratio * audio.duration
+    voicePaintProgress(card.nodes[0], ratio)
+}
+
+function voicePaintProgress(card, ratio) {
+    const progress = card.querySelector(".voice-post-seek-progress")
+    const knob = card.querySelector(".voice-post-seek-knob")
+    const slider = card.querySelector(".voice-post-seek")
+    if (progress) {
+        progress.style.width = (ratio * 100) + "%"
+    }
+    if (knob) {
+        knob.style.left = (ratio * 100) + "%"
+    }
+    if (slider) {
+        slider.setAttribute("aria-valuenow", String(Math.round(ratio * (Number(card.dataset.length) || 0))))
+    }
+}
+
+u(document).on("pointerdown", ".voice-post-seek", (e) => {
+    const seek = u(e.target).closest(".voice-post-seek")
+    const card = seek.closest(".voice-post")
+    const audio = card.find("audio.voice-post-audio").nodes[0]
+    if (!audio) {
+        return
+    }
+
+    e.preventDefault()
+    e.stopPropagation()
+
+    const drag = (ev) => voiceSeekTo(seek, voiceSeekRatio(seek, ev.clientX))
+    drag(e)
+
+    const move = (ev) => drag(ev)
+    const up = () => {
+        document.removeEventListener("pointermove", move)
+        document.removeEventListener("pointerup", up)
+    }
+    document.addEventListener("pointermove", move)
+    document.addEventListener("pointerup", up)
+})
+
+u(document).on("keydown", ".voice-post-seek", (e) => {
+    const seek = u(e.target).closest(".voice-post-seek")
+    const card = seek.closest(".voice-post")
+    const audio = card.find("audio.voice-post-audio").nodes[0]
+    if (!audio || !isFinite(audio.duration) || audio.duration <= 0) {
+        return
+    }
+
+    const step = e.shiftKey ? 10 : 5
+    let handled = true
+    switch (e.key) {
+        case "ArrowRight": audio.currentTime = Math.min(audio.duration, audio.currentTime + step); break
+        case "ArrowLeft":  audio.currentTime = Math.max(0, audio.currentTime - step); break
+        case "Home":       audio.currentTime = 0; break
+        case "End":        audio.currentTime = audio.duration; break
+        default: handled = false
+    }
+    if (handled) {
+        e.preventDefault()
+        e.stopPropagation()
+        voicePaintProgress(card.nodes[0], audio.currentTime / audio.duration)
+    }
+})
+
+/* ---- media state ----
+   Media events (play/pause/ended) do NOT bubble, so a delegated listener on document
+   never sees them. Capture phase does, which keeps this working for clips inserted
+   later by the feed/AJAX without binding per-element handlers. */
+
+function voiceCardOf(target) {
+    if (!target || !target.classList || !target.classList.contains("voice-post-audio")) {
+        return null
+    }
+    return target.closest(".voice-post")
+}
+
+document.addEventListener("play", (e) => {
+    const card = voiceCardOf(e.target)
+    if (card) card.classList.add("is-playing")
 }, true)
 
 const voiceStopped = (e) => {
-    if (e.target && e.target.classList && e.target.classList.contains("voice-post-audio")) {
-        const card = e.target.closest(".voice-post")
-        if (card) card.classList.remove("is-playing")
-    }
+    const card = voiceCardOf(e.target)
+    if (card) card.classList.remove("is-playing")
 }
 document.addEventListener("pause", voiceStopped, true)
 document.addEventListener("ended", voiceStopped, true)
+
+// Progress + buffered bar.
+document.addEventListener("timeupdate", (e) => {
+    const card = voiceCardOf(e.target)
+    if (!card) {
+        return
+    }
+    const audio = e.target
+    // Once a clip has ended the playhead sits at the end; keep the bar at zero so the
+    // next click starts from a clean state instead of looking mid-playback.
+    if (audio.ended) {
+        return
+    }
+    if (isFinite(audio.duration) && audio.duration > 0) {
+        voicePaintProgress(card, audio.currentTime / audio.duration)
+    }
+    const length = card.querySelector(".voice-post-length")
+    if (length && card.classList.contains("is-playing")) {
+        length.textContent = fmtTime(audio.currentTime)
+    }
+}, true)
+
+document.addEventListener("progress", (e) => {
+    const card = voiceCardOf(e.target)
+    if (!card) {
+        return
+    }
+    const audio = e.target
+    const buffer = card.querySelector(".voice-post-seek-buffer")
+    if (buffer && audio.buffered.length && isFinite(audio.duration) && audio.duration > 0) {
+        buffer.style.width = (audio.buffered.end(audio.buffered.length - 1) / audio.duration * 100) + "%"
+    }
+}, true)
+
+// Restore the total duration label and rewind the bar once playback stops.
+document.addEventListener("ended", (e) => {
+    const card = voiceCardOf(e.target)
+    if (!card) {
+        return
+    }
+    const length = card.querySelector(".voice-post-length")
+    const total = card.dataset.length
+    if (length && total) {
+        length.textContent = fmtTime(Number(total))
+    }
+    voicePaintProgress(card, 0)
+}, true)
+
+// A manual pause keeps the playhead where it is, so the bar stays put; only a finished
+// clip rewinds. This mirrors how the music player behaves.

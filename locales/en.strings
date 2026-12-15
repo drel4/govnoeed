@@ -3601,6 +3601,7 @@
 "voice_rerecord" = "Record again";
 "voice_stop" = "Stop";
 "voice_review" = "Attach recording";
+"voice_seek" = "Seek";
 "voice_play" = "Play voice post";
 "voice_seconds_short" = "s";
 "voice_not_supported" = "Your browser cannot record audio. Try a recent version of Firefox or Chrome.";

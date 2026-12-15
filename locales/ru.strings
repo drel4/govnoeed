@@ -3429,6 +3429,7 @@
 "voice_rerecord" = "Записать заново";
 "voice_stop" = "Остановить";
 "voice_review" = "Прикрепить запись";
+"voice_seek" = "Перемотка";
 "voice_play" = "Воспроизвести голосовую запись";
 "voice_seconds_short" = "с";
 "voice_not_supported" = "Ваш браузер не умеет записывать звук. Попробуйте свежую версию Firefox или Chrome.";
