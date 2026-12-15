@@ -3611,6 +3611,4 @@
 "voice_play_failed" = "The voice post could not be played.";
 /* Voice posts - microphone diagnostics */
 "voice_mic_muted" = "Your microphone appears to be muted. Check the input device and try again.";
-"voice_level_ok" = "Microphone is picking up sound";
-"voice_level_silent" = "No sound detected - check your microphone";
 "voice_no_signal" = "The recording is silent. Check that the right microphone is selected and that it is not muted.";

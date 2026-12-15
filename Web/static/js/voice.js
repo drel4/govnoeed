@@ -45,7 +45,6 @@ function startVoicePostComposer(form) {
                 <div class="voice-composer-state">
                     <span class="voice-composer-dot"></span>
                     <span class="voice-composer-timer">00:00</span>
-                    <span class="voice-composer-level"></span>
                 </div>
                 <div class="voice-composer-actions">
                     <a class="button voice-composer-record">${tr("voice_record")}</a>
@@ -70,7 +69,6 @@ function startVoicePostComposer(form) {
     node.find(".ovk-diag-body").attr("style", "padding: 12px;")
 
     const timeLabel = node.find(".voice-composer-timer")
-    const levelLabel = node.find(".voice-composer-level")
     const recordBtn = node.find(".voice-composer-record")
     const stopBtn   = node.find(".voice-composer-stop")
     const reviewBtn = node.find(".voice-composer-review")
@@ -103,10 +101,6 @@ function startVoicePostComposer(form) {
             stream.getTracks().forEach(track => track.stop())
             stream = null
         }
-        // The indicator only ever warns about silence, so it must be cleared whenever
-        // recording stops - otherwise it stays on screen for the rest of the dialog.
-        levelLabel.nodes[0].textContent = ""
-        levelLabel.removeClass("is-silent")
     }
 
     // Single place that tears the dialog down, used by the Cancel button and by the
@@ -151,7 +145,8 @@ function startVoicePostComposer(form) {
 
         // Watch the input level so a dead microphone is obvious while recording. The
         // indicator only appears when nothing is being picked up; once sound arrives it
-        // disappears, so a working microphone shows no extra chrome.
+        // Track the input peak so a recording that captured nothing can be refused
+        // instead of uploaded as a file of digital silence. No UI is shown for it.
         let peak = 0
         try {
             const ctx = new (window.AudioContext || window.webkitAudioContext)()
@@ -167,9 +162,6 @@ function startVoicePostComposer(form) {
                     max = Math.max(max, Math.abs(buf[i] - 128))
                 }
                 peak = Math.max(peak, max)
-                const silent = max <= 3
-                levelLabel.nodes[0].textContent = silent ? tr("voice_level_silent") : ""
-                levelLabel.toggleClass("is-silent", silent)
             }, 200)
             levelCtx = ctx
         } catch (err) {
@@ -205,7 +197,7 @@ function startVoicePostComposer(form) {
             stopBtn.attr("style", "display:none")
             recordBtn.attr("style", "")
 
-            // Stop metering and clear the silence warning as soon as recording ends.
+            // Stop metering as soon as recording ends.
             if (levelTimer) {
                 clearInterval(levelTimer)
                 levelTimer = null
@@ -214,8 +206,6 @@ function startVoicePostComposer(form) {
                 try { levelCtx.close() } catch (e) {}
                 levelCtx = null
             }
-            levelLabel.nodes[0].textContent = ""
-            levelLabel.removeClass("is-silent")
 
             if (cancelled || chunks.length === 0) {
                 return
