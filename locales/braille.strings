@@ -754,11 +754,8 @@
 "round_avatars" = "⠨⠅⠗⠥⠛⠇⠮⠑";
 
 
-"avatar_shape_profile_hint" = "⠨⠷⠑⠮⠙ ⠠⠩⠧⠝⠑ ⠠⠑⠦⠑⠗ ⠁⠠⠁⠗⠁⠍⠕⠗.";
-"avatars_style_hint" = "⠨⠷⠗⠙⠕⠗⠑⠗⠮⠑⠮ ⠕⠙⠑⠝ ⠁⠠⠁⠗⠁⠍⠕⠝ ⠗⠙⠮⠙⠮ ⠠ ⠁⠑⠠⠝⠑⠗⠑.";
 
 
-"avatar_shape_own_only" = "⠨⠷⠗⠑ ⠠⠙⠑⠑⠮⠗⠮ ⠠⠙⠑⠑ ⠝⠮⠗⠑⠗⠮⠕⠗ ⠁⠠⠑⠗⠑⠍⠕⠗";
 "triangle_avatars" = "⠨⠷⠑⠁⠇⠗⠁⠮⠝⠑⠕⠮";
 "star_avatars" = "⠨⠷⠁⠁⠗⠗⠑";
 "hexagon_avatars" = "⠨⠷⠗⠁⠝⠗⠁⠑⠗⠝⠑⠕⠮";

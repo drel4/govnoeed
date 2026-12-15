@@ -579,11 +579,6 @@
                                 <option value="4" {if $user->getStyleAvatar() == 4}selected{/if}>{_star_avatars}</option>
                                 <option value="5" {if $user->getStyleAvatar() == 5}selected{/if}>{_hexagon_avatars}</option>
                             </select>
-                            <div class="nobold" style="margin-top: 4px; color: #777;">{_avatars_style_hint}</div>
-                            <label style="display: block; margin-top: 6px;">
-                                <input type="checkbox" name="style_avatar_own_only" value="1" {if $thisUser->isAvatarShapeOwnOnly()}checked{/if}>
-                                {_avatar_shape_own_only}
-                            </label>
                         </td>
                     </tr>
                     <tr>

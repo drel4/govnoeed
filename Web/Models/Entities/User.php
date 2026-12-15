@@ -113,41 +113,6 @@ class User extends RowModel
         return $this->getRecord()->style_avatar;
     }
 
-    /**
-     * When set, this user's avatar shape is applied only to their own avatar; everyone
-     * else's avatars keep the shape this user chose for themselves.
-     *
-     * Without it, `style_avatar` is the shape used for *all* avatars the viewer sees,
-     * which is the pre-existing OpenVK behaviour.
-     */
-    public function isAvatarShapeOwnOnly(): bool
-    {
-        return (bool) ($this->getRecord()->style_avatar_own_only ?? false);
-    }
-
-    /**
-     * The avatar shape to render in this user's own browser.
-     *
-     * Returns 0 (the default shape) when the user asked for their choice not to affect
-     * other people's avatars, so the stylesheet is not loaded at all.
-     */
-    public function getEffectiveAvatarShape(): int
-    {
-        return $this->isAvatarShapeOwnOnly() ? 0 : $this->getStyleAvatar();
-    }
-
-    /**
-     * The avatar shape other people see on this user's avatar.
-     *
-     * This is the shape saved from the Edit page and is independent of the viewer-side
-     * preference in Settings: that one reshapes every avatar in the viewer's own browser,
-     * this one is part of the profile and is visible to everyone.
-     */
-    public function getPublicAvatarShape(): int
-    {
-        return (int) $this->getStyleAvatar();
-    }
-
     public function hasMilkshakeEnabled(): bool
     {
         return (bool) $this->getRecord()->milkshake;

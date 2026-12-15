@@ -6,12 +6,6 @@
     {css "css/nsfw-posts.css"}
 {/ifset}
 
-{* Public avatar shapes.
-   The shape saved on the Edit page belongs to the profile, so every avatar carries its
-   owner's shape in a data attribute. This sheet renders it, and is loaded for everyone -
-   logged out visitors included - because it is part of how the profile looks. *}
-{css "css/avatar-shapes.css"}
-
 {if $theme !== NULL}
     {if $theme->inheritDefault()}
         {css "css/main.css"}
@@ -75,30 +69,26 @@
 {/if}
 
 {ifset $thisUser}
-    {* Viewer-side preference (Settings).
-       When the user picks a shape here it is applied to *every* avatar in their own
-       browser, overriding the owners' shapes. Ticking "don't show others' avatar shape"
-       switches it off, so avatars fall back to the shape their owners chose. *}
-    {if !$thisUser->isAvatarShapeOwnOnly()}
-        {if $thisUser->getStyleAvatar() == 1}
-            {css "css/avatar.1.css"}
-        {/if}
+    {* Avatar shape is a viewer preference: the chosen shape is applied to every avatar
+       on the page. *}
+    {if $thisUser->getStyleAvatar() == 1}
+        {css "css/avatar.1.css"}
+    {/if}
 
-        {if $thisUser->getStyleAvatar() == 2}
-            {css "css/avatar.2.css"}
-        {/if}
+    {if $thisUser->getStyleAvatar() == 2}
+        {css "css/avatar.2.css"}
+    {/if}
 
-        {if $thisUser->getStyleAvatar() == 3}
-            {css "css/avatar.3.css"}
-        {/if}
+    {if $thisUser->getStyleAvatar() == 3}
+        {css "css/avatar.3.css"}
+    {/if}
 
-        {if $thisUser->getStyleAvatar() == 4}
-            {css "css/avatar.4.css"}
-        {/if}
+    {if $thisUser->getStyleAvatar() == 4}
+        {css "css/avatar.4.css"}
+    {/if}
 
-        {if $thisUser->getStyleAvatar() == 5}
-            {css "css/avatar.5.css"}
-        {/if}
+    {if $thisUser->getStyleAvatar() == 5}
+        {css "css/avatar.5.css"}
     {/if}
 
     {if $thisUser->hasMicroblogEnabled() == 1}

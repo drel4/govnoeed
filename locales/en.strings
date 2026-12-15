@@ -777,11 +777,8 @@
 "round_avatars" = "Round";
 
 
-"avatar_shape_profile_hint" = "This is the shape of your own avatar. Everyone sees your avatar in this shape.";
-"avatars_style_hint" = "Applies to every avatar in your browser only. Other people still see each avatar in the shape its owner picked.";
 
 
-"avatar_shape_own_only" = "Don't show others' avatar shape (use each avatar's own shape)";
 "triangle_avatars" = "Triangle";
 "star_avatars" = "Star";
 "hexagon_avatars" = "Hexagon";
