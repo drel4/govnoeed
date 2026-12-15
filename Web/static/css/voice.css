@@ -20,14 +20,25 @@
     color: #45688e;
     font-size: 12px;
     user-select: none;
+    position: relative;
 }
 
 .voice-post:hover {
     background: #eef3f8;
 }
 
+/* The <audio> element carries `controls` because Gecko hides a bare <audio> with
+   display:none in its user-agent stylesheet and then never loads the file. It is
+   collapsed to a 1px invisible box instead, and the card drives playback. */
 .voice-post-audio {
-    display: none;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+    overflow: hidden;
 }
 
 /* Play / pause button */

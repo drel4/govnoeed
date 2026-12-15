@@ -95,10 +95,14 @@
     {if $attachment->isVoicePost()}
         {* Voice posts play from the plain MP3 export: the DASH manifest needs dash.js,
            which the music player uses, but a short speech clip does not need adaptive
-           streaming and a native <audio> element keeps it simple and cheap. *}
+           streaming and a native <audio> element keeps it simple and cheap.
+
+           `controls` is required: Gecko hides a bare <audio> with display:none in its
+           user-agent stylesheet and then never loads the file. The element is collapsed
+           visually by CSS instead. *}
         <div class="voice-post" data-att_type="voice" data-att_id="{$attachment->getPrettyId()}"
              data-length="{$attachment->getLength()}">
-            <audio class="voice-post-audio" preload="metadata" src="{$attachment->getOriginalURL(true)}"></audio>
+            <audio class="voice-post-audio" controls preload="metadata" src="{$attachment->getOriginalURL(true)}"></audio>
             <button type="button" class="voice-post-toggle" aria-label="{_voice_play}">
                 <svg class="voice-post-icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
                 <svg class="voice-post-icon-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z"/></svg>

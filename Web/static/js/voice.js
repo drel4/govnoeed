@@ -221,7 +221,7 @@ function startVoicePostComposer(form) {
             <div class="vertical-attachment upload-item" data-type="voice" data-id="${payload.id}">
                 <div class="vertical-attachment-content" draggable="false">
                     <div class="voice-post" data-length="${duration}">
-                        <audio class="voice-post-audio" preload="metadata" src="${payload.url || ""}"></audio>
+                        <audio class="voice-post-audio" controls preload="metadata" src="${payload.url || ""}"></audio>
                         <button type="button" class="voice-post-toggle" aria-label="${tr("voice_play")}">
                             <svg class="voice-post-icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
                             <svg class="voice-post-icon-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z"/></svg>
