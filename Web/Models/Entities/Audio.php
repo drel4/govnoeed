@@ -28,12 +28,12 @@ class Audio extends Media
      */
     protected $containsContextColumns = true;
 
-    # Voice posts are always encoded mono at 48 kHz and a forced 64 kbps. 48 kHz is what
-    # audio output devices actually run at, so the browser never has to resample (a 16 kHz
-    # stream was silently unplayable in some engines, notably Firefox on Windows).
-    # 64 kbps mono is transparent enough for speech and still small: a 60 s post is ~480 kB.
-    public const VOICE_BITRATE     = "64k";
-    public const VOICE_SAMPLE_RATE = "48000";
+    # Voice posts are always encoded mono at 22.05 kHz and a forced 32 kbps. These are
+    # constants on purpose and are never read from the request, so a client cannot ask for
+    # better quality. 22.05 kHz is plenty for speech and roughly halves the size of the
+    # previous 48 kHz/64 kbps profile: a 60 s post is ~240 kB.
+    public const VOICE_BITRATE     = "32k";
+    public const VOICE_SAMPLE_RATE = "22050";
     public const VOICE_CHANNELS    = "1";
 
     # Taken from winamp :D
@@ -212,9 +212,9 @@ class Audio extends Media
     /**
      * Encoding profile handed to the transcoding script.
      *
-     * Voice posts are always speech-only: mono, 48 kHz, forced 64 kbps CBR. These are
+     * Voice posts are always speech-only: mono, 22.05 kHz, forced 32 kbps CBR. These are
      * constants on purpose and are never read from the request, so a client cannot ask
-     * for better quality; a ~1 minute voice post lands around 480 kB instead of ~1 MB.
+     * for better quality; a ~1 minute voice post lands around 240 kB.
      * Music keeps the historical profile touched by nothing here.
      */
     protected function getEncodingProfile(): array
