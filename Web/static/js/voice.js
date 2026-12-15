@@ -33,6 +33,9 @@ function startVoicePostComposer(form) {
     let timerId = null
     let elapsed = 0
     let cancelled = false
+    let levelTimer = null
+    let levelCtx = null
+    let recordedPeak = () => 0
 
     const msg = new CMessageBox({
         title: tr("voice_post"),
@@ -42,6 +45,7 @@ function startVoicePostComposer(form) {
                 <div class="voice-composer-state">
                     <span class="voice-composer-dot"></span>
                     <span class="voice-composer-timer">00:00</span>
+                    <span class="voice-composer-level"></span>
                 </div>
                 <div class="voice-composer-actions">
                     <a class="button voice-composer-record">${tr("voice_record")}</a>
@@ -66,6 +70,7 @@ function startVoicePostComposer(form) {
     node.find(".ovk-diag-body").attr("style", "padding: 12px;")
 
     const timeLabel = node.find(".voice-composer-timer")
+    const levelLabel = node.find(".voice-composer-level")
     const recordBtn = node.find(".voice-composer-record")
     const stopBtn   = node.find(".voice-composer-stop")
     const reviewBtn = node.find(".voice-composer-review")
@@ -83,6 +88,14 @@ function startVoicePostComposer(form) {
             clearInterval(timerId)
             timerId = null
         }
+        if (levelTimer) {
+            clearInterval(levelTimer)
+            levelTimer = null
+        }
+        if (levelCtx) {
+            try { levelCtx.close() } catch (e) {}
+            levelCtx = null
+        }
         if (recorder && recorder.state !== "inactive") {
             try { recorder.stop() } catch (e) {}
         }
@@ -96,10 +109,24 @@ function startVoicePostComposer(form) {
 
     recordBtn.on("click", async () => {
         try {
-            stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+            stream = await navigator.mediaDevices.getUserMedia({
+                audio: {
+                    echoCancellation: true,
+                    noiseSuppression: true,
+                    autoGainControl: true,
+                }
+            })
         } catch (err) {
             fastError(tr("voice_mic_denied"))
             return
+        }
+
+        // A track can be handed over already muted (wrong input device, hardware mute,
+        // or a browser that needs an explicit enable). Warn instead of silently
+        // producing a file full of digital silence.
+        const track = stream.getAudioTracks()[0]
+        if (track && track.muted) {
+            fastError(tr("voice_mic_muted"))
         }
 
         chunks = []
@@ -109,6 +136,32 @@ function startVoicePostComposer(form) {
         preview.attr("style", "display:none")
         reviewBtn.attr("style", "display:none")
         state.addClass("is-recording")
+
+        // Watch the input level so a dead microphone is obvious while recording.
+        let peak = 0
+        try {
+            const ctx = new (window.AudioContext || window.webkitAudioContext)()
+            const source = ctx.createMediaStreamSource(stream)
+            const analyser = ctx.createAnalyser()
+            analyser.fftSize = 1024
+            source.connect(analyser)
+            const buf = new Uint8Array(analyser.fftSize)
+            levelTimer = setInterval(() => {
+                analyser.getByteTimeDomainData(buf)
+                let max = 0
+                for (let i = 0; i < buf.length; i++) {
+                    max = Math.max(max, Math.abs(buf[i] - 128))
+                }
+                peak = Math.max(peak, max)
+                levelLabel.nodes[0].textContent = max > 3 ? tr("voice_level_ok") : tr("voice_level_silent")
+                levelLabel.toggleClass("is-silent", max <= 3)
+            }, 200)
+            levelCtx = ctx
+        } catch (err) {
+            // Level metering is a nicety; recording still works without it.
+            console.warn("voice level meter unavailable:", err)
+        }
+        recordedPeak = () => peak
 
         let mime = ""
         for (const candidate of ["audio/webm;codecs=opus", "audio/webm", "audio/ogg;codecs=opus", "audio/mp4"]) {
@@ -144,6 +197,14 @@ function startVoicePostComposer(form) {
             const blob = new Blob(chunks, { type: recorder.mimeType || "audio/webm" })
             if (blob.size < 512) {
                 fastError(tr("voice_too_short"))
+                return
+            }
+
+            // Refuse to attach a recording that captured no signal: it would upload as a
+            // file of digital silence, which looks like broken playback later on.
+            if (recordedPeak() <= 3) {
+                fastError(tr("voice_no_signal"))
+                recordBtn.nodes[0].textContent = tr("voice_record")
                 return
             }
 

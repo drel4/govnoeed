@@ -206,6 +206,15 @@
     animation: voice-composer-pulse 1s ease-in-out infinite;
 }
 
+.voice-composer-level {
+    font-size: 11px;
+    color: #4a8a4a;
+}
+
+.voice-composer-level.is-silent {
+    color: #c0392b;
+}
+
 @keyframes voice-composer-pulse {
     0%, 100% { opacity: 1; }
     50%      { opacity: .35; }
