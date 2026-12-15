@@ -69,12 +69,35 @@
 {/if}
 
 {ifset $thisUser}
-    {if $thisUser->getStyleAvatar() == 1}
+    {* The avatar shape is a viewer preference: it is applied to every avatar on the page.
+       Users who do not want to reshape other people's avatars get the default shape here
+       and their own avatar is shaped separately below. *}
+    {if $thisUser->getEffectiveAvatarShape() == 1}
         {css "css/avatar.1.css"}
     {/if}
 
-    {if $thisUser->getStyleAvatar() == 2}
+    {if $thisUser->getEffectiveAvatarShape() == 2}
         {css "css/avatar.2.css"}
+    {/if}
+
+    {if $thisUser->getEffectiveAvatarShape() == 3}
+        {css "css/avatar.3.css"}
+    {/if}
+
+    {if $thisUser->getEffectiveAvatarShape() == 4}
+        {css "css/avatar.4.css"}
+    {/if}
+
+    {if $thisUser->getEffectiveAvatarShape() == 5}
+        {css "css/avatar.5.css"}
+    {/if}
+
+    {* "Own avatar only": keep the chosen shape for this user's own avatar by scoping the
+       same rules to their profile. The shape files are written against generic selectors,
+       so instead of duplicating them we add a small override that targets the user's own
+       avatar images wherever they appear. *}
+    {if $thisUser->isAvatarShapeOwnOnly() && $thisUser->getStyleAvatar() > 0}
+        {css "css/avatar-own.css"}
     {/if}
 
     {if $thisUser->hasMicroblogEnabled() == 1}

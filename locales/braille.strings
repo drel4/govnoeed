@@ -752,6 +752,12 @@
 "arbitrary_avatars" = "⠨⠏⠗⠕⠊⠵⠺⠕⠇⠾⠝⠮⠑";
 "cut" = "⠨⠅⠺⠁⠙⠗⠁⠞⠝⠮⠑";
 "round_avatars" = "⠨⠅⠗⠥⠛⠇⠮⠑";
+
+
+"avatar_shape_own_only" = "⠨⠷⠎⠝⠕⠮⠊⠕ ⠓⠗⠮ ⠐⠗⠗⠗⠗ ⠁⠠⠁⠗⠁⠍⠕⠗ (⠗⠑ ⠐⠗⠗⠕⠮⠗⠮ ⠠⠙⠑⠑)";
+"triangle_avatars" = "⠨⠷⠑⠁⠇⠗⠁⠮⠝⠑⠕⠮";
+"star_avatars" = "⠨⠷⠁⠁⠗⠗⠑";
+"hexagon_avatars" = "⠨⠷⠗⠁⠝⠗⠁⠑⠗⠝⠑⠕⠮";
 "apply_style_for_this_device" = "⠨⠏⠗⠊⠍⠑⠝⠊⠞⠾ ⠎⠞⠊⠇⠾ ⠞⠕⠇⠾⠅⠕ ⠙⠇⠫ ⠪⠞⠕⠛⠕ ⠥⠎⠞⠗⠕⠯⠎⠞⠺⠁";
 "ui_settings_window" = "⠨⠙⠕⠏⠕⠇⠝⠊⠞⠑⠇⠾⠝⠮⠑ ⠝⠁⠎⠞⠗⠕⠯⠅⠊";
 "search_for_groups" = "⠨⠏⠕⠊⠎⠅ ⠛⠗⠥⠏⠏";
