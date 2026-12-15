@@ -752,10 +752,13 @@
 "arbitrary_avatars" = "⠨⠏⠗⠕⠊⠵⠺⠕⠇⠾⠝⠮⠑";
 "cut" = "⠨⠅⠺⠁⠙⠗⠁⠞⠝⠮⠑";
 "round_avatars" = "⠨⠅⠗⠥⠛⠇⠮⠑";
-"avatars_style_hint" = "⠨⠷⠗⠙⠕⠗⠑⠗⠮⠑⠮ ⠕⠙⠑⠝ ⠁⠠⠁⠗⠁⠍⠕⠝, ⠗⠙⠮⠙⠮⠗⠮ ⠠⠗ ⠗⠑⠮⠑⠗⠑.";
 
 
-"avatar_shape_own_only" = "⠨⠷⠎⠝⠕⠮⠊⠕ ⠓⠗⠮ ⠐⠗⠗⠗⠗ ⠁⠠⠁⠗⠁⠍⠕⠗ (⠗⠑ ⠐⠗⠗⠕⠮⠗⠮ ⠠⠙⠑⠑)";
+"avatar_shape_profile_hint" = "⠨⠷⠑⠮⠙ ⠠⠩⠧⠝⠑ ⠠⠑⠦⠑⠗ ⠁⠠⠁⠗⠁⠍⠕⠗.";
+"avatars_style_hint" = "⠨⠷⠗⠙⠕⠗⠑⠗⠮⠑⠮ ⠕⠙⠑⠝ ⠁⠠⠁⠗⠁⠍⠕⠝ ⠗⠙⠮⠙⠮ ⠠ ⠁⠑⠠⠝⠑⠗⠑.";
+
+
+"avatar_shape_own_only" = "⠨⠷⠗⠑ ⠠⠙⠑⠑⠮⠗⠮ ⠠⠙⠑⠑ ⠝⠮⠗⠑⠗⠮⠕⠗ ⠁⠠⠑⠗⠑⠍⠕⠗";
 "triangle_avatars" = "⠨⠷⠑⠁⠇⠗⠁⠮⠝⠑⠕⠮";
 "star_avatars" = "⠨⠷⠁⠁⠗⠗⠑";
 "hexagon_avatars" = "⠨⠷⠗⠁⠝⠗⠁⠑⠗⠝⠑⠕⠮";

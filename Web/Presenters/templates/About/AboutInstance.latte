@@ -37,7 +37,7 @@
                         <div n:foreach="$admins as $admin" class="avatar-list-item">
                             <div class="avatar">
                                 <a href="{$admin->getURL()}">
-                                    <img class="ava" src="{$admin->getAvatarUrl()}" />
+                                    <img class="ava" src="{$admin->getAvatarUrl()}" data-avatar-shape="{$admin->getPublicAvatarShape()}" />
                                 </a>
                             </div>
                             {* Это наверное костыль, ну да ладно *}

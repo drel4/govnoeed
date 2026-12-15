@@ -136,6 +136,18 @@ class User extends RowModel
         return $this->isAvatarShapeOwnOnly() ? 0 : $this->getStyleAvatar();
     }
 
+    /**
+     * The avatar shape other people see on this user's avatar.
+     *
+     * This is the shape saved from the Edit page and is independent of the viewer-side
+     * preference in Settings: that one reshapes every avatar in the viewer's own browser,
+     * this one is part of the profile and is visible to everyone.
+     */
+    public function getPublicAvatarShape(): int
+    {
+        return (int) $this->getStyleAvatar();
+    }
+
     public function hasMilkshakeEnabled(): bool
     {
         return (bool) $this->getRecord()->milkshake;

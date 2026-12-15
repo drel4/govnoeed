@@ -97,7 +97,7 @@
                 </div>
             {/if}
             <a {if $hasAvatar}onclick="OpenAvatar(event, {$user->getAvatarUrl('large')}, {$user->getAvatarAlbum()->getPrettyId()}, {$user->getAvatarPhoto()->getPrettyIdWithKey()})" href="{$user->getAvatarLink()|nocheck}"{/if}>
-                <img src="{$user->getAvatarUrl('normal')}"
+                <img src="{$user->getAvatarUrl('normal')}" data-avatar-shape="{$user->getPublicAvatarShape()}"
                      alt="{$user->getCanonicalName()}"
                      id="bigAvatar"
                      style="width: 100%; image-rendering: -webkit-optimize-contrast;" />

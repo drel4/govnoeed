@@ -69,35 +69,35 @@
 {/if}
 
 {ifset $thisUser}
-    {* The avatar shape is a viewer preference: it is applied to every avatar on the page.
-       Users who do not want to reshape other people's avatars get the default shape here
-       and their own avatar is shaped separately below. *}
-    {if $thisUser->getEffectiveAvatarShape() == 1}
-        {css "css/avatar.1.css"}
-    {/if}
+    {* Public avatar shapes.
+       The shape saved on the Edit page belongs to the profile, so every avatar carries
+       its owner's shape in a data attribute and this sheet renders it for everyone. *}
+    {css "css/avatar-shapes.css"}
 
-    {if $thisUser->getEffectiveAvatarShape() == 2}
-        {css "css/avatar.2.css"}
-    {/if}
+    {* Viewer-side preference (Settings).
+       When the user picks a shape here it is applied to *every* avatar in their own
+       browser, overriding the owners' shapes. Ticking "don't show others' avatar shape"
+       switches it off, so avatars fall back to the shape their owners chose. *}
+    {if !$thisUser->isAvatarShapeOwnOnly()}
+        {if $thisUser->getStyleAvatar() == 1}
+            {css "css/avatar.1.css"}
+        {/if}
 
-    {if $thisUser->getEffectiveAvatarShape() == 3}
-        {css "css/avatar.3.css"}
-    {/if}
+        {if $thisUser->getStyleAvatar() == 2}
+            {css "css/avatar.2.css"}
+        {/if}
 
-    {if $thisUser->getEffectiveAvatarShape() == 4}
-        {css "css/avatar.4.css"}
-    {/if}
+        {if $thisUser->getStyleAvatar() == 3}
+            {css "css/avatar.3.css"}
+        {/if}
 
-    {if $thisUser->getEffectiveAvatarShape() == 5}
-        {css "css/avatar.5.css"}
-    {/if}
+        {if $thisUser->getStyleAvatar() == 4}
+            {css "css/avatar.4.css"}
+        {/if}
 
-    {* "Own avatar only": keep the chosen shape for this user's own avatar by scoping the
-       same rules to their profile. The shape files are written against generic selectors,
-       so instead of duplicating them we add a small override that targets the user's own
-       avatar images wherever they appear. *}
-    {if $thisUser->isAvatarShapeOwnOnly() && $thisUser->getStyleAvatar() > 0}
-        {css "css/avatar-own.css"}
+        {if $thisUser->getStyleAvatar() == 5}
+            {css "css/avatar.5.css"}
+        {/if}
     {/if}
 
     {if $thisUser->hasMicroblogEnabled() == 1}

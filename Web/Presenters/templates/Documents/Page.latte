@@ -58,7 +58,7 @@
                     {if !$doc->isOwnerHidden()}
                         {var $owner = $doc->getOwner()}
                         <a href="{$owner->getURL()}" class='media-page-author-block'>
-                            <img class='cCompactAvatars' src="{$owner->getAvatarURL('miniscule')}">
+                            <img class='cCompactAvatars' src="{$owner->getAvatarURL('miniscule')}" data-avatar-shape="{$owner->getPublicAvatarShape()}">
 
                             <div class='media-page-author-block-name'>
                                 <b>{$owner->getCanonicalName()}</b>
