@@ -6,6 +6,12 @@
     {css "css/nsfw-posts.css"}
 {/ifset}
 
+{* Public avatar shapes.
+   The shape saved on the Edit page belongs to the profile, so every avatar carries its
+   owner's shape in a data attribute. This sheet renders it, and is loaded for everyone -
+   logged out visitors included - because it is part of how the profile looks. *}
+{css "css/avatar-shapes.css"}
+
 {if $theme !== NULL}
     {if $theme->inheritDefault()}
         {css "css/main.css"}
@@ -69,11 +75,6 @@
 {/if}
 
 {ifset $thisUser}
-    {* Public avatar shapes.
-       The shape saved on the Edit page belongs to the profile, so every avatar carries
-       its owner's shape in a data attribute and this sheet renders it for everyone. *}
-    {css "css/avatar-shapes.css"}
-
     {* Viewer-side preference (Settings).
        When the user picks a shape here it is applied to *every* avatar in their own
        browser, overriding the owners' shapes. Ticking "don't show others' avatar shape"
